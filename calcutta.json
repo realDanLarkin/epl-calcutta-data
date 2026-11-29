@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 12,
-    "status": "In Progress - 4 complete, 1 in progress, 5 not started",
-    "generatedAt": "2026-11-29T05:50:24-08:00",
+    "status": "In Progress - 5 complete, 0 in progress, 5 not started",
+    "generatedAt": "2026-11-29T05:56:44-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3821,8 +3821,8 @@
       "awayGoals": 1,
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Alisson Becker",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+2'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 112,
