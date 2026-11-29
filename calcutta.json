@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 5 complete, 4 in progress, 1 not started",
-    "generatedAt": "2026-11-29T07:35:03-08:00",
+    "generatedAt": "2026-11-29T07:55:49-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1029,9 +1029,9 @@
       "wins": 5,
       "draws": 3,
       "losses": 4,
-      "gf": 13,
+      "gf": 14,
       "ga": 11,
-      "gd": 2
+      "gd": 3
     },
     {
       "place": 9,
@@ -1041,8 +1041,8 @@
       "wins": 4,
       "draws": 5,
       "losses": 3,
-      "gf": 15,
-      "ga": 11,
+      "gf": 16,
+      "ga": 12,
       "gd": 4
     },
     {
@@ -1150,8 +1150,8 @@
       "draws": 3,
       "losses": 7,
       "gf": 8,
-      "ga": 18,
-      "gd": -10
+      "ga": 19,
+      "gd": -11
     },
     {
       "place": 19,
@@ -1173,8 +1173,8 @@
       "wins": 2,
       "draws": 1,
       "losses": 9,
-      "gf": 12,
-      "ga": 29,
+      "gf": 13,
+      "ga": 30,
       "gd": -17
     }
   ],
@@ -3845,7 +3845,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "In Progress",
-      "matchClock": "70'"
+      "matchClock": "90'+1'"
     },
     {
       "matchNumber": 113,
@@ -3860,15 +3860,15 @@
         "club": "Hull City",
         "entry": "Evans/Newell"
       },
-      "result": "0 - 2",
+      "result": "1 - 3",
       "homeResult": "Loss",
       "awayResult": "Win",
-      "homeGoals": 0,
-      "awayGoals": 2,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "70'"
+      "matchClock": "90'+1'"
     },
     {
       "matchNumber": 115,
@@ -3891,7 +3891,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "68'"
+      "matchClock": "89'"
     },
     {
       "matchNumber": 120,
@@ -3906,15 +3906,15 @@
         "club": "Tottenham",
         "entry": "Dilks"
       },
-      "result": "0 - 1",
+      "result": "0 - 2",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "In Progress",
-      "matchClock": "70'"
+      "matchClock": "90'+1'"
     },
     {
       "matchNumber": 111,
@@ -11566,6 +11566,26 @@
       ]
     },
     {
+      "player": "Jørgen Strand Larsen",
+      "club": "Crystal Palace",
+      "entry": "Brennan",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Charalambos Kostoulas",
       "club": "Brighton",
       "entry": "Machel/Machel",
@@ -11642,6 +11662,26 @@
         3,
         3,
         3,
+        3
+      ]
+    },
+    {
+      "player": "James Maddison",
+      "club": "Tottenham",
+      "entry": "Dilks",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
         3
       ]
     },
@@ -11902,26 +11942,6 @@
         1,
         1,
         1,
-        2
-      ]
-    },
-    {
-      "player": "Jørgen Strand Larsen",
-      "club": "Crystal Palace",
-      "entry": "Brennan",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
         2
       ]
     },
@@ -12202,26 +12222,6 @@
         1,
         2,
         2,
-        2
-      ]
-    },
-    {
-      "player": "James Maddison",
-      "club": "Tottenham",
-      "entry": "Dilks",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
         2
       ]
     },
@@ -14044,6 +14044,26 @@
         0,
         1
       ]
+    },
+    {
+      "player": "Regan Slater",
+      "club": "Hull City",
+      "entry": "Evans/Newell",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     }
   ],
   "goldenGlove": [
@@ -14108,26 +14128,6 @@
       ]
     },
     {
-      "goalkeeper": "Konstantinos Tzolakis",
-      "club": "Hull City",
-      "entry": "Evans/Newell",
-      "current": 5,
-      "history": [
-        1,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        4,
-        5
-      ]
-    },
-    {
       "goalkeeper": "Caoimhin Kelleher",
       "club": "Brentford",
       "entry": "Machel/Machel",
@@ -14185,6 +14185,26 @@
         4,
         4,
         5
+      ]
+    },
+    {
+      "goalkeeper": "Konstantinos Tzolakis",
+      "club": "Hull City",
+      "entry": "Evans/Newell",
+      "current": 4,
+      "history": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
       ]
     },
     {
@@ -31607,8 +31627,8 @@
           "wins": 4,
           "draws": 5,
           "losses": 3,
-          "goalsFor": 15,
-          "goalsAgainst": 11,
+          "goalsFor": 16,
+          "goalsAgainst": 12,
           "goalDifference": 4,
           "points": 17,
           "pointsVsRelegation": 8,
