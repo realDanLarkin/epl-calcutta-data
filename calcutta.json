@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 5 complete, 4 in progress, 1 not started",
-    "generatedAt": "2026-11-29T06:56:19-08:00",
+    "generatedAt": "2026-11-29T07:15:27-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1041,9 +1041,9 @@
       "wins": 4,
       "draws": 5,
       "losses": 3,
-      "gf": 14,
+      "gf": 15,
       "ga": 11,
-      "gd": 3
+      "gd": 4
     },
     {
       "place": 10,
@@ -1174,8 +1174,8 @@
       "draws": 1,
       "losses": 9,
       "gf": 12,
-      "ga": 28,
-      "gd": -16
+      "ga": 29,
+      "gd": -17
     }
   ],
   "fixtures": [
@@ -3845,7 +3845,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "50'"
     },
     {
       "matchNumber": 113,
@@ -3860,15 +3860,15 @@
         "club": "Hull City",
         "entry": "Evans/Newell"
       },
-      "result": "0 - 1",
+      "result": "0 - 2",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "51'"
     },
     {
       "matchNumber": 115,
@@ -3891,7 +3891,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "48'"
     },
     {
       "matchNumber": 120,
@@ -3914,7 +3914,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "50'"
     },
     {
       "matchNumber": 111,
@@ -14009,6 +14009,26 @@
       "player": "João Gomes",
       "club": "Aston Villa",
       "entry": "Brennan",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "player": "Sorba Thomas",
+      "club": "Hull City",
+      "entry": "Evans/Newell",
       "current": 1,
       "history": [
         0,
@@ -31597,9 +31617,9 @@
           "wins": 4,
           "draws": 5,
           "losses": 3,
-          "goalsFor": 14,
+          "goalsFor": 15,
           "goalsAgainst": 11,
-          "goalDifference": 3,
+          "goalDifference": 4,
           "points": 17,
           "pointsVsRelegation": 8,
           "status": "Safe"
