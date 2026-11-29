@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-11-29T09:08:21-08:00",
+    "generatedAt": "2026-11-29T09:14:57-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -941,25 +941,25 @@
       "place": 1,
       "club": "Arsenal",
       "played": 12,
-      "points": 28,
+      "points": 29,
       "wins": 9,
-      "draws": 1,
-      "losses": 2,
-      "gf": 17,
+      "draws": 2,
+      "losses": 1,
+      "gf": 18,
       "ga": 8,
-      "gd": 9
+      "gd": 10
     },
     {
       "place": 2,
       "club": "Man City",
       "played": 12,
-      "points": 25,
-      "wins": 8,
-      "draws": 1,
+      "points": 23,
+      "wins": 7,
+      "draws": 2,
       "losses": 3,
       "gf": 23,
-      "ga": 14,
-      "gd": 9
+      "ga": 15,
+      "gd": 8
     },
     {
       "place": 3,
@@ -3929,15 +3929,15 @@
         "club": "Man City",
         "entry": "Larkin"
       },
-      "result": "0 - 1",
-      "homeResult": "Loss",
-      "awayResult": "Win",
-      "homeGoals": 0,
+      "result": "1 - 1",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 1,
       "awayGoals": 1,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "In Progress",
-      "matchClock": "37'"
+      "matchClock": "44'"
     },
     {
       "matchNumber": 125,
@@ -11086,6 +11086,26 @@
       ]
     },
     {
+      "player": "Kai Havertz",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 4,
+      "history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Keane Lewis-Potter",
       "club": "Brentford",
       "entry": "Machel/Machel",
@@ -11223,26 +11243,6 @@
         2,
         4,
         4
-      ]
-    },
-    {
-      "player": "Kai Havertz",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 3,
-      "history": [
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3
       ]
     },
     {
@@ -14248,26 +14248,6 @@
       ]
     },
     {
-      "goalkeeper": "Gianluigi Donnarumma",
-      "club": "Man City",
-      "entry": "Larkin",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        4
-      ]
-    },
-    {
       "goalkeeper": "Djordje Petrovic",
       "club": "Bournemouth",
       "entry": "Bishop/Foster",
@@ -14305,6 +14285,26 @@
         3,
         4,
         4
+      ]
+    },
+    {
+      "goalkeeper": "Gianluigi Donnarumma",
+      "club": "Man City",
+      "entry": "Larkin",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
       ]
     },
     {
@@ -31302,16 +31302,6 @@
           "winnerPlace": 3,
           "loserPlace": 2,
           "gap": 1
-        },
-        {
-          "winner": "Man City",
-          "loser": "Arsenal",
-          "venue": "Away",
-          "score": "0 - 1",
-          "matchweek": 12,
-          "winnerPlace": 2,
-          "loserPlace": 1,
-          "gap": 1
         }
       ],
       "riseFall": [
@@ -31440,8 +31430,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 28,
-          "firstHalfPPM": 2.3333333333333335,
+          "firstHalfPoints": 29,
+          "firstHalfPPM": 2.4166666666666665,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -31594,8 +31584,8 @@
         {
           "club": "Man City",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 25,
-          "firstHalfPPM": 2.0833333333333335,
+          "firstHalfPoints": 23,
+          "firstHalfPPM": 1.9166666666666667,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
