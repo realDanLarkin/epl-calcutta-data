@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-11-29T09:01:41-08:00",
+    "generatedAt": "2026-11-29T09:08:21-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -25,11 +25,11 @@
       "derbies": 0,
       "derbyWinner": 25,
       "derbyLoser": -25,
-      "props": 225,
+      "props": 212.5,
       "faCup": 0,
       "eflCup": 0,
       "goldenBoot": 0,
-      "goldenGlove": 25,
+      "goldenGlove": 12.5,
       "firstSacked": 0,
       "bestPromoted": 0,
       "survivalPool": 0,
@@ -41,9 +41,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 100,
-      "totalPayout": 777.8,
-      "net": 577.8,
-      "return": 2.889
+      "totalPayout": 765.3,
+      "net": 565.3,
+      "return": 2.8265
     },
     {
       "rank": 2,
@@ -60,11 +60,11 @@
       "derbies": 50,
       "derbyWinner": 50,
       "derbyLoser": 0,
-      "props": 0,
+      "props": 12.5,
       "faCup": 0,
       "eflCup": 0,
       "goldenBoot": 0,
-      "goldenGlove": 0,
+      "goldenGlove": 12.5,
       "firstSacked": 0,
       "bestPromoted": 0,
       "survivalPool": 0,
@@ -76,9 +76,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 311.4,
-      "net": 111.39999999999998,
-      "return": 0.5569999999999999
+      "totalPayout": 323.9,
+      "net": 123.89999999999998,
+      "return": 0.6194999999999999
     },
     {
       "rank": 3,
@@ -307,11 +307,11 @@
       "derbies": 0,
       "derbyWinner": 0,
       "derbyLoser": 0,
-      "props": 25,
+      "props": 12.5,
       "faCup": 0,
       "eflCup": 0,
       "goldenBoot": 0,
-      "goldenGlove": 25,
+      "goldenGlove": 12.5,
       "firstSacked": 0,
       "bestPromoted": 0,
       "survivalPool": 0,
@@ -323,9 +323,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 525,
-      "net": 458,
-      "return": 6.835820895522388
+      "totalPayout": 512.5,
+      "net": 445.5,
+      "return": 6.649253731343284
     },
     {
       "place": 3,
@@ -339,11 +339,11 @@
       "derbies": 25,
       "derbyWinner": 25,
       "derbyLoser": 0,
-      "props": 0,
+      "props": 12.5,
       "faCup": 0,
       "eflCup": 0,
       "goldenBoot": 0,
-      "goldenGlove": 0,
+      "goldenGlove": 12.5,
       "firstSacked": 0,
       "bestPromoted": 0,
       "survivalPool": 0,
@@ -355,9 +355,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 225,
-      "net": 160,
-      "return": 2.4615384615384617
+      "totalPayout": 237.5,
+      "net": 172.5,
+      "return": 2.6538461538461537
     },
     {
       "place": 2,
@@ -941,25 +941,25 @@
       "place": 1,
       "club": "Arsenal",
       "played": 12,
-      "points": 29,
+      "points": 28,
       "wins": 9,
-      "draws": 2,
-      "losses": 1,
+      "draws": 1,
+      "losses": 2,
       "gf": 17,
-      "ga": 7,
-      "gd": 10
+      "ga": 8,
+      "gd": 9
     },
     {
       "place": 2,
       "club": "Man City",
       "played": 12,
-      "points": 23,
-      "wins": 7,
-      "draws": 2,
+      "points": 25,
+      "wins": 8,
+      "draws": 1,
       "losses": 3,
-      "gf": 22,
+      "gf": 23,
       "ga": 14,
-      "gd": 8
+      "gd": 9
     },
     {
       "place": 3,
@@ -3929,15 +3929,15 @@
         "club": "Man City",
         "entry": "Larkin"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
+      "result": "0 - 1",
+      "homeResult": "Loss",
+      "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "37'"
     },
     {
       "matchNumber": 125,
@@ -9950,11 +9950,13 @@
       "name": "Golden Glove",
       "payout": 25,
       "calculatedWinner": [
-        "Arsenal"
+        "Arsenal",
+        "Brighton"
       ],
       "override": [],
       "winner": [
-        "Arsenal"
+        "Arsenal",
+        "Brighton"
       ]
     },
     {
@@ -10867,7 +10869,7 @@
       "player": "Erling Haaland",
       "club": "Man City",
       "entry": "Larkin",
-      "current": 9,
+      "current": 10,
       "history": [
         0,
         2,
@@ -10880,7 +10882,7 @@
         9,
         9,
         9,
-        9
+        10
       ]
     },
     {
@@ -14089,7 +14091,7 @@
       "goalkeeper": "David Raya",
       "club": "Arsenal",
       "entry": "Dilks",
-      "current": 8,
+      "current": 7,
       "history": [
         1,
         2,
@@ -14102,7 +14104,7 @@
         6,
         7,
         7,
-        8
+        7
       ]
     },
     {
@@ -24871,11 +24873,11 @@
           "derbies": 0,
           "derbyWinner": 25,
           "derbyLoser": -25,
-          "props": 225,
+          "props": 212.5,
           "faCup": 0,
           "eflCup": 0,
           "goldenBoot": 0,
-          "goldenGlove": 25,
+          "goldenGlove": 12.5,
           "firstSacked": 0,
           "bestPromoted": 0,
           "survivalPool": 0,
@@ -24887,9 +24889,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 100,
-          "totalPayout": 777.8,
-          "net": 577.8,
-          "return": 2.889
+          "totalPayout": 765.3,
+          "net": 565.3,
+          "return": 2.8265
         },
         {
           "rank": 2,
@@ -24906,11 +24908,11 @@
           "derbies": 50,
           "derbyWinner": 50,
           "derbyLoser": 0,
-          "props": 0,
+          "props": 12.5,
           "faCup": 0,
           "eflCup": 0,
           "goldenBoot": 0,
-          "goldenGlove": 0,
+          "goldenGlove": 12.5,
           "firstSacked": 0,
           "bestPromoted": 0,
           "survivalPool": 0,
@@ -24922,9 +24924,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 311.4,
-          "net": 111.39999999999998,
-          "return": 0.5569999999999999
+          "totalPayout": 323.9,
+          "net": 123.89999999999998,
+          "return": 0.6194999999999999
         },
         {
           "rank": 3,
@@ -25153,11 +25155,11 @@
           "derbies": 0,
           "derbyWinner": 0,
           "derbyLoser": 0,
-          "props": 25,
+          "props": 12.5,
           "faCup": 0,
           "eflCup": 0,
           "goldenBoot": 0,
-          "goldenGlove": 25,
+          "goldenGlove": 12.5,
           "firstSacked": 0,
           "bestPromoted": 0,
           "survivalPool": 0,
@@ -25169,9 +25171,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 525,
-          "net": 458,
-          "return": 6.835820895522388
+          "totalPayout": 512.5,
+          "net": 445.5,
+          "return": 6.649253731343284
         },
         {
           "place": 3,
@@ -25185,11 +25187,11 @@
           "derbies": 25,
           "derbyWinner": 25,
           "derbyLoser": 0,
-          "props": 0,
+          "props": 12.5,
           "faCup": 0,
           "eflCup": 0,
           "goldenBoot": 0,
-          "goldenGlove": 0,
+          "goldenGlove": 12.5,
           "firstSacked": 0,
           "bestPromoted": 0,
           "survivalPool": 0,
@@ -25201,9 +25203,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 225,
-          "net": 160,
-          "return": 2.4615384615384617
+          "totalPayout": 237.5,
+          "net": 172.5,
+          "return": 2.6538461538461537
         },
         {
           "place": 2,
@@ -31300,6 +31302,16 @@
           "winnerPlace": 3,
           "loserPlace": 2,
           "gap": 1
+        },
+        {
+          "winner": "Man City",
+          "loser": "Arsenal",
+          "venue": "Away",
+          "score": "0 - 1",
+          "matchweek": 12,
+          "winnerPlace": 2,
+          "loserPlace": 1,
+          "gap": 1
         }
       ],
       "riseFall": [
@@ -31428,8 +31440,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 29,
-          "firstHalfPPM": 2.4166666666666665,
+          "firstHalfPoints": 28,
+          "firstHalfPPM": 2.3333333333333335,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -31582,8 +31594,8 @@
         {
           "club": "Man City",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 23,
-          "firstHalfPPM": 1.9166666666666667,
+          "firstHalfPoints": 25,
+          "firstHalfPPM": 2.0833333333333335,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
