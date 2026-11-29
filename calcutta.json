@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 5 complete, 4 in progress, 1 not started",
-    "generatedAt": "2026-11-29T07:28:25-08:00",
+    "generatedAt": "2026-11-29T07:35:03-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -21,7 +21,7 @@
       "luxuryTax": 0,
       "totalCost": 200,
       "tablePayout": 530,
-      "luxuryTaxRebate": 11.4,
+      "luxuryTaxRebate": 22.8,
       "derbies": 0,
       "derbyWinner": 25,
       "derbyLoser": -25,
@@ -41,9 +41,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 100,
-      "totalPayout": 753.9,
-      "net": 553.9,
-      "return": 2.7695
+      "totalPayout": 765.3,
+      "net": 565.3,
+      "return": 2.8265
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": 360,
+      "tablePayout": 350,
       "luxuryTaxRebate": 11.4,
       "derbies": 50,
       "derbyWinner": 50,
@@ -76,9 +76,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 433.9,
-      "net": 233.89999999999998,
-      "return": 1.1695
+      "totalPayout": 423.9,
+      "net": 223.89999999999998,
+      "return": 1.1195
     },
     {
       "rank": 4,
@@ -127,8 +127,8 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": 35,
-      "luxuryTaxRebate": 34.2,
+      "tablePayout": 55,
+      "luxuryTaxRebate": 22.8,
       "derbies": -25,
       "derbyWinner": 0,
       "derbyLoser": -25,
@@ -148,9 +148,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 44.2,
-      "net": -155.8,
-      "return": -0.779
+      "totalPayout": 52.80000000000001,
+      "net": -147.2,
+      "return": -0.736
     },
     {
       "rank": 3,
@@ -268,7 +268,7 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": 0,
+      "tablePayout": -10,
       "luxuryTaxRebate": 11.4,
       "derbies": -25,
       "derbyWinner": 0,
@@ -289,9 +289,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": -88.6,
-      "net": -288.6,
-      "return": -1.443
+      "totalPayout": -98.6,
+      "net": -298.6,
+      "return": -1.493
     }
   ],
   "clubs": [
@@ -488,12 +488,76 @@
       "return": -0.23414634146341468
     },
     {
-      "place": 7,
+      "place": 5,
       "entry": "Bishop/Foster",
       "club": "Bournemouth",
       "bid": 35,
       "luxuryTax": 0,
       "totalCost": 35,
+      "tablePayout": 60,
+      "luxuryTaxRebate": 11.4,
+      "derbies": 0,
+      "derbyWinner": 0,
+      "derbyLoser": 0,
+      "props": 0,
+      "faCup": 0,
+      "eflCup": 0,
+      "goldenBoot": 0,
+      "goldenGlove": 0,
+      "firstSacked": 0,
+      "bestPromoted": 0,
+      "survivalPool": 0,
+      "brexitPenalty": 0,
+      "brexitReward": 0,
+      "biggestRise": 0,
+      "biggestFall": 0,
+      "secondHalfSurge": 0,
+      "secondHalfCollapse": 0,
+      "biggestUpsetLoss": 0,
+      "biggestUpsetWin": 0,
+      "totalPayout": 71.4,
+      "net": 36.400000000000006,
+      "return": 1.0400000000000003
+    },
+    {
+      "place": 6,
+      "entry": "Machel/Machel",
+      "club": "Brentford",
+      "bid": 80,
+      "luxuryTax": 0,
+      "totalCost": 80,
+      "tablePayout": 50,
+      "luxuryTaxRebate": 11.4,
+      "derbies": 25,
+      "derbyWinner": 25,
+      "derbyLoser": 0,
+      "props": 0,
+      "faCup": 0,
+      "eflCup": 0,
+      "goldenBoot": 0,
+      "goldenGlove": 0,
+      "firstSacked": 0,
+      "bestPromoted": 0,
+      "survivalPool": 0,
+      "brexitPenalty": 0,
+      "brexitReward": 0,
+      "biggestRise": 0,
+      "biggestFall": 0,
+      "secondHalfSurge": 0,
+      "secondHalfCollapse": 0,
+      "biggestUpsetLoss": 0,
+      "biggestUpsetWin": 0,
+      "totalPayout": 86.4,
+      "net": 6.400000000000006,
+      "return": 0.08000000000000007
+    },
+    {
+      "place": 7,
+      "entry": "Nelson",
+      "club": "Leeds United",
+      "bid": 51,
+      "luxuryTax": 0,
+      "totalCost": 51,
       "tablePayout": 40,
       "luxuryTaxRebate": 11.4,
       "derbies": 0,
@@ -516,72 +580,8 @@
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
       "totalPayout": 51.4,
-      "net": 16.4,
-      "return": 0.4685714285714285
-    },
-    {
-      "place": 5,
-      "entry": "Machel/Machel",
-      "club": "Brentford",
-      "bid": 80,
-      "luxuryTax": 0,
-      "totalCost": 80,
-      "tablePayout": 60,
-      "luxuryTaxRebate": 11.4,
-      "derbies": 25,
-      "derbyWinner": 25,
-      "derbyLoser": 0,
-      "props": 0,
-      "faCup": 0,
-      "eflCup": 0,
-      "goldenBoot": 0,
-      "goldenGlove": 0,
-      "firstSacked": 0,
-      "bestPromoted": 0,
-      "survivalPool": 0,
-      "brexitPenalty": 0,
-      "brexitReward": 0,
-      "biggestRise": 0,
-      "biggestFall": 0,
-      "secondHalfSurge": 0,
-      "secondHalfCollapse": 0,
-      "biggestUpsetLoss": 0,
-      "biggestUpsetWin": 0,
-      "totalPayout": 96.4,
-      "net": 16.400000000000006,
-      "return": 0.20500000000000007
-    },
-    {
-      "place": 6,
-      "entry": "Nelson",
-      "club": "Leeds United",
-      "bid": 51,
-      "luxuryTax": 0,
-      "totalCost": 51,
-      "tablePayout": 50,
-      "luxuryTaxRebate": 11.4,
-      "derbies": 0,
-      "derbyWinner": 0,
-      "derbyLoser": 0,
-      "props": 0,
-      "faCup": 0,
-      "eflCup": 0,
-      "goldenBoot": 0,
-      "goldenGlove": 0,
-      "firstSacked": 0,
-      "bestPromoted": 0,
-      "survivalPool": 0,
-      "brexitPenalty": 0,
-      "brexitReward": 0,
-      "biggestRise": 0,
-      "biggestFall": 0,
-      "secondHalfSurge": 0,
-      "secondHalfCollapse": 0,
-      "biggestUpsetLoss": 0,
-      "biggestUpsetWin": 0,
-      "totalPayout": 61.4,
-      "net": 10.399999999999999,
-      "return": 0.20392156862745095
+      "net": 0.3999999999999986,
+      "return": 0.007843137254901933
     },
     {
       "place": 13,
@@ -712,7 +712,7 @@
       "return": 8.6
     },
     {
-      "place": 16,
+      "place": 15,
       "entry": "Larkin",
       "club": "Ipswich Town",
       "bid": 40,
@@ -744,14 +744,14 @@
       "return": -0.1
     },
     {
-      "place": 14,
+      "place": 17,
       "entry": "Bishop/Foster",
       "club": "Fulham",
       "bid": 27,
       "luxuryTax": 0,
       "totalCost": 27,
       "tablePayout": 0,
-      "luxuryTaxRebate": 11.4,
+      "luxuryTaxRebate": 0,
       "derbies": -25,
       "derbyWinner": 0,
       "derbyLoser": -25,
@@ -771,19 +771,19 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": -13.6,
-      "net": -40.6,
-      "return": -1.5037037037037038
+      "totalPayout": -25,
+      "net": -52,
+      "return": -1.9259259259259258
     },
     {
-      "place": 15,
+      "place": 14,
       "entry": "Dilks",
       "club": "Nott'm Forest",
       "bid": 66,
       "luxuryTax": 0,
       "totalCost": 66,
       "tablePayout": 0,
-      "luxuryTaxRebate": 0,
+      "luxuryTaxRebate": 11.4,
       "derbies": 0,
       "derbyWinner": 25,
       "derbyLoser": -25,
@@ -803,12 +803,12 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 100,
-      "totalPayout": 100,
-      "net": 34,
-      "return": 0.5151515151515151
+      "totalPayout": 111.4,
+      "net": 45.400000000000006,
+      "return": 0.687878787878788
     },
     {
-      "place": 17,
+      "place": 16,
       "entry": "Hasz/Baby",
       "club": "Coventry City",
       "bid": 12,
@@ -987,6 +987,18 @@
     },
     {
       "place": 5,
+      "club": "Bournemouth",
+      "played": 12,
+      "points": 21,
+      "wins": 6,
+      "draws": 3,
+      "losses": 3,
+      "gf": 20,
+      "ga": 15,
+      "gd": 5
+    },
+    {
+      "place": 6,
       "club": "Brentford",
       "played": 12,
       "points": 20,
@@ -998,7 +1010,7 @@
       "gd": 13
     },
     {
-      "place": 6,
+      "place": 7,
       "club": "Leeds United",
       "played": 12,
       "points": 20,
@@ -1008,18 +1020,6 @@
       "gf": 17,
       "ga": 9,
       "gd": 8
-    },
-    {
-      "place": 7,
-      "club": "Bournemouth",
-      "played": 12,
-      "points": 19,
-      "wins": 5,
-      "draws": 4,
-      "losses": 3,
-      "gf": 19,
-      "ga": 15,
-      "gd": 4
     },
     {
       "place": 8,
@@ -1095,18 +1095,6 @@
     },
     {
       "place": 14,
-      "club": "Fulham",
-      "played": 12,
-      "points": 12,
-      "wins": 2,
-      "draws": 6,
-      "losses": 4,
-      "gf": 12,
-      "ga": 14,
-      "gd": -2
-    },
-    {
-      "place": 15,
       "club": "Nott'm Forest",
       "played": 12,
       "points": 12,
@@ -1118,7 +1106,7 @@
       "gd": -5
     },
     {
-      "place": 16,
+      "place": 15,
       "club": "Ipswich Town",
       "played": 12,
       "points": 12,
@@ -1130,7 +1118,7 @@
       "gd": -7
     },
     {
-      "place": 17,
+      "place": 16,
       "club": "Coventry City",
       "played": 12,
       "points": 12,
@@ -1140,6 +1128,18 @@
       "gf": 13,
       "ga": 24,
       "gd": -11
+    },
+    {
+      "place": 17,
+      "club": "Fulham",
+      "played": 12,
+      "points": 11,
+      "wins": 2,
+      "draws": 5,
+      "losses": 5,
+      "gf": 12,
+      "ga": 15,
+      "gd": -3
     },
     {
       "place": 18,
@@ -3845,7 +3845,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "In Progress",
-      "matchClock": "64'"
+      "matchClock": "70'"
     },
     {
       "matchNumber": 113,
@@ -3868,7 +3868,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "64'"
+      "matchClock": "70'"
     },
     {
       "matchNumber": 115,
@@ -3883,15 +3883,15 @@
         "club": "Bournemouth",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 1",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
+      "result": "1 - 2",
+      "homeResult": "Loss",
+      "awayResult": "Win",
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "62'"
+      "matchClock": "68'"
     },
     {
       "matchNumber": 120,
@@ -3914,7 +3914,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "In Progress",
-      "matchClock": "64'"
+      "matchClock": "70'"
     },
     {
       "matchNumber": 111,
@@ -11486,6 +11486,26 @@
       ]
     },
     {
+      "player": "Justin Kluivert",
+      "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Liam Delap",
       "club": "Nott'm Forest",
       "entry": "Dilks",
@@ -11861,26 +11881,6 @@
         2,
         2,
         2,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Justin Kluivert",
-      "club": "Bournemouth",
-      "entry": "Bishop/Foster",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
         2,
         2
       ]
@@ -24829,7 +24829,7 @@
           "luxuryTax": 0,
           "totalCost": 200,
           "tablePayout": 530,
-          "luxuryTaxRebate": 11.4,
+          "luxuryTaxRebate": 22.8,
           "derbies": 0,
           "derbyWinner": 25,
           "derbyLoser": -25,
@@ -24849,9 +24849,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 100,
-          "totalPayout": 753.9,
-          "net": 553.9,
-          "return": 2.7695
+          "totalPayout": 765.3,
+          "net": 565.3,
+          "return": 2.8265
         },
         {
           "rank": 2,
@@ -24863,7 +24863,7 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": 360,
+          "tablePayout": 350,
           "luxuryTaxRebate": 11.4,
           "derbies": 50,
           "derbyWinner": 50,
@@ -24884,9 +24884,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 433.9,
-          "net": 233.89999999999998,
-          "return": 1.1695
+          "totalPayout": 423.9,
+          "net": 223.89999999999998,
+          "return": 1.1195
         },
         {
           "rank": 4,
@@ -24935,8 +24935,8 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": 35,
-          "luxuryTaxRebate": 34.2,
+          "tablePayout": 55,
+          "luxuryTaxRebate": 22.8,
           "derbies": -25,
           "derbyWinner": 0,
           "derbyLoser": -25,
@@ -24956,9 +24956,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 44.2,
-          "net": -155.8,
-          "return": -0.779
+          "totalPayout": 52.80000000000001,
+          "net": -147.2,
+          "return": -0.736
         },
         {
           "rank": 3,
@@ -25076,7 +25076,7 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": 0,
+          "tablePayout": -10,
           "luxuryTaxRebate": 11.4,
           "derbies": -25,
           "derbyWinner": 0,
@@ -25097,9 +25097,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": -88.6,
-          "net": -288.6,
-          "return": -1.443
+          "totalPayout": -98.6,
+          "net": -298.6,
+          "return": -1.493
         }
       ],
       "clubs": [
@@ -25296,12 +25296,76 @@
           "return": -0.23414634146341468
         },
         {
-          "place": 7,
+          "place": 5,
           "entry": "Bishop/Foster",
           "club": "Bournemouth",
           "bid": 35,
           "luxuryTax": 0,
           "totalCost": 35,
+          "tablePayout": 60,
+          "luxuryTaxRebate": 11.4,
+          "derbies": 0,
+          "derbyWinner": 0,
+          "derbyLoser": 0,
+          "props": 0,
+          "faCup": 0,
+          "eflCup": 0,
+          "goldenBoot": 0,
+          "goldenGlove": 0,
+          "firstSacked": 0,
+          "bestPromoted": 0,
+          "survivalPool": 0,
+          "brexitPenalty": 0,
+          "brexitReward": 0,
+          "biggestRise": 0,
+          "biggestFall": 0,
+          "secondHalfSurge": 0,
+          "secondHalfCollapse": 0,
+          "biggestUpsetLoss": 0,
+          "biggestUpsetWin": 0,
+          "totalPayout": 71.4,
+          "net": 36.400000000000006,
+          "return": 1.0400000000000003
+        },
+        {
+          "place": 6,
+          "entry": "Machel/Machel",
+          "club": "Brentford",
+          "bid": 80,
+          "luxuryTax": 0,
+          "totalCost": 80,
+          "tablePayout": 50,
+          "luxuryTaxRebate": 11.4,
+          "derbies": 25,
+          "derbyWinner": 25,
+          "derbyLoser": 0,
+          "props": 0,
+          "faCup": 0,
+          "eflCup": 0,
+          "goldenBoot": 0,
+          "goldenGlove": 0,
+          "firstSacked": 0,
+          "bestPromoted": 0,
+          "survivalPool": 0,
+          "brexitPenalty": 0,
+          "brexitReward": 0,
+          "biggestRise": 0,
+          "biggestFall": 0,
+          "secondHalfSurge": 0,
+          "secondHalfCollapse": 0,
+          "biggestUpsetLoss": 0,
+          "biggestUpsetWin": 0,
+          "totalPayout": 86.4,
+          "net": 6.400000000000006,
+          "return": 0.08000000000000007
+        },
+        {
+          "place": 7,
+          "entry": "Nelson",
+          "club": "Leeds United",
+          "bid": 51,
+          "luxuryTax": 0,
+          "totalCost": 51,
           "tablePayout": 40,
           "luxuryTaxRebate": 11.4,
           "derbies": 0,
@@ -25324,72 +25388,8 @@
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
           "totalPayout": 51.4,
-          "net": 16.4,
-          "return": 0.4685714285714285
-        },
-        {
-          "place": 5,
-          "entry": "Machel/Machel",
-          "club": "Brentford",
-          "bid": 80,
-          "luxuryTax": 0,
-          "totalCost": 80,
-          "tablePayout": 60,
-          "luxuryTaxRebate": 11.4,
-          "derbies": 25,
-          "derbyWinner": 25,
-          "derbyLoser": 0,
-          "props": 0,
-          "faCup": 0,
-          "eflCup": 0,
-          "goldenBoot": 0,
-          "goldenGlove": 0,
-          "firstSacked": 0,
-          "bestPromoted": 0,
-          "survivalPool": 0,
-          "brexitPenalty": 0,
-          "brexitReward": 0,
-          "biggestRise": 0,
-          "biggestFall": 0,
-          "secondHalfSurge": 0,
-          "secondHalfCollapse": 0,
-          "biggestUpsetLoss": 0,
-          "biggestUpsetWin": 0,
-          "totalPayout": 96.4,
-          "net": 16.400000000000006,
-          "return": 0.20500000000000007
-        },
-        {
-          "place": 6,
-          "entry": "Nelson",
-          "club": "Leeds United",
-          "bid": 51,
-          "luxuryTax": 0,
-          "totalCost": 51,
-          "tablePayout": 50,
-          "luxuryTaxRebate": 11.4,
-          "derbies": 0,
-          "derbyWinner": 0,
-          "derbyLoser": 0,
-          "props": 0,
-          "faCup": 0,
-          "eflCup": 0,
-          "goldenBoot": 0,
-          "goldenGlove": 0,
-          "firstSacked": 0,
-          "bestPromoted": 0,
-          "survivalPool": 0,
-          "brexitPenalty": 0,
-          "brexitReward": 0,
-          "biggestRise": 0,
-          "biggestFall": 0,
-          "secondHalfSurge": 0,
-          "secondHalfCollapse": 0,
-          "biggestUpsetLoss": 0,
-          "biggestUpsetWin": 0,
-          "totalPayout": 61.4,
-          "net": 10.399999999999999,
-          "return": 0.20392156862745095
+          "net": 0.3999999999999986,
+          "return": 0.007843137254901933
         },
         {
           "place": 13,
@@ -25520,7 +25520,7 @@
           "return": 8.6
         },
         {
-          "place": 16,
+          "place": 15,
           "entry": "Larkin",
           "club": "Ipswich Town",
           "bid": 40,
@@ -25552,14 +25552,14 @@
           "return": -0.1
         },
         {
-          "place": 14,
+          "place": 17,
           "entry": "Bishop/Foster",
           "club": "Fulham",
           "bid": 27,
           "luxuryTax": 0,
           "totalCost": 27,
           "tablePayout": 0,
-          "luxuryTaxRebate": 11.4,
+          "luxuryTaxRebate": 0,
           "derbies": -25,
           "derbyWinner": 0,
           "derbyLoser": -25,
@@ -25579,19 +25579,19 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": -13.6,
-          "net": -40.6,
-          "return": -1.5037037037037038
+          "totalPayout": -25,
+          "net": -52,
+          "return": -1.9259259259259258
         },
         {
-          "place": 15,
+          "place": 14,
           "entry": "Dilks",
           "club": "Nott'm Forest",
           "bid": 66,
           "luxuryTax": 0,
           "totalCost": 66,
           "tablePayout": 0,
-          "luxuryTaxRebate": 0,
+          "luxuryTaxRebate": 11.4,
           "derbies": 0,
           "derbyWinner": 25,
           "derbyLoser": -25,
@@ -25611,12 +25611,12 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 100,
-          "totalPayout": 100,
-          "net": 34,
-          "return": 0.5151515151515151
+          "totalPayout": 111.4,
+          "net": 45.400000000000006,
+          "return": 0.687878787878788
         },
         {
-          "place": 17,
+          "place": 16,
           "entry": "Hasz/Baby",
           "club": "Coventry City",
           "bid": 12,
@@ -31019,9 +31019,9 @@
           "venue": "Home",
           "score": "3 - 1",
           "matchweek": 10,
-          "winnerPlace": 15,
+          "winnerPlace": 14,
           "loserPlace": 3,
-          "gap": 12
+          "gap": 11
         },
         {
           "winner": "Aston Villa",
@@ -31054,6 +31054,16 @@
           "gap": 9
         },
         {
+          "winner": "Fulham",
+          "loser": "Hull City",
+          "venue": "Home",
+          "score": "1 - 0",
+          "matchweek": 7,
+          "winnerPlace": 17,
+          "loserPlace": 9,
+          "gap": 8
+        },
+        {
           "winner": "Sunderland",
           "loser": "Chelsea",
           "venue": "Home",
@@ -31074,11 +31084,21 @@
           "gap": 7
         },
         {
+          "winner": "Chelsea",
+          "loser": "Bournemouth",
+          "venue": "Home",
+          "score": "5 - 1",
+          "matchweek": 6,
+          "winnerPlace": 11,
+          "loserPlace": 5,
+          "gap": 6
+        },
+        {
           "winner": "Crystal Palace",
-          "loser": "Fulham",
-          "venue": "Away",
-          "score": "2 - 3",
-          "matchweek": 3,
+          "loser": "Nott'm Forest",
+          "venue": "Home",
+          "score": "3 - 1",
+          "matchweek": 6,
           "winnerPlace": 20,
           "loserPlace": 14,
           "gap": 6
@@ -31094,36 +31114,6 @@
           "gap": 5
         },
         {
-          "winner": "Crystal Palace",
-          "loser": "Nott'm Forest",
-          "venue": "Home",
-          "score": "3 - 1",
-          "matchweek": 6,
-          "winnerPlace": 20,
-          "loserPlace": 15,
-          "gap": 5
-        },
-        {
-          "winner": "Coventry City",
-          "loser": "Newcastle",
-          "venue": "Home",
-          "score": "4 - 1",
-          "matchweek": 6,
-          "winnerPlace": 17,
-          "loserPlace": 12,
-          "gap": 5
-        },
-        {
-          "winner": "Fulham",
-          "loser": "Hull City",
-          "venue": "Home",
-          "score": "1 - 0",
-          "matchweek": 7,
-          "winnerPlace": 14,
-          "loserPlace": 9,
-          "gap": 5
-        },
-        {
           "winner": "Newcastle",
           "loser": "Tottenham",
           "venue": "Away",
@@ -31134,43 +31124,33 @@
           "gap": 4
         },
         {
-          "winner": "Sunderland",
-          "loser": "Fulham",
-          "venue": "Home",
-          "score": "1 - 0",
-          "matchweek": 2,
-          "winnerPlace": 18,
-          "loserPlace": 14,
-          "gap": 4
-        },
-        {
-          "winner": "Chelsea",
-          "loser": "Bournemouth",
-          "venue": "Home",
-          "score": "5 - 1",
-          "matchweek": 6,
-          "winnerPlace": 11,
-          "loserPlace": 7,
-          "gap": 4
-        },
-        {
-          "winner": "Nott'm Forest",
-          "loser": "Chelsea",
-          "venue": "Home",
-          "score": "3 - 2",
-          "matchweek": 12,
-          "winnerPlace": 15,
-          "loserPlace": 11,
-          "gap": 4
-        },
-        {
           "winner": "Man United",
           "loser": "Ipswich Town",
           "venue": "Home",
           "score": "5 - 2",
           "matchweek": 2,
           "winnerPlace": 19,
-          "loserPlace": 16,
+          "loserPlace": 15,
+          "gap": 4
+        },
+        {
+          "winner": "Coventry City",
+          "loser": "Newcastle",
+          "venue": "Home",
+          "score": "4 - 1",
+          "matchweek": 6,
+          "winnerPlace": 16,
+          "loserPlace": 12,
+          "gap": 4
+        },
+        {
+          "winner": "Crystal Palace",
+          "loser": "Fulham",
+          "venue": "Away",
+          "score": "2 - 3",
+          "matchweek": 3,
+          "winnerPlace": 20,
+          "loserPlace": 17,
           "gap": 3
         },
         {
@@ -31185,13 +31165,13 @@
         },
         {
           "winner": "Nott'm Forest",
-          "loser": "Aston Villa",
-          "venue": "Away",
-          "score": "1 - 2",
-          "matchweek": 4,
-          "winnerPlace": 15,
-          "loserPlace": 13,
-          "gap": 2
+          "loser": "Chelsea",
+          "venue": "Home",
+          "score": "3 - 2",
+          "matchweek": 12,
+          "winnerPlace": 14,
+          "loserPlace": 11,
+          "gap": 3
         },
         {
           "winner": "Coventry City",
@@ -31199,16 +31179,6 @@
           "venue": "Away",
           "score": "0 - 1",
           "matchweek": 5,
-          "winnerPlace": 17,
-          "loserPlace": 15,
-          "gap": 2
-        },
-        {
-          "winner": "Ipswich Town",
-          "loser": "Fulham",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 6,
           "winnerPlace": 16,
           "loserPlace": 14,
           "gap": 2
@@ -31222,6 +31192,26 @@
           "winnerPlace": 4,
           "loserPlace": 2,
           "gap": 2
+        },
+        {
+          "winner": "Sunderland",
+          "loser": "Fulham",
+          "venue": "Home",
+          "score": "1 - 0",
+          "matchweek": 2,
+          "winnerPlace": 18,
+          "loserPlace": 17,
+          "gap": 1
+        },
+        {
+          "winner": "Nott'm Forest",
+          "loser": "Aston Villa",
+          "venue": "Away",
+          "score": "1 - 2",
+          "matchweek": 4,
+          "winnerPlace": 14,
+          "loserPlace": 13,
+          "gap": 1
         },
         {
           "winner": "Brighton",
@@ -31254,13 +31244,13 @@
           "gap": 1
         },
         {
-          "winner": "Bournemouth",
-          "loser": "Leeds United",
-          "venue": "Home",
-          "score": "2 - 0",
-          "matchweek": 9,
-          "winnerPlace": 7,
-          "loserPlace": 6,
+          "winner": "Fulham",
+          "loser": "Coventry City",
+          "venue": "Away",
+          "score": "0 - 1",
+          "matchweek": 8,
+          "winnerPlace": 17,
+          "loserPlace": 16,
           "gap": 1
         }
       ],
@@ -31273,9 +31263,9 @@
         },
         {
           "club": "Leeds United",
-          "place": 6,
+          "place": 7,
           "lastSeasonPlace": 14,
-          "change": 8
+          "change": 7
         },
         {
           "club": "Brighton",
@@ -31285,9 +31275,9 @@
         },
         {
           "club": "Brentford",
-          "place": 5,
+          "place": 6,
           "lastSeasonPlace": 9,
-          "change": 4
+          "change": 3
         },
         {
           "club": "Everton",
@@ -31296,15 +31286,21 @@
           "change": 3
         },
         {
-          "club": "Liverpool",
-          "place": 4,
-          "lastSeasonPlace": 5,
+          "club": "Nott'm Forest",
+          "place": 14,
+          "lastSeasonPlace": 16,
+          "change": 2
+        },
+        {
+          "club": "Bournemouth",
+          "place": 5,
+          "lastSeasonPlace": 6,
           "change": 1
         },
         {
-          "club": "Nott'm Forest",
-          "place": 15,
-          "lastSeasonPlace": 16,
+          "club": "Liverpool",
+          "place": 4,
+          "lastSeasonPlace": 5,
           "change": 1
         },
         {
@@ -31315,7 +31311,7 @@
         },
         {
           "club": "Coventry City",
-          "place": 17,
+          "place": 16,
           "lastSeasonPlace": "Promoted",
           "change": 0
         },
@@ -31327,7 +31323,7 @@
         },
         {
           "club": "Ipswich Town",
-          "place": 16,
+          "place": 15,
           "lastSeasonPlace": "Promoted",
           "change": 0
         },
@@ -31336,12 +31332,6 @@
           "place": 12,
           "lastSeasonPlace": 12,
           "change": 0
-        },
-        {
-          "club": "Bournemouth",
-          "place": 7,
-          "lastSeasonPlace": 6,
-          "change": -1
         },
         {
           "club": "Chelsea",
@@ -31356,16 +31346,16 @@
           "change": -1
         },
         {
-          "club": "Fulham",
-          "place": 14,
-          "lastSeasonPlace": 11,
-          "change": -3
-        },
-        {
           "club": "Crystal Palace",
           "place": 20,
           "lastSeasonPlace": 15,
           "change": -5
+        },
+        {
+          "club": "Fulham",
+          "place": 17,
+          "lastSeasonPlace": 11,
+          "change": -6
         },
         {
           "club": "Aston Villa",
@@ -31412,8 +31402,8 @@
         {
           "club": "Bournemouth",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 19,
-          "firstHalfPPM": 1.5833333333333333,
+          "firstHalfPoints": 21,
+          "firstHalfPPM": 1.75,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -31489,8 +31479,8 @@
         {
           "club": "Fulham",
           "firstHalfPlayed": 12,
-          "firstHalfPoints": 12,
-          "firstHalfPPM": 1,
+          "firstHalfPoints": 11,
+          "firstHalfPPM": 0.9166666666666666,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -31627,7 +31617,7 @@
         {
           "club": "Ipswich Town",
           "entry": "Larkin",
-          "place": 16,
+          "place": 15,
           "played": 12,
           "wins": 3,
           "draws": 3,
@@ -31642,7 +31632,7 @@
         {
           "club": "Coventry City",
           "entry": "Hasz/Baby",
-          "place": 17,
+          "place": 16,
           "played": 12,
           "wins": 4,
           "draws": 0,
