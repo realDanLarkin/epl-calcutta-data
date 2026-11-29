@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 5 complete, 4 in progress, 1 not started",
-    "generatedAt": "2026-11-29T06:23:05-08:00",
+    "generatedAt": "2026-11-29T06:36:30-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1017,8 +1017,8 @@
       "wins": 5,
       "draws": 4,
       "losses": 3,
-      "gf": 18,
-      "ga": 14,
+      "gf": 19,
+      "ga": 15,
       "gd": 4
     },
     {
@@ -1101,8 +1101,8 @@
       "wins": 2,
       "draws": 6,
       "losses": 4,
-      "gf": 11,
-      "ga": 13,
+      "gf": 12,
+      "ga": 14,
       "gd": -2
     },
     {
@@ -3845,7 +3845,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "In Progress",
-      "matchClock": "18'"
+      "matchClock": "31'"
     },
     {
       "matchNumber": 113,
@@ -3868,7 +3868,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "17'"
+      "matchClock": "30'"
     },
     {
       "matchNumber": 115,
@@ -3883,15 +3883,15 @@
         "club": "Bournemouth",
         "entry": "Bishop/Foster"
       },
-      "result": "0 - 0",
+      "result": "1 - 1",
       "homeResult": "Draw",
       "awayResult": "Draw",
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "17'"
+      "matchClock": "30'"
     },
     {
       "matchNumber": 120,
@@ -3914,7 +3914,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "In Progress",
-      "matchClock": "18'"
+      "matchClock": "31'"
     },
     {
       "matchNumber": 111,
@@ -10928,6 +10928,26 @@
       ]
     },
     {
+      "player": "Marcus Tavernier",
+      "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 6,
+      "history": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
       "player": "Nicolas Jackson",
       "club": "Aston Villa",
       "entry": "Brennan",
@@ -10965,26 +10985,6 @@
         5,
         6,
         6
-      ]
-    },
-    {
-      "player": "Marcus Tavernier",
-      "club": "Bournemouth",
-      "entry": "Bishop/Foster",
-      "current": 5,
-      "history": [
-        1,
-        1,
-        2,
-        3,
-        3,
-        3,
-        4,
-        5,
-        5,
-        5,
-        5,
-        5
       ]
     },
     {
@@ -11628,6 +11628,26 @@
       ]
     },
     {
+      "player": "Rodrigo Muniz",
+      "club": "Fulham",
+      "entry": "Bishop/Foster",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Emmanuel Emegha",
       "club": "Chelsea",
       "entry": "Evans/Newell",
@@ -12242,26 +12262,6 @@
         0,
         0,
         1,
-        1,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Rodrigo Muniz",
-      "club": "Fulham",
-      "entry": "Bishop/Foster",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         2,
         2
@@ -14150,26 +14150,6 @@
       ]
     },
     {
-      "goalkeeper": "Djordje Petrovic",
-      "club": "Bournemouth",
-      "entry": "Bishop/Foster",
-      "current": 5,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        3,
-        3,
-        4,
-        5
-      ]
-    },
-    {
       "goalkeeper": "James Trafford",
       "club": "Leeds United",
       "entry": "Nelson",
@@ -14230,22 +14210,22 @@
       ]
     },
     {
-      "goalkeeper": "Bernd Leno",
-      "club": "Fulham",
+      "goalkeeper": "Djordje Petrovic",
+      "club": "Bournemouth",
       "entry": "Bishop/Foster",
       "current": 4,
       "history": [
         0,
         0,
         0,
-        1,
-        1,
+        0,
+        0,
+        0,
         1,
         2,
         3,
         3,
-        3,
-        3,
+        4,
         4
       ]
     },
@@ -14286,6 +14266,26 @@
         2,
         2,
         2,
+        3
+      ]
+    },
+    {
+      "goalkeeper": "Bernd Leno",
+      "club": "Fulham",
+      "entry": "Bishop/Foster",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
         3
       ]
     },
