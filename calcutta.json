@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-11-29T09:14:57-08:00",
+    "generatedAt": "2026-11-29T09:21:21-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3937,7 +3937,7 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "In Progress",
-      "matchClock": "44'"
+      "matchClock": "HT"
     },
     {
       "matchNumber": 125,
