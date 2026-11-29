@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 12,
     "status": "In Progress - 4 complete, 1 in progress, 5 not started",
-    "generatedAt": "2026-11-29T05:24:55-08:00",
+    "generatedAt": "2026-11-29T05:31:19-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3822,7 +3822,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "66'"
+      "matchClock": "72'"
     },
     {
       "matchNumber": 112,
