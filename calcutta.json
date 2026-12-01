@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2026-12-01T13:45:49-08:00",
+    "generatedAt": "2026-12-01T13:52:27-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1101,9 +1101,9 @@
       "wins": 5,
       "draws": 0,
       "losses": 8,
-      "gf": 14,
+      "gf": 15,
       "ga": 24,
-      "gd": -10
+      "gd": -9
     },
     {
       "place": 15,
@@ -1126,8 +1126,8 @@
       "draws": 3,
       "losses": 7,
       "gf": 17,
-      "ga": 25,
-      "gd": -8
+      "ga": 26,
+      "gd": -9
     },
     {
       "place": 17,
@@ -3952,15 +3952,15 @@
         "club": "Ipswich Town",
         "entry": "Larkin"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "86'"
+      "matchClock": "90'+3'"
     },
     {
       "matchNumber": 124,
@@ -12441,6 +12441,27 @@
       ]
     },
     {
+      "player": "Brandon Thomas-Asante",
+      "club": "Coventry City",
+      "entry": "Hasz/Baby",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
       "player": "Semi Ajayi",
       "club": "Hull City",
       "entry": "Evans/Newell",
@@ -14264,27 +14285,6 @@
         0,
         0,
         1,
-        1
-      ]
-    },
-    {
-      "player": "Brandon Thomas-Asante",
-      "club": "Coventry City",
-      "entry": "Hasz/Baby",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1
       ]
     }
@@ -33468,9 +33468,9 @@
           "wins": 5,
           "draws": 0,
           "losses": 8,
-          "goalsFor": 14,
+          "goalsFor": 15,
           "goalsAgainst": 24,
-          "goalDifference": -10,
+          "goalDifference": -9,
           "points": 15,
           "pointsVsRelegation": 6,
           "status": "Safe"
@@ -33484,8 +33484,8 @@
           "draws": 3,
           "losses": 7,
           "goalsFor": 17,
-          "goalsAgainst": 25,
-          "goalDifference": -8,
+          "goalsAgainst": 26,
+          "goalDifference": -9,
           "points": 12,
           "pointsVsRelegation": 3,
           "status": "Safe"
