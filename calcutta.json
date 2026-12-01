@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2026-12-01T13:26:29-08:00",
+    "generatedAt": "2026-12-01T13:32:54-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3960,7 +3960,7 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "67'"
+      "matchClock": "73'"
     },
     {
       "matchNumber": 124,
