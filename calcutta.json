@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 1 complete, 8 in progress, 1 not started",
-    "generatedAt": "2026-12-02T12:55:40-08:00",
+    "generatedAt": "2026-12-02T13:02:18-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3983,7 +3983,7 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "68'"
+      "matchClock": "75'"
     },
     {
       "matchNumber": 126,
@@ -4006,7 +4006,7 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "58'"
+      "matchClock": "65'"
     },
     {
       "matchNumber": 127,
@@ -4029,7 +4029,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "66'"
+      "matchClock": "73'"
     },
     {
       "matchNumber": 128,
@@ -4052,7 +4052,7 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "67'"
+      "matchClock": "74'"
     },
     {
       "matchNumber": 121,
@@ -4075,7 +4075,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "40'"
+      "matchClock": "45'+2'"
     },
     {
       "matchNumber": 122,
@@ -4098,7 +4098,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "40'"
+      "matchClock": "45'+2'"
     },
     {
       "matchNumber": 123,
@@ -4121,7 +4121,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "40'"
+      "matchClock": "45'+2'"
     },
     {
       "matchNumber": 129,
@@ -4144,7 +4144,7 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "40'"
+      "matchClock": "45'+2'"
     },
     {
       "matchNumber": 130,
