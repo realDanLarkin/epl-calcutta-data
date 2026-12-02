@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 5 complete, 4 in progress, 1 not started",
-    "generatedAt": "2026-12-02T13:55:32-08:00",
+    "generatedAt": "2026-12-02T14:02:17-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1041,8 +1041,8 @@
       "wins": 5,
       "draws": 4,
       "losses": 4,
-      "gf": 17,
-      "ga": 18,
+      "gf": 18,
+      "ga": 19,
       "gd": -1
     },
     {
@@ -1161,8 +1161,8 @@
       "wins": 1,
       "draws": 5,
       "losses": 7,
-      "gf": 14,
-      "ga": 28,
+      "gf": 15,
+      "ga": 29,
       "gd": -14
     },
     {
@@ -4075,7 +4075,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "84'"
+      "matchClock": "90'"
     },
     {
       "matchNumber": 122,
@@ -4098,7 +4098,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "80'"
+      "matchClock": "87'"
     },
     {
       "matchNumber": 123,
@@ -4136,15 +4136,15 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "1 - 0",
+      "result": "2 - 1",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
-      "awayGoals": 0,
+      "homeGoals": 2,
+      "awayGoals": 1,
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "83'"
+      "matchClock": "89'"
     },
     {
       "matchNumber": 130,
@@ -10950,6 +10950,27 @@
       ]
     },
     {
+      "player": "Harvey Barnes",
+      "club": "Newcastle",
+      "entry": "Brennan",
+      "current": 6,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
       "player": "Nicolas Jackson",
       "club": "Aston Villa",
       "entry": "Brennan",
@@ -11093,27 +11114,6 @@
         3,
         4,
         5,
-        5
-      ]
-    },
-    {
-      "player": "Harvey Barnes",
-      "club": "Newcastle",
-      "entry": "Brennan",
-      "current": 5,
-      "history": [
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        3,
-        4,
         5
       ]
     },
@@ -14434,6 +14434,27 @@
         0,
         1
       ]
+    },
+    {
+      "player": "Luke Shaw",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     }
   ],
   "goldenGlove": [
@@ -14648,27 +14669,6 @@
       ]
     },
     {
-      "goalkeeper": "Lukas Hornícek",
-      "club": "Newcastle",
-      "entry": "Brennan",
-      "current": 4,
-      "history": [
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        3,
-        4
-      ]
-    },
-    {
       "goalkeeper": "Robin Roefs",
       "club": "Sunderland",
       "entry": "Bishop/Foster",
@@ -14687,6 +14687,27 @@
         4,
         4,
         4
+      ]
+    },
+    {
+      "goalkeeper": "Lukas Hornícek",
+      "club": "Newcastle",
+      "entry": "Brennan",
+      "current": 3,
+      "history": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
       ]
     },
     {
