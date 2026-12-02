@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 13,
-    "status": "In Progress - 4 complete, 5 in progress, 1 not started",
-    "generatedAt": "2026-12-02T13:28:57-08:00",
+    "status": "In Progress - 5 complete, 4 in progress, 1 not started",
+    "generatedAt": "2026-12-02T13:35:32-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4005,8 +4005,8 @@
       "awayGoals": 1,
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Matz Sels",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+1'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 127,
@@ -4075,7 +4075,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "57'"
+      "matchClock": "64'"
     },
     {
       "matchNumber": 122,
@@ -4098,7 +4098,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "54'"
+      "matchClock": "60'"
     },
     {
       "matchNumber": 123,
@@ -4121,7 +4121,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "55'"
+      "matchClock": "62'"
     },
     {
       "matchNumber": 129,
@@ -4144,7 +4144,7 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "63'"
     },
     {
       "matchNumber": 130,
