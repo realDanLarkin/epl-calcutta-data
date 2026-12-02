@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 1 complete, 8 in progress, 1 not started",
-    "generatedAt": "2026-12-02T13:08:56-08:00",
+    "generatedAt": "2026-12-02T13:15:29-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -3983,7 +3983,7 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "81'"
+      "matchClock": "88'"
     },
     {
       "matchNumber": 126,
@@ -4006,7 +4006,7 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "71'"
+      "matchClock": "78'"
     },
     {
       "matchNumber": 127,
@@ -4029,7 +4029,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "79'"
+      "matchClock": "86'"
     },
     {
       "matchNumber": 128,
@@ -4052,7 +4052,7 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "80'"
+      "matchClock": "87'"
     },
     {
       "matchNumber": 121,
