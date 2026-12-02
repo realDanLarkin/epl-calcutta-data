@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-02T12:01:33-08:00",
+    "generatedAt": "2026-12-02T12:08:15-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -965,13 +965,13 @@
       "place": 3,
       "club": "Liverpool",
       "played": 13,
-      "points": 25,
-      "wins": 7,
-      "draws": 4,
+      "points": 23,
+      "wins": 6,
+      "draws": 5,
       "losses": 2,
       "gf": 20,
-      "ga": 11,
-      "gd": 9
+      "ga": 12,
+      "gd": 8
     },
     {
       "place": 4,
@@ -1145,13 +1145,13 @@
       "place": 18,
       "club": "Sunderland",
       "played": 13,
-      "points": 9,
+      "points": 10,
       "wins": 2,
-      "draws": 3,
-      "losses": 8,
-      "gf": 8,
+      "draws": 4,
+      "losses": 7,
+      "gf": 9,
       "ga": 20,
-      "gd": -12
+      "gd": -11
     },
     {
       "place": 19,
@@ -3983,7 +3983,7 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 126,
@@ -4006,7 +4006,7 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "37'"
     },
     {
       "matchNumber": 127,
@@ -4021,15 +4021,15 @@
         "club": "Sunderland",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 0",
-      "homeResult": "Win",
-      "awayResult": "Loss",
+      "result": "1 - 1",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 128,
@@ -4052,7 +4052,7 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "30'"
+      "matchClock": "37'"
     },
     {
       "matchNumber": 121,
@@ -11958,6 +11958,27 @@
       ]
     },
     {
+      "player": "Wilson Isidor",
+      "club": "Sunderland",
+      "entry": "Bishop/Foster",
+      "current": 2,
+      "history": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
       "player": "Malick Yalcouyé",
       "club": "Brighton",
       "entry": "Machel/Machel",
@@ -12717,27 +12738,6 @@
       "player": "Yoane Wissa",
       "club": "Newcastle",
       "entry": "Brennan",
-      "current": 1,
-      "history": [
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "player": "Wilson Isidor",
-      "club": "Sunderland",
-      "entry": "Bishop/Foster",
       "current": 1,
       "history": [
         0,
@@ -14333,27 +14333,6 @@
       ]
     },
     {
-      "goalkeeper": "Alisson Becker",
-      "club": "Liverpool",
-      "entry": "Hasz/Baby",
-      "current": 6,
-      "history": [
-        0,
-        0,
-        1,
-        2,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4,
-        5,
-        5,
-        6
-      ]
-    },
-    {
       "goalkeeper": "Antonín Kinský",
       "club": "Tottenham",
       "entry": "Dilks",
@@ -14412,6 +14391,27 @@
         3,
         3,
         4,
+        5,
+        5
+      ]
+    },
+    {
+      "goalkeeper": "Alisson Becker",
+      "club": "Liverpool",
+      "entry": "Hasz/Baby",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
         5,
         5
       ]
@@ -33349,8 +33349,8 @@
         {
           "club": "Liverpool",
           "firstHalfPlayed": 13,
-          "firstHalfPoints": 25,
-          "firstHalfPPM": 1.9230769230769231,
+          "firstHalfPoints": 23,
+          "firstHalfPPM": 1.7692307692307692,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -33404,8 +33404,8 @@
         {
           "club": "Sunderland",
           "firstHalfPlayed": 13,
-          "firstHalfPoints": 9,
-          "firstHalfPPM": 0.6923076923076923,
+          "firstHalfPoints": 10,
+          "firstHalfPPM": 0.7692307692307693,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -33437,7 +33437,7 @@
           "goalsAgainst": 13,
           "goalDifference": 3,
           "points": 18,
-          "pointsVsRelegation": 9,
+          "pointsVsRelegation": 8,
           "status": "Safe"
         },
         {
@@ -33452,7 +33452,7 @@
           "goalsAgainst": 24,
           "goalDifference": -9,
           "points": 15,
-          "pointsVsRelegation": 6,
+          "pointsVsRelegation": 5,
           "status": "Safe"
         },
         {
@@ -33467,7 +33467,7 @@
           "goalsAgainst": 26,
           "goalDifference": -9,
           "points": 12,
-          "pointsVsRelegation": 3,
+          "pointsVsRelegation": 2,
           "status": "Safe"
         }
       ]
