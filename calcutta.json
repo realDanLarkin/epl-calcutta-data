@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 13,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-12-03T12:03:34-08:00",
+    "generatedAt": "2026-12-03T12:10:14-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4167,7 +4167,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "In Progress",
-      "matchClock": "3'"
+      "matchClock": "9'"
     },
     {
       "matchNumber": 134,
