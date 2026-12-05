@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 4 complete, 2 in progress, 4 not started",
-    "generatedAt": "2026-12-05T09:43:46-08:00",
+    "generatedAt": "2026-12-05T09:50:19-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4282,7 +4282,7 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "53'"
     },
     {
       "matchNumber": 139,
@@ -4305,7 +4305,7 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "13'"
+      "matchClock": "20'"
     },
     {
       "matchNumber": 133,
