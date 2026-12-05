@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 4 complete, 2 in progress, 4 not started",
-    "generatedAt": "2026-12-05T09:50:19-08:00",
+    "generatedAt": "2026-12-05T09:56:54-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1101,9 +1101,9 @@
       "wins": 5,
       "draws": 0,
       "losses": 9,
-      "gf": 15,
+      "gf": 16,
       "ga": 27,
-      "gd": -12
+      "gd": -11
     },
     {
       "place": 15,
@@ -1150,8 +1150,8 @@
       "draws": 5,
       "losses": 7,
       "gf": 18,
-      "ga": 29,
-      "gd": -11
+      "ga": 30,
+      "gd": -12
     },
     {
       "place": 19,
@@ -4274,15 +4274,15 @@
         "club": "Coventry City",
         "entry": "Hasz/Baby"
       },
-      "result": "3 - 0",
+      "result": "3 - 1",
       "homeResult": "Win",
       "awayResult": "Loss",
       "homeGoals": 3,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "53'"
+      "matchClock": "59'"
     },
     {
       "matchNumber": 139,
@@ -4305,7 +4305,7 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "20'"
+      "matchClock": "26'"
     },
     {
       "matchNumber": 133,
@@ -11330,6 +11330,28 @@
       ]
     },
     {
+      "player": "Jack Rudoni",
+      "club": "Coventry City",
+      "entry": "Hasz/Baby",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Rodrigo Muniz",
       "club": "Fulham",
       "entry": "Bishop/Foster",
@@ -11832,28 +11854,6 @@
         2,
         2,
         2,
-        3
-      ]
-    },
-    {
-      "player": "Jack Rudoni",
-      "club": "Coventry City",
-      "entry": "Hasz/Baby",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
         3
       ]
     },
@@ -15094,28 +15094,6 @@
       ]
     },
     {
-      "goalkeeper": "Senne Lammens",
-      "club": "Man United",
-      "entry": "Nelson",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ]
-    },
-    {
       "goalkeeper": "Walter Benítez",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -15185,6 +15163,28 @@
       "goalkeeper": "Dean Henderson",
       "club": "Crystal Palace",
       "entry": "Brennan",
+      "current": 0,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "goalkeeper": "Senne Lammens",
+      "club": "Man United",
+      "entry": "Nelson",
       "current": 0,
       "history": [
         0,
@@ -34975,7 +34975,7 @@
           "winner": "Man United",
           "loser": "Coventry City",
           "venue": "Home",
-          "score": "3 - 0",
+          "score": "3 - 1",
           "matchweek": 14,
           "winnerPlace": 18,
           "loserPlace": 14,
@@ -35530,9 +35530,9 @@
           "wins": 5,
           "draws": 0,
           "losses": 9,
-          "goalsFor": 15,
+          "goalsFor": 16,
           "goalsAgainst": 27,
-          "goalDifference": -12,
+          "goalDifference": -11,
           "points": 15,
           "pointsVsRelegation": 4,
           "status": "Safe"
