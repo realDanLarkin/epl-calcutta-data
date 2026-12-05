@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2026-12-05T06:15:53-08:00",
+    "generatedAt": "2026-12-05T06:22:39-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -970,8 +970,8 @@
       "draws": 4,
       "losses": 3,
       "gf": 21,
-      "ga": 14,
-      "gd": 7
+      "ga": 15,
+      "gd": 6
     },
     {
       "place": 4,
@@ -1005,9 +1005,9 @@
       "wins": 7,
       "draws": 1,
       "losses": 6,
-      "gf": 26,
+      "gf": 27,
       "ga": 24,
-      "gd": 2
+      "gd": 3
     },
     {
       "place": 7,
@@ -4182,15 +4182,15 @@
         "club": "Liverpool",
         "entry": "Hasz/Baby"
       },
-      "result": "2 - 0",
+      "result": "3 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 2,
+      "homeGoals": 3,
       "awayGoals": 0,
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "84'"
+      "matchClock": "90'+1'"
     },
     {
       "matchNumber": 131,
@@ -12624,6 +12624,28 @@
       ]
     },
     {
+      "player": "Estêvão",
+      "club": "Chelsea",
+      "entry": "Evans/Newell",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
       "player": "Semi Ajayi",
       "club": "Hull City",
       "entry": "Evans/Newell",
@@ -14495,28 +14517,6 @@
     },
     {
       "player": "Levi Colwill",
-      "club": "Chelsea",
-      "entry": "Evans/Newell",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1
-      ]
-    },
-    {
-      "player": "Estêvão",
       "club": "Chelsea",
       "entry": "Evans/Newell",
       "current": 1,
@@ -34977,7 +34977,7 @@
           "winner": "Chelsea",
           "loser": "Liverpool",
           "venue": "Home",
-          "score": "2 - 0",
+          "score": "3 - 0",
           "matchweek": 14,
           "winnerPlace": 6,
           "loserPlace": 3,
