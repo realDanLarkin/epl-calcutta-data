@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-05T07:27:50-08:00",
+    "generatedAt": "2026-12-05T07:34:40-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1001,13 +1001,13 @@
       "place": 6,
       "club": "Bournemouth",
       "played": 14,
-      "points": 23,
+      "points": 22,
       "wins": 6,
-      "draws": 5,
-      "losses": 3,
+      "draws": 4,
+      "losses": 4,
       "gf": 20,
-      "ga": 15,
-      "gd": 5
+      "ga": 16,
+      "gd": 4
     },
     {
       "place": 7,
@@ -1037,13 +1037,13 @@
       "place": 9,
       "club": "Hull City",
       "played": 14,
-      "points": 19,
-      "wins": 4,
-      "draws": 7,
+      "points": 21,
+      "wins": 5,
+      "draws": 6,
       "losses": 3,
-      "gf": 17,
+      "gf": 18,
       "ga": 14,
-      "gd": 3
+      "gd": 4
     },
     {
       "place": 10,
@@ -4205,15 +4205,15 @@
         "club": "Hull City",
         "entry": "Evans/Newell"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
+      "result": "0 - 1",
+      "homeResult": "Loss",
+      "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "27'"
+      "matchClock": "34'"
     },
     {
       "matchNumber": 132,
@@ -4236,7 +4236,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "27'"
+      "matchClock": "34'"
     },
     {
       "matchNumber": 136,
@@ -4259,7 +4259,7 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "27'"
+      "matchClock": "34'"
     },
     {
       "matchNumber": 137,
@@ -14668,6 +14668,28 @@
         0,
         1
       ]
+    },
+    {
+      "player": "Lucas Gourna-Douath",
+      "club": "Hull City",
+      "entry": "Evans/Newell",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     }
   ],
   "goldenGlove": [
@@ -14713,28 +14735,6 @@
         7,
         7,
         7
-      ]
-    },
-    {
-      "goalkeeper": "Djordje Petrovic",
-      "club": "Bournemouth",
-      "entry": "Bishop/Foster",
-      "current": 6,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        3,
-        3,
-        4,
-        4,
-        5,
-        6
       ]
     },
     {
@@ -14843,6 +14843,28 @@
         4,
         5,
         5,
+        5,
+        5
+      ]
+    },
+    {
+      "goalkeeper": "Djordje Petrovic",
+      "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
         5,
         5
       ]
@@ -34994,6 +35016,16 @@
           "gap": 3
         },
         {
+          "winner": "Hull City",
+          "loser": "Bournemouth",
+          "venue": "Away",
+          "score": "0 - 1",
+          "matchweek": 14,
+          "winnerPlace": 9,
+          "loserPlace": 6,
+          "gap": 3
+        },
+        {
           "winner": "Crystal Palace",
           "loser": "Fulham",
           "venue": "Away",
@@ -35262,8 +35294,8 @@
         {
           "club": "Bournemouth",
           "firstHalfPlayed": 14,
-          "firstHalfPoints": 23,
-          "firstHalfPPM": 1.6428571428571428,
+          "firstHalfPoints": 22,
+          "firstHalfPPM": 1.5714285714285714,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35350,8 +35382,8 @@
         {
           "club": "Hull City",
           "firstHalfPlayed": 14,
-          "firstHalfPoints": 19,
-          "firstHalfPPM": 1.3571428571428572,
+          "firstHalfPoints": 21,
+          "firstHalfPPM": 1.5,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35464,14 +35496,14 @@
           "entry": "Evans/Newell",
           "place": 9,
           "played": 14,
-          "wins": 4,
-          "draws": 7,
+          "wins": 5,
+          "draws": 6,
           "losses": 3,
-          "goalsFor": 17,
+          "goalsFor": 18,
           "goalsAgainst": 14,
-          "goalDifference": 3,
-          "points": 19,
-          "pointsVsRelegation": 9,
+          "goalDifference": 4,
+          "points": 21,
+          "pointsVsRelegation": 11,
           "status": "Safe"
         },
         {
