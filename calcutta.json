@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 14,
-    "status": "In Progress - 1 complete, 3 in progress, 6 not started",
-    "generatedAt": "2026-12-05T07:07:35-08:00",
+    "status": "In Progress - 1 complete, 4 in progress, 5 not started",
+    "generatedAt": "2026-12-05T07:14:18-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1096,10 +1096,10 @@
     {
       "place": 14,
       "club": "Coventry City",
-      "played": 13,
-      "points": 15,
+      "played": 14,
+      "points": 16,
       "wins": 5,
-      "draws": 0,
+      "draws": 1,
       "losses": 8,
       "gf": 15,
       "ga": 24,
@@ -1156,10 +1156,10 @@
     {
       "place": 19,
       "club": "Man United",
-      "played": 13,
-      "points": 8,
+      "played": 14,
+      "points": 9,
       "wins": 1,
-      "draws": 5,
+      "draws": 6,
       "losses": 7,
       "gf": 15,
       "ga": 29,
@@ -4213,7 +4213,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "7'"
+      "matchClock": "13'"
     },
     {
       "matchNumber": 132,
@@ -4259,7 +4259,7 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "6'"
+      "matchClock": "13'"
     },
     {
       "matchNumber": 137,
@@ -4274,15 +4274,15 @@
         "club": "Coventry City",
         "entry": "Hasz/Baby"
       },
-      "result": null,
-      "homeResult": null,
-      "awayResult": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "homeGoalkeeper": null,
-      "awayGoalkeeper": null,
-      "matchStatus": null,
-      "matchClock": null
+      "result": "0 - 0",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "homeGoalkeeper": "Senne Lammens",
+      "awayGoalkeeper": "Carl Rushworth",
+      "matchStatus": "In Progress",
+      "matchClock": "0'"
     },
     {
       "matchNumber": 139,
@@ -14983,7 +14983,7 @@
       "goalkeeper": "Carl Rushworth",
       "club": "Coventry City",
       "entry": "Hasz/Baby",
-      "current": 2,
+      "current": 3,
       "history": [
         0,
         0,
@@ -14998,7 +14998,7 @@
         1,
         1,
         2,
-        2
+        3
       ]
     },
     {
@@ -15068,6 +15068,28 @@
       ]
     },
     {
+      "goalkeeper": "Senne Lammens",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
       "goalkeeper": "Walter Benítez",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -15115,28 +15137,6 @@
       "goalkeeper": "Kjell Scherpen",
       "club": "Ipswich Town",
       "entry": "Larkin",
-      "current": 0,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "goalkeeper": "Senne Lammens",
-      "club": "Man United",
-      "entry": "Nelson",
       "current": 0,
       "history": [
         0,
@@ -35295,9 +35295,9 @@
         },
         {
           "club": "Coventry City",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 15,
-          "firstHalfPPM": 1.1538461538461537,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 16,
+          "firstHalfPPM": 1.1428571428571428,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35394,9 +35394,9 @@
         },
         {
           "club": "Man United",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 8,
-          "firstHalfPPM": 0.6153846153846154,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 9,
+          "firstHalfPPM": 0.6428571428571429,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35468,15 +35468,15 @@
           "club": "Coventry City",
           "entry": "Hasz/Baby",
           "place": 14,
-          "played": 13,
+          "played": 14,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 8,
           "goalsFor": 15,
           "goalsAgainst": 24,
           "goalDifference": -9,
-          "points": 15,
-          "pointsVsRelegation": 6,
+          "points": 16,
+          "pointsVsRelegation": 7,
           "status": "Safe"
         },
         {
