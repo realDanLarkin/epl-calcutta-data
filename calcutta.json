@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 14,
-    "status": "In Progress - 4 complete, 1 in progress, 5 not started",
-    "generatedAt": "2026-12-05T09:30:26-08:00",
+    "status": "In Progress - 4 complete, 2 in progress, 4 not started",
+    "generatedAt": "2026-12-05T09:37:08-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -976,10 +976,10 @@
     {
       "place": 4,
       "club": "Brighton",
-      "played": 13,
-      "points": 23,
+      "played": 14,
+      "points": 24,
       "wins": 7,
-      "draws": 2,
+      "draws": 3,
       "losses": 4,
       "gf": 26,
       "ga": 10,
@@ -1108,10 +1108,10 @@
     {
       "place": 15,
       "club": "Nott'm Forest",
-      "played": 13,
-      "points": 13,
+      "played": 14,
+      "points": 14,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 6,
       "gf": 13,
       "ga": 18,
@@ -4297,15 +4297,15 @@
         "club": "Brighton",
         "entry": "Machel/Machel"
       },
-      "result": null,
-      "homeResult": null,
-      "awayResult": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "homeGoalkeeper": null,
-      "awayGoalkeeper": null,
-      "matchStatus": null,
-      "matchClock": null
+      "result": "0 - 0",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "homeGoalkeeper": "Matz Sels",
+      "awayGoalkeeper": "Bart Verbruggen",
+      "matchStatus": "In Progress",
+      "matchClock": "6'"
     },
     {
       "matchNumber": 133,
@@ -14723,7 +14723,7 @@
       "goalkeeper": "Bart Verbruggen",
       "club": "Brighton",
       "entry": "Machel/Machel",
-      "current": 8,
+      "current": 9,
       "history": [
         1,
         1,
@@ -14738,7 +14738,7 @@
         7,
         7,
         8,
-        8
+        9
       ]
     },
     {
@@ -15028,6 +15028,28 @@
       ]
     },
     {
+      "goalkeeper": "Matz Sels",
+      "club": "Nott'm Forest",
+      "entry": "Dilks",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
       "goalkeeper": "Carl Rushworth",
       "club": "Coventry City",
       "entry": "Hasz/Baby",
@@ -15069,28 +15091,6 @@
         1,
         1,
         2
-      ]
-    },
-    {
-      "goalkeeper": "Matz Sels",
-      "club": "Nott'm Forest",
-      "entry": "Dilks",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
       ]
     },
     {
@@ -35331,9 +35331,9 @@
         },
         {
           "club": "Brighton",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 23,
-          "firstHalfPPM": 1.7692307692307692,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 24,
+          "firstHalfPPM": 1.7142857142857142,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35474,8 +35474,8 @@
         },
         {
           "club": "Nott'm Forest",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 13,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 14,
           "firstHalfPPM": 1,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
