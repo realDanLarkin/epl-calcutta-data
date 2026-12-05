@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2026-12-05T04:50:53-08:00",
+    "generatedAt": "2026-12-05T04:57:22-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4190,7 +4190,7 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "20'"
+      "matchClock": "26'"
     },
     {
       "matchNumber": 131,
