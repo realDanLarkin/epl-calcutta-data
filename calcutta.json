@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 6 complete, 1 in progress, 3 not started",
-    "generatedAt": "2026-12-05T13:16:03-08:00",
+    "generatedAt": "2026-12-05T13:22:40-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4328,7 +4328,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "In Progress",
-      "matchClock": "57'"
+      "matchClock": "64'"
     },
     {
       "matchNumber": 135,
