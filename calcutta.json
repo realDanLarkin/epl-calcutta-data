@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-05T08:15:49-08:00",
+    "generatedAt": "2026-12-05T08:22:24-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4213,7 +4213,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "63'"
     },
     {
       "matchNumber": 132,
@@ -4236,7 +4236,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "63'"
     },
     {
       "matchNumber": 136,
@@ -4259,7 +4259,7 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "63'"
     },
     {
       "matchNumber": 137,
