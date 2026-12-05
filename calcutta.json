@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-05T07:34:40-08:00",
+    "generatedAt": "2026-12-05T07:41:33-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1078,8 +1078,8 @@
       "draws": 6,
       "losses": 4,
       "gf": 18,
-      "ga": 21,
-      "gd": -3
+      "ga": 22,
+      "gd": -4
     },
     {
       "place": 13,
@@ -1149,9 +1149,9 @@
       "wins": 3,
       "draws": 1,
       "losses": 10,
-      "gf": 16,
+      "gf": 17,
       "ga": 32,
-      "gd": -16
+      "gd": -15
     },
     {
       "place": 19,
@@ -4213,7 +4213,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "41'"
     },
     {
       "matchNumber": 132,
@@ -4228,15 +4228,15 @@
         "club": "Crystal Palace",
         "entry": "Brennan"
       },
-      "result": "0 - 1",
+      "result": "0 - 2",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "41'"
     },
     {
       "matchNumber": 136,
@@ -4259,7 +4259,7 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "40'"
     },
     {
       "matchNumber": 137,
@@ -11788,6 +11788,28 @@
       ]
     },
     {
+      "player": "Yeremy Pino",
+      "club": "Crystal Palace",
+      "entry": "Brennan",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Jack Rudoni",
       "club": "Coventry City",
       "entry": "Hasz/Baby",
@@ -12341,28 +12363,6 @@
       "player": "Dominic Solanke",
       "club": "Tottenham",
       "entry": "Dilks",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Yeremy Pino",
-      "club": "Crystal Palace",
-      "entry": "Brennan",
       "current": 2,
       "history": [
         0,
@@ -34909,7 +34909,7 @@
           "winner": "Crystal Palace",
           "loser": "Aston Villa",
           "venue": "Away",
-          "score": "0 - 1",
+          "score": "0 - 2",
           "matchweek": 14,
           "winnerPlace": 18,
           "loserPlace": 12,
