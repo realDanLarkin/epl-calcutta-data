@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 14,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-12-06T09:19:38-08:00",
+    "generatedAt": "2026-12-06T09:39:22-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4397,7 +4397,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "51'"
     },
     {
       "matchNumber": 145,
