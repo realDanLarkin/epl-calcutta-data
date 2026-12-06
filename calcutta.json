@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 14,
-    "status": "In Progress - 9 complete, 0 in progress, 1 not started",
-    "generatedAt": "2026-12-06T08:01:20-08:00",
+    "status": "In Progress - 9 complete, 1 in progress, 0 not started",
+    "generatedAt": "2026-12-06T08:43:02-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -940,10 +940,10 @@
     {
       "place": 1,
       "club": "Arsenal",
-      "played": 13,
-      "points": 30,
+      "played": 14,
+      "points": 31,
       "wins": 9,
-      "draws": 3,
+      "draws": 4,
       "losses": 1,
       "gf": 20,
       "ga": 10,
@@ -1048,10 +1048,10 @@
     {
       "place": 10,
       "club": "Tottenham",
-      "played": 13,
-      "points": 19,
+      "played": 14,
+      "points": 20,
       "wins": 5,
-      "draws": 4,
+      "draws": 5,
       "losses": 4,
       "gf": 15,
       "ga": 12,
@@ -4389,15 +4389,15 @@
         "club": "Arsenal",
         "entry": "Dilks"
       },
-      "result": null,
-      "homeResult": null,
-      "awayResult": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "homeGoalkeeper": null,
-      "awayGoalkeeper": null,
-      "matchStatus": null,
-      "matchClock": null
+      "result": "0 - 0",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "homeGoalkeeper": "Antonín Kinský",
+      "awayGoalkeeper": "David Raya",
+      "matchStatus": "In Progress",
+      "matchClock": "11'"
     },
     {
       "matchNumber": 145,
@@ -10095,10 +10095,10 @@
       "id": 1,
       "clubA": "Arsenal",
       "winsA": 0,
-      "draws": 0,
+      "draws": 1,
       "winsB": 0,
       "clubB": "Tottenham",
-      "remaining": 2
+      "remaining": 1
     },
     {
       "name": "Manchester Derby",
@@ -14807,7 +14807,7 @@
       "goalkeeper": "David Raya",
       "club": "Arsenal",
       "entry": "Dilks",
-      "current": 7,
+      "current": 8,
       "history": [
         1,
         2,
@@ -14822,14 +14822,14 @@
         7,
         7,
         7,
-        7
+        8
       ]
     },
     {
       "goalkeeper": "Antonín Kinský",
       "club": "Tottenham",
       "entry": "Dilks",
-      "current": 6,
+      "current": 7,
       "history": [
         0,
         0,
@@ -14844,7 +14844,7 @@
         5,
         6,
         6,
-        6
+        7
       ]
     },
     {
@@ -35339,9 +35339,9 @@
       "surgeCollapse": [
         {
           "club": "Arsenal",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 30,
-          "firstHalfPPM": 2.3076923076923075,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 31,
+          "firstHalfPPM": 2.2142857142857144,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -35548,9 +35548,9 @@
         },
         {
           "club": "Tottenham",
-          "firstHalfPlayed": 13,
-          "firstHalfPoints": 19,
-          "firstHalfPPM": 1.4615384615384615,
+          "firstHalfPlayed": 14,
+          "firstHalfPoints": 20,
+          "firstHalfPPM": 1.4285714285714286,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
