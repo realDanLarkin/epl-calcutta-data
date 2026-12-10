@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "Not Started",
-    "generatedAt": "2026-12-09T15:46:17-08:00",
+    "generatedAt": "2026-12-09T16:05:02-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -10738,9 +10738,9 @@
       "matchesRemaining": 2,
       "clinched": false,
       "status": "Safe Zone",
-      "nextDateTime": "2026-12-09T12:00:00-08:00",
-      "site": "Home",
-      "opponent": "Real Madrid"
+      "nextDateTime": "2027-01-20T12:00:00-08:00",
+      "site": "Away",
+      "opponent": "Betis"
     },
     {
       "club": "Crystal Palace",
