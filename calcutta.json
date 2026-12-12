@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 15,
-    "status": "In Progress - 3 complete, 0 in progress, 7 not started",
-    "generatedAt": "2026-12-12T09:00:10-08:00",
+    "status": "In Progress - 3 complete, 1 in progress, 6 not started",
+    "generatedAt": "2026-12-12T09:36:06-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -952,10 +952,10 @@
     {
       "place": 2,
       "club": "Man City",
-      "played": 14,
-      "points": 27,
+      "played": 15,
+      "points": 28,
       "wins": 8,
-      "draws": 3,
+      "draws": 4,
       "losses": 3,
       "gf": 27,
       "ga": 17,
@@ -1012,10 +1012,10 @@
     {
       "place": 7,
       "club": "Chelsea",
-      "played": 14,
-      "points": 22,
+      "played": 15,
+      "points": 23,
       "wins": 7,
-      "draws": 1,
+      "draws": 2,
       "losses": 6,
       "gf": 27,
       "ga": 24,
@@ -4481,15 +4481,15 @@
         "club": "Chelsea",
         "entry": "Evans/Newell"
       },
-      "result": null,
-      "homeResult": null,
-      "awayResult": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "homeGoalkeeper": null,
-      "awayGoalkeeper": null,
-      "matchStatus": null,
-      "matchClock": null
+      "result": "0 - 0",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "homeGoalkeeper": "Gianluigi Donnarumma",
+      "awayGoalkeeper": "Emiliano Martínez",
+      "matchStatus": "In Progress",
+      "matchClock": "4'"
     },
     {
       "matchNumber": 141,
@@ -15165,6 +15165,29 @@
       ]
     },
     {
+      "goalkeeper": "Gianluigi Donnarumma",
+      "club": "Man City",
+      "entry": "Larkin",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5
+      ]
+    },
+    {
       "goalkeeper": "Djordje Petrovic",
       "club": "Bournemouth",
       "entry": "Bishop/Foster",
@@ -15234,29 +15257,6 @@
       ]
     },
     {
-      "goalkeeper": "Gianluigi Donnarumma",
-      "club": "Man City",
-      "entry": "Larkin",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4
-      ]
-    },
-    {
       "goalkeeper": "Lukas Hornícek",
       "club": "Newcastle",
       "entry": "Brennan",
@@ -15299,6 +15299,29 @@
         3,
         3,
         3,
+        3
+      ]
+    },
+    {
+      "goalkeeper": "Emiliano Martínez",
+      "club": "Chelsea",
+      "entry": "Evans/Newell",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
         3
       ]
     },
@@ -15367,29 +15390,6 @@
         1,
         1,
         2,
-        2,
-        2
-      ]
-    },
-    {
-      "goalkeeper": "Emiliano Martínez",
-      "club": "Chelsea",
-      "entry": "Evans/Newell",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
         2,
         2
       ]
@@ -37259,9 +37259,9 @@
         },
         {
           "club": "Chelsea",
-          "firstHalfPlayed": 14,
-          "firstHalfPoints": 22,
-          "firstHalfPPM": 1.5714285714285714,
+          "firstHalfPlayed": 15,
+          "firstHalfPoints": 23,
+          "firstHalfPPM": 1.5333333333333334,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37358,9 +37358,9 @@
         },
         {
           "club": "Man City",
-          "firstHalfPlayed": 14,
-          "firstHalfPoints": 27,
-          "firstHalfPPM": 1.9285714285714286,
+          "firstHalfPlayed": 15,
+          "firstHalfPoints": 28,
+          "firstHalfPPM": 1.8666666666666667,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
