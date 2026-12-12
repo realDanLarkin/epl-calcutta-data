@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 15,
-    "status": "In Progress - 0 complete, 3 in progress, 7 not started",
-    "generatedAt": "2026-12-12T08:35:39-08:00",
+    "status": "In Progress - 1 complete, 2 in progress, 7 not started",
+    "generatedAt": "2026-12-12T08:53:20-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4420,7 +4420,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "In Progress",
-      "matchClock": "73'"
+      "matchClock": "90'+1'"
     },
     {
       "matchNumber": 147,
@@ -4442,8 +4442,8 @@
       "awayGoals": 3,
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Lukas Hornícek",
-      "matchStatus": "In Progress",
-      "matchClock": "77'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 148,
@@ -4466,7 +4466,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "76'"
+      "matchClock": "90'+4'"
     },
     {
       "matchNumber": 149,
