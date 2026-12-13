@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 8 complete, 1 in progress, 1 not started",
-    "generatedAt": "2026-12-13T12:11:50-08:00",
+    "generatedAt": "2026-12-13T12:18:44-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1162,8 +1162,8 @@
       "draws": 5,
       "losses": 8,
       "gf": 18,
-      "ga": 31,
-      "gd": -13
+      "ga": 32,
+      "gd": -14
     },
     {
       "place": 20,
@@ -1173,9 +1173,9 @@
       "wins": 3,
       "draws": 2,
       "losses": 10,
-      "gf": 19,
+      "gf": 20,
       "ga": 35,
-      "gd": -16
+      "gd": -15
     }
   ],
   "fixtures": [
@@ -4596,15 +4596,15 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "54'"
+      "matchClock": "61'"
     },
     {
       "matchNumber": 146,
@@ -11276,6 +11276,29 @@
       ]
     },
     {
+      "player": "Jean-Philippe Mateta",
+      "club": "Crystal Palace",
+      "entry": "Brennan",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
       "player": "Kiernan Dewsbury-Hall",
       "club": "Everton",
       "entry": "Bishop/Foster",
@@ -11525,29 +11548,6 @@
         3,
         3,
         4,
-        4
-      ]
-    },
-    {
-      "player": "Jean-Philippe Mateta",
-      "club": "Crystal Palace",
-      "entry": "Brennan",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        3,
         4
       ]
     },
@@ -37164,7 +37164,7 @@
           "winner": "Crystal Palace",
           "loser": "Man United",
           "venue": "Home",
-          "score": "1 - 0",
+          "score": "2 - 0",
           "matchweek": 15,
           "winnerPlace": 20,
           "loserPlace": 19,
