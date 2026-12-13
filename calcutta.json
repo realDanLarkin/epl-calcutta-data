@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 4 complete, 3 in progress, 3 not started",
-    "generatedAt": "2026-12-13T06:26:39-08:00",
+    "generatedAt": "2026-12-13T06:44:34-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -941,13 +941,13 @@
       "place": 1,
       "club": "Arsenal",
       "played": 15,
-      "points": 34,
-      "wins": 10,
-      "draws": 4,
+      "points": 32,
+      "wins": 9,
+      "draws": 5,
       "losses": 1,
       "gf": 22,
-      "ga": 11,
-      "gd": 11
+      "ga": 12,
+      "gd": 10
     },
     {
       "place": 2,
@@ -1025,13 +1025,13 @@
       "place": 8,
       "club": "Bournemouth",
       "played": 15,
-      "points": 22,
+      "points": 23,
       "wins": 6,
-      "draws": 4,
-      "losses": 5,
-      "gf": 20,
+      "draws": 5,
+      "losses": 4,
+      "gf": 21,
       "ga": 18,
-      "gd": 2
+      "gd": 3
     },
     {
       "place": 9,
@@ -4504,15 +4504,15 @@
         "club": "Bournemouth",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 0",
-      "homeResult": "Win",
-      "awayResult": "Loss",
+      "result": "1 - 1",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "25'"
+      "matchClock": "43'"
     },
     {
       "matchNumber": 142,
@@ -4535,7 +4535,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "25'"
+      "matchClock": "44'"
     },
     {
       "matchNumber": 150,
@@ -4558,7 +4558,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "25'"
+      "matchClock": "43'"
     },
     {
       "matchNumber": 143,
@@ -15023,6 +15023,29 @@
         0,
         1
       ]
+    },
+    {
+      "player": "James Hill",
+      "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     }
   ],
   "goldenGlove": [
@@ -15053,7 +15076,7 @@
       "goalkeeper": "David Raya",
       "club": "Arsenal",
       "entry": "Dilks",
-      "current": 8,
+      "current": 7,
       "history": [
         1,
         2,
@@ -15069,7 +15092,7 @@
         7,
         7,
         7,
-        8
+        7
       ]
     },
     {
@@ -37228,8 +37251,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 34,
-          "firstHalfPPM": 2.2666666666666666,
+          "firstHalfPoints": 32,
+          "firstHalfPPM": 2.1333333333333333,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37250,8 +37273,8 @@
         {
           "club": "Bournemouth",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 22,
-          "firstHalfPPM": 1.4666666666666666,
+          "firstHalfPoints": 23,
+          "firstHalfPPM": 1.5333333333333334,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
