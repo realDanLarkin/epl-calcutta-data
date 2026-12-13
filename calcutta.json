@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 8 complete, 1 in progress, 1 not started",
-    "generatedAt": "2026-12-13T12:32:03-08:00",
+    "generatedAt": "2026-12-13T12:39:48-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1161,9 +1161,9 @@
       "wins": 2,
       "draws": 5,
       "losses": 8,
-      "gf": 18,
+      "gf": 19,
       "ga": 32,
-      "gd": -14
+      "gd": -13
     },
     {
       "place": 20,
@@ -1174,8 +1174,8 @@
       "draws": 2,
       "losses": 10,
       "gf": 20,
-      "ga": 35,
-      "gd": -15
+      "ga": 36,
+      "gd": -16
     }
   ],
   "fixtures": [
@@ -4596,15 +4596,15 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "2 - 0",
+      "result": "2 - 1",
       "homeResult": "Win",
       "awayResult": "Loss",
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "74'"
+      "matchClock": "82'"
     },
     {
       "matchNumber": 146,
@@ -11276,6 +11276,29 @@
       ]
     },
     {
+      "player": "Bryan Mbeumo",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 5,
+      "history": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
       "player": "Jean-Philippe Mateta",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -11361,29 +11384,6 @@
         3,
         3,
         3,
-        4,
-        4,
-        4,
-        4
-      ]
-    },
-    {
-      "player": "Bryan Mbeumo",
-      "club": "Man United",
-      "entry": "Nelson",
-      "current": 4,
-      "history": [
-        0,
-        1,
-        2,
-        2,
-        2,
-        3,
-        4,
-        4,
-        4,
-        4,
-        4,
         4,
         4,
         4,
@@ -15487,29 +15487,6 @@
       ]
     },
     {
-      "goalkeeper": "Dean Henderson",
-      "club": "Crystal Palace",
-      "entry": "Brennan",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ]
-    },
-    {
       "goalkeeper": "Walter Benítez",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -15559,6 +15536,29 @@
       "goalkeeper": "Kjell Scherpen",
       "club": "Ipswich Town",
       "entry": "Larkin",
+      "current": 0,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "goalkeeper": "Dean Henderson",
+      "club": "Crystal Palace",
+      "entry": "Brennan",
       "current": 0,
       "history": [
         0,
@@ -37164,7 +37164,7 @@
           "winner": "Crystal Palace",
           "loser": "Man United",
           "venue": "Home",
-          "score": "2 - 0",
+          "score": "2 - 1",
           "matchweek": 15,
           "winnerPlace": 20,
           "loserPlace": 19,
