@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 4 complete, 3 in progress, 3 not started",
-    "generatedAt": "2026-12-13T06:09:52-08:00",
+    "generatedAt": "2026-12-13T06:16:42-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -941,13 +941,13 @@
       "place": 1,
       "club": "Arsenal",
       "played": 15,
-      "points": 32,
-      "wins": 9,
-      "draws": 5,
+      "points": 34,
+      "wins": 10,
+      "draws": 4,
       "losses": 1,
-      "gf": 21,
+      "gf": 22,
       "ga": 11,
-      "gd": 10
+      "gd": 11
     },
     {
       "place": 2,
@@ -1025,13 +1025,13 @@
       "place": 8,
       "club": "Bournemouth",
       "played": 15,
-      "points": 23,
+      "points": 22,
       "wins": 6,
-      "draws": 5,
-      "losses": 4,
+      "draws": 4,
+      "losses": 5,
       "gf": 20,
-      "ga": 17,
-      "gd": 3
+      "ga": 18,
+      "gd": 2
     },
     {
       "place": 9,
@@ -4504,15 +4504,15 @@
         "club": "Bournemouth",
         "entry": "Bishop/Foster"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 0,
+      "result": "1 - 0",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 1,
       "awayGoals": 0,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "9'"
+      "matchClock": "16'"
     },
     {
       "matchNumber": 142,
@@ -4535,7 +4535,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "9'"
+      "matchClock": "16'"
     },
     {
       "matchNumber": 150,
@@ -4558,7 +4558,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "9'"
+      "matchClock": "15'"
     },
     {
       "matchNumber": 143,
@@ -11092,6 +11092,29 @@
       ]
     },
     {
+      "player": "Kai Havertz",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 5,
+      "history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
       "player": "Keane Lewis-Potter",
       "club": "Brentford",
       "entry": "Machel/Machel",
@@ -11181,29 +11204,6 @@
         4,
         5,
         5
-      ]
-    },
-    {
-      "player": "Kai Havertz",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 4,
-      "history": [
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4,
-        4
       ]
     },
     {
@@ -15119,29 +15119,6 @@
       ]
     },
     {
-      "goalkeeper": "Djordje Petrovic",
-      "club": "Bournemouth",
-      "entry": "Bishop/Foster",
-      "current": 6,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        3,
-        3,
-        4,
-        4,
-        5,
-        5,
-        6
-      ]
-    },
-    {
       "goalkeeper": "Antonín Kinský",
       "club": "Tottenham",
       "entry": "Dilks",
@@ -15253,6 +15230,29 @@
         4,
         4,
         4,
+        5
+      ]
+    },
+    {
+      "goalkeeper": "Djordje Petrovic",
+      "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
         5
       ]
     },
@@ -37218,8 +37218,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 32,
-          "firstHalfPPM": 2.1333333333333333,
+          "firstHalfPoints": 34,
+          "firstHalfPPM": 2.2666666666666666,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37240,8 +37240,8 @@
         {
           "club": "Bournemouth",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 23,
-          "firstHalfPPM": 1.5333333333333334,
+          "firstHalfPoints": 22,
+          "firstHalfPPM": 1.4666666666666666,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
