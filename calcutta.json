@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 15,
-    "status": "In Progress - 4 complete, 3 in progress, 3 not started",
-    "generatedAt": "2026-12-13T07:51:14-08:00",
+    "status": "In Progress - 7 complete, 0 in progress, 3 not started",
+    "generatedAt": "2026-12-13T07:58:03-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4511,8 +4511,8 @@
       "awayGoals": 1,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+3'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 142,
@@ -4534,8 +4534,8 @@
       "awayGoals": 1,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+1'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 150,
@@ -4557,8 +4557,8 @@
       "awayGoals": 2,
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+1'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 143,
