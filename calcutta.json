@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 7 complete, 1 in progress, 2 not started",
-    "generatedAt": "2026-12-13T10:16:01-08:00",
+    "generatedAt": "2026-12-13T10:22:57-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1029,9 +1029,9 @@
       "wins": 5,
       "draws": 7,
       "losses": 3,
-      "gf": 26,
+      "gf": 27,
       "ga": 23,
-      "gd": 3
+      "gd": 4
     },
     {
       "place": 9,
@@ -1114,8 +1114,8 @@
       "draws": 0,
       "losses": 10,
       "gf": 16,
-      "ga": 32,
-      "gd": -16
+      "ga": 33,
+      "gd": -17
     },
     {
       "place": 16,
@@ -4573,15 +4573,15 @@
         "club": "Aston Villa",
         "entry": "Brennan"
       },
-      "result": "0 - 5",
+      "result": "0 - 6",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 5,
+      "awayGoals": 6,
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "In Progress",
-      "matchClock": "83'"
+      "matchClock": "90'"
     },
     {
       "matchNumber": 144,
@@ -10888,7 +10888,7 @@
       "player": "Nicolas Jackson",
       "club": "Aston Villa",
       "entry": "Brennan",
-      "current": 8,
+      "current": 9,
       "history": [
         0,
         0,
@@ -10904,7 +10904,7 @@
         6,
         6,
         6,
-        8
+        9
       ]
     },
     {
@@ -37530,8 +37530,8 @@
           "draws": 0,
           "losses": 10,
           "goalsFor": 16,
-          "goalsAgainst": 32,
-          "goalDifference": -16,
+          "goalsAgainst": 33,
+          "goalDifference": -17,
           "points": 15,
           "pointsVsRelegation": 3,
           "status": "Safe"
