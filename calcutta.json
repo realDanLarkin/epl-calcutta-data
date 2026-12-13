@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 4 complete, 3 in progress, 3 not started",
-    "generatedAt": "2026-12-13T07:15:58-08:00",
+    "generatedAt": "2026-12-13T07:31:12-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -969,9 +969,9 @@
       "wins": 8,
       "draws": 3,
       "losses": 4,
-      "gf": 27,
+      "gf": 28,
       "ga": 10,
-      "gd": 17
+      "gd": 18
     },
     {
       "place": 4,
@@ -1090,20 +1090,20 @@
       "draws": 6,
       "losses": 5,
       "gf": 16,
-      "ga": 20,
-      "gd": -4
+      "ga": 21,
+      "gd": -5
     },
     {
       "place": 14,
       "club": "Nott'm Forest",
       "played": 15,
-      "points": 17,
-      "wins": 4,
-      "draws": 5,
+      "points": 15,
+      "wins": 3,
+      "draws": 6,
       "losses": 6,
       "gf": 15,
-      "ga": 19,
-      "gd": -4
+      "ga": 20,
+      "gd": -5
     },
     {
       "place": 15,
@@ -1133,13 +1133,13 @@
       "place": 17,
       "club": "Sunderland",
       "played": 15,
-      "points": 12,
+      "points": 13,
       "wins": 3,
-      "draws": 3,
-      "losses": 9,
-      "gf": 11,
+      "draws": 4,
+      "losses": 8,
+      "gf": 12,
       "ga": 23,
-      "gd": -12
+      "gd": -11
     },
     {
       "place": 18,
@@ -4512,7 +4512,7 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "58'"
+      "matchClock": "73'"
     },
     {
       "matchNumber": 142,
@@ -4527,15 +4527,15 @@
         "club": "Everton",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "71'"
     },
     {
       "matchNumber": 150,
@@ -4550,15 +4550,15 @@
         "club": "Nott'm Forest",
         "entry": "Dilks"
       },
-      "result": "1 - 2",
-      "homeResult": "Loss",
-      "awayResult": "Win",
-      "homeGoals": 1,
+      "result": "2 - 2",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
+      "homeGoals": 2,
       "awayGoals": 2,
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "56'"
+      "matchClock": "71'"
     },
     {
       "matchNumber": 143,
@@ -11414,6 +11414,29 @@
       ]
     },
     {
+      "player": "Charalambos Kostoulas",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Noah Okafor",
       "club": "Leeds United",
       "entry": "Nelson",
@@ -11824,29 +11847,6 @@
         2,
         2,
         2,
-        3
-      ]
-    },
-    {
-      "player": "Charalambos Kostoulas",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         3
       ]
     },
@@ -15027,6 +15027,29 @@
     {
       "player": "James Hill",
       "club": "Bournemouth",
+      "entry": "Bishop/Foster",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "player": "Luke O'Nien",
+      "club": "Sunderland",
       "entry": "Bishop/Foster",
       "current": 1,
       "history": [
@@ -37448,8 +37471,8 @@
         {
           "club": "Nott'm Forest",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 17,
-          "firstHalfPPM": 1.1333333333333333,
+          "firstHalfPoints": 15,
+          "firstHalfPPM": 1,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37459,8 +37482,8 @@
         {
           "club": "Sunderland",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 12,
-          "firstHalfPPM": 0.8,
+          "firstHalfPoints": 13,
+          "firstHalfPPM": 0.8666666666666667,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
