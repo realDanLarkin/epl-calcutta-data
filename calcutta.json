@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 7 complete, 1 in progress, 2 not started",
-    "generatedAt": "2026-12-13T10:09:07-08:00",
+    "generatedAt": "2026-12-13T10:16:01-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1029,9 +1029,9 @@
       "wins": 5,
       "draws": 7,
       "losses": 3,
-      "gf": 24,
+      "gf": 26,
       "ga": 23,
-      "gd": 1
+      "gd": 3
     },
     {
       "place": 9,
@@ -1114,8 +1114,8 @@
       "draws": 0,
       "losses": 10,
       "gf": 16,
-      "ga": 30,
-      "gd": -14
+      "ga": 32,
+      "gd": -16
     },
     {
       "place": 16,
@@ -4573,15 +4573,15 @@
         "club": "Aston Villa",
         "entry": "Brennan"
       },
-      "result": "0 - 3",
+      "result": "0 - 5",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 3,
+      "awayGoals": 5,
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "In Progress",
-      "matchClock": "76'"
+      "matchClock": "83'"
     },
     {
       "matchNumber": 144,
@@ -11046,6 +11046,29 @@
       ]
     },
     {
+      "player": "Alysson",
+      "club": "Aston Villa",
+      "entry": "Brennan",
+      "current": 6,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        6
+      ]
+    },
+    {
       "player": "Evanilson",
       "club": "Bournemouth",
       "entry": "Bishop/Foster",
@@ -11364,29 +11387,6 @@
         3,
         3,
         3,
-        4
-      ]
-    },
-    {
-      "player": "Alysson",
-      "club": "Aston Villa",
-      "entry": "Brennan",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        3,
-        3,
-        4,
         4
       ]
     },
@@ -37530,8 +37530,8 @@
           "draws": 0,
           "losses": 10,
           "goalsFor": 16,
-          "goalsAgainst": 30,
-          "goalDifference": -14,
+          "goalsAgainst": 32,
+          "goalDifference": -16,
           "points": 15,
           "pointsVsRelegation": 3,
           "status": "Safe"
