@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 4 complete, 3 in progress, 3 not started",
-    "generatedAt": "2026-12-13T07:08:58-08:00",
+    "generatedAt": "2026-12-13T07:15:58-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -941,13 +941,13 @@
       "place": 1,
       "club": "Arsenal",
       "played": 15,
-      "points": 32,
-      "wins": 9,
-      "draws": 5,
+      "points": 34,
+      "wins": 10,
+      "draws": 4,
       "losses": 1,
-      "gf": 22,
+      "gf": 24,
       "ga": 12,
-      "gd": 10
+      "gd": 12
     },
     {
       "place": 2,
@@ -1025,13 +1025,13 @@
       "place": 8,
       "club": "Bournemouth",
       "played": 15,
-      "points": 23,
+      "points": 22,
       "wins": 6,
-      "draws": 5,
-      "losses": 4,
+      "draws": 4,
+      "losses": 5,
       "gf": 21,
-      "ga": 18,
-      "gd": 3
+      "ga": 20,
+      "gd": 1
     },
     {
       "place": 9,
@@ -1097,13 +1097,13 @@
       "place": 14,
       "club": "Nott'm Forest",
       "played": 15,
-      "points": 15,
-      "wins": 3,
-      "draws": 6,
+      "points": 17,
+      "wins": 4,
+      "draws": 5,
       "losses": 6,
-      "gf": 14,
+      "gf": 15,
       "ga": 19,
-      "gd": -5
+      "gd": -4
     },
     {
       "place": 15,
@@ -1133,13 +1133,13 @@
       "place": 17,
       "club": "Sunderland",
       "played": 15,
-      "points": 13,
+      "points": 12,
       "wins": 3,
-      "draws": 4,
-      "losses": 8,
+      "draws": 3,
+      "losses": 9,
       "gf": 11,
-      "ga": 22,
-      "gd": -11
+      "ga": 23,
+      "gd": -12
     },
     {
       "place": 18,
@@ -4504,15 +4504,15 @@
         "club": "Bournemouth",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 1",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 1,
+      "result": "3 - 1",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 3,
       "awayGoals": 1,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "50'"
+      "matchClock": "58'"
     },
     {
       "matchNumber": 142,
@@ -4535,7 +4535,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "49'"
+      "matchClock": "56'"
     },
     {
       "matchNumber": 150,
@@ -4550,15 +4550,15 @@
         "club": "Nott'm Forest",
         "entry": "Dilks"
       },
-      "result": "1 - 1",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
+      "result": "1 - 2",
+      "homeResult": "Loss",
+      "awayResult": "Win",
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "49'"
+      "matchClock": "56'"
     },
     {
       "matchNumber": 143,
@@ -11230,6 +11230,29 @@
       ]
     },
     {
+      "player": "Martin Ødegaard",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 4,
+      "history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Kiernan Dewsbury-Hall",
       "club": "Everton",
       "entry": "Bishop/Foster",
@@ -11318,6 +11341,29 @@
         4,
         4,
         4,
+        4
+      ]
+    },
+    {
+      "player": "Liam Delap",
+      "club": "Nott'm Forest",
+      "entry": "Dilks",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
         4
       ]
     },
@@ -11474,29 +11520,6 @@
         3,
         3,
         3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "player": "Martin Ødegaard",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 3,
-      "history": [
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
         3,
         3,
         3,
@@ -11759,29 +11782,6 @@
       ]
     },
     {
-      "player": "Liam Delap",
-      "club": "Nott'm Forest",
-      "entry": "Dilks",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
-      ]
-    },
-    {
       "player": "Jørgen Strand Larsen",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -11801,6 +11801,29 @@
         3,
         3,
         3,
+        3
+      ]
+    },
+    {
+      "player": "Bruno Guimarães",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
         3
       ]
     },
@@ -12276,29 +12299,6 @@
         1,
         1,
         1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Bruno Guimarães",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        2,
         2,
         2,
         2,
@@ -37261,8 +37261,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 32,
-          "firstHalfPPM": 2.1333333333333333,
+          "firstHalfPoints": 34,
+          "firstHalfPPM": 2.2666666666666666,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37283,8 +37283,8 @@
         {
           "club": "Bournemouth",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 23,
-          "firstHalfPPM": 1.5333333333333334,
+          "firstHalfPoints": 22,
+          "firstHalfPPM": 1.4666666666666666,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37448,8 +37448,8 @@
         {
           "club": "Nott'm Forest",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 15,
-          "firstHalfPPM": 1,
+          "firstHalfPoints": 17,
+          "firstHalfPPM": 1.1333333333333333,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -37459,8 +37459,8 @@
         {
           "club": "Sunderland",
           "firstHalfPlayed": 15,
-          "firstHalfPoints": 13,
-          "firstHalfPPM": 0.8666666666666667,
+          "firstHalfPoints": 12,
+          "firstHalfPPM": 0.8,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
