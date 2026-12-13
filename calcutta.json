@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "In Progress - 7 complete, 1 in progress, 2 not started",
-    "generatedAt": "2026-12-13T09:02:52-08:00",
+    "generatedAt": "2026-12-13T09:21:25-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4581,7 +4581,7 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "In Progress",
-      "matchClock": "32'"
+      "matchClock": "45'+5'"
     },
     {
       "matchNumber": 144,
