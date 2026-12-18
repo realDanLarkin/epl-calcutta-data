@@ -4,8 +4,8 @@
     "season": "2026-27",
     "matchweek": 15,
     "status": "Completed",
-    "generatedAt": "2026-12-17T03:14:16-08:00",
-    "sourceWorkbook": "RaidersEPL-Standings(20261217-111227).xlsx",
+    "generatedAt": "2026-12-17T17:50:15-08:00",
+    "sourceWorkbook": "RaidersEPL-Standings(20261218-014929).xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
   "entries": [
@@ -10416,50 +10416,50 @@
       {
         "club": "Everton",
         "entry": "Bishop/Foster",
-        "furthestRound": 8,
+        "furthestRound": 4,
         "lostTo": null,
-        "nextOpponent": "Fleetwood Town",
-        "site": "Away",
-        "nextDateTime": "2026-12-17T12:00:00-08:00",
-        "category": "AwayRow",
-        "matchHome": "Fleetwood Town",
-        "matchAway": "Everton"
+        "nextOpponent": "Man City",
+        "site": "Home",
+        "nextDateTime": "2027-01-12T12:00:00-08:00",
+        "category": "HomeRow",
+        "matchHome": "Everton",
+        "matchAway": "Man City"
       },
       {
         "club": "Man City",
         "entry": "Larkin",
         "furthestRound": 4,
         "lostTo": null,
-        "nextOpponent": "TBD",
-        "site": null,
-        "nextDateTime": "2026-12-29T12:00:00-08:00",
-        "category": "TBD",
-        "matchHome": "TBD",
-        "matchAway": "TBD"
+        "nextOpponent": "Everton",
+        "site": "Away",
+        "nextDateTime": "2027-01-12T12:00:00-08:00",
+        "category": "Skip",
+        "matchHome": null,
+        "matchAway": null
       },
       {
         "club": "Crystal Palace",
         "entry": "Brennan",
         "furthestRound": 4,
         "lostTo": null,
-        "nextOpponent": "TBD",
-        "site": null,
-        "nextDateTime": "2026-12-29T12:00:00-08:00",
-        "category": "TBD",
-        "matchHome": "TBD",
-        "matchAway": "TBD"
+        "nextOpponent": "Liverpool",
+        "site": "Home",
+        "nextDateTime": "2027-01-12T12:00:00-08:00",
+        "category": "HomeRow",
+        "matchHome": "Crystal Palace",
+        "matchAway": "Liverpool"
       },
       {
         "club": "Liverpool",
         "entry": "Hasz/Baby",
         "furthestRound": 4,
         "lostTo": null,
-        "nextOpponent": "TBD",
-        "site": null,
-        "nextDateTime": "2026-12-29T12:00:00-08:00",
-        "category": "TBD",
-        "matchHome": "TBD",
-        "matchAway": "TBD"
+        "nextOpponent": "Crystal Palace",
+        "site": "Away",
+        "nextDateTime": "2027-01-12T12:00:00-08:00",
+        "category": "Skip",
+        "matchHome": null,
+        "matchAway": null
       }
     ],
     "fa": [
