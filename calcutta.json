@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "Not Started",
-    "generatedAt": "2026-12-21T15:20:26-08:00",
+    "generatedAt": "2026-12-22T09:12:07-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -6472,7 +6472,7 @@
     {
       "matchNumber": 231,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-07T08:30:00-08:00",
       "location": "Emirates Stadium",
       "home": {
         "club": "Arsenal",
@@ -6541,7 +6541,7 @@
     {
       "matchNumber": 234,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-07T06:00:00-08:00",
       "location": "Hill Dickinson Stadium",
       "home": {
         "club": "Everton",
@@ -6564,7 +6564,7 @@
     {
       "matchNumber": 235,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-07T06:00:00-08:00",
       "location": "Craven Cottage",
       "home": {
         "club": "Fulham",
@@ -6587,7 +6587,7 @@
     {
       "matchNumber": 236,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-06T04:30:00-08:00",
       "location": "Portman Road",
       "home": {
         "club": "Ipswich Town",
@@ -6610,7 +6610,7 @@
     {
       "matchNumber": 237,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-05T12:00:00-08:00",
       "location": "Elland Road",
       "home": {
         "club": "Leeds United",
@@ -6633,7 +6633,7 @@
     {
       "matchNumber": 238,
       "matchweek": 24,
-      "dateTime": "2027-02-06T07:00:00-08:00",
+      "dateTime": "2027-02-06T09:30:00-08:00",
       "location": "Old Trafford",
       "home": {
         "club": "Man United",
@@ -6702,7 +6702,7 @@
     {
       "matchNumber": 241,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-09T11:30:00-08:00",
       "location": "Villa Park",
       "home": {
         "club": "Aston Villa",
@@ -6725,7 +6725,7 @@
     {
       "matchNumber": 242,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-10T11:30:00-08:00",
       "location": "Coventry Building Society Arena",
       "home": {
         "club": "Coventry City",
@@ -6748,7 +6748,7 @@
     {
       "matchNumber": 243,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-09T11:30:00-08:00",
       "location": "Selhurst Park",
       "home": {
         "club": "Crystal Palace",
@@ -6771,7 +6771,7 @@
     {
       "matchNumber": 244,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-10T11:30:00-08:00",
       "location": "Hill Dickinson Stadium",
       "home": {
         "club": "Everton",
@@ -6794,7 +6794,7 @@
     {
       "matchNumber": 245,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-10T11:30:00-08:00",
       "location": "Craven Cottage",
       "home": {
         "club": "Fulham",
@@ -6817,7 +6817,7 @@
     {
       "matchNumber": 246,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-09T11:30:00-08:00",
       "location": "MKM Stadium",
       "home": {
         "club": "Hull City",
@@ -6840,7 +6840,7 @@
     {
       "matchNumber": 247,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-11T12:00:00-08:00",
       "location": "Portman Road",
       "home": {
         "club": "Ipswich Town",
@@ -6863,7 +6863,7 @@
     {
       "matchNumber": 248,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-09T12:15:00-08:00",
       "location": "Old Trafford",
       "home": {
         "club": "Man United",
@@ -6886,7 +6886,7 @@
     {
       "matchNumber": 249,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-10T11:30:00-08:00",
       "location": "St. James' Park",
       "home": {
         "club": "Newcastle",
@@ -6909,7 +6909,7 @@
     {
       "matchNumber": 250,
       "matchweek": 25,
-      "dateTime": "2027-02-10T12:00:00-08:00",
+      "dateTime": "2027-02-10T12:15:00-08:00",
       "location": "Tottenham Hotspur Stadium",
       "home": {
         "club": "Tottenham",
@@ -6955,7 +6955,7 @@
     {
       "matchNumber": 252,
       "matchweek": 26,
-      "dateTime": "2027-02-20T07:00:00-08:00",
+      "dateTime": "2027-02-20T04:30:00-08:00",
       "location": "Emirates Stadium",
       "home": {
         "club": "Arsenal",
@@ -7001,7 +7001,7 @@
     {
       "matchNumber": 254,
       "matchweek": 26,
-      "dateTime": "2027-02-20T07:00:00-08:00",
+      "dateTime": "2027-02-22T12:00:00-08:00",
       "location": "American Express Stadium",
       "home": {
         "club": "Brighton",
@@ -7070,7 +7070,7 @@
     {
       "matchNumber": 257,
       "matchweek": 26,
-      "dateTime": "2027-02-20T07:00:00-08:00",
+      "dateTime": "2027-02-21T06:00:00-08:00",
       "location": "Anfield",
       "home": {
         "club": "Liverpool",
@@ -7093,7 +7093,7 @@
     {
       "matchNumber": 258,
       "matchweek": 26,
-      "dateTime": "2027-02-20T07:00:00-08:00",
+      "dateTime": "2027-02-20T09:30:00-08:00",
       "location": "Etihad Stadium",
       "home": {
         "club": "Man City",
@@ -7116,7 +7116,7 @@
     {
       "matchNumber": 259,
       "matchweek": 26,
-      "dateTime": "2027-02-20T07:00:00-08:00",
+      "dateTime": "2027-02-21T08:30:00-08:00",
       "location": "The City Ground",
       "home": {
         "club": "Nott'm Forest",
@@ -7162,7 +7162,7 @@
     {
       "matchNumber": 261,
       "matchweek": 27,
-      "dateTime": "2027-02-27T07:00:00-08:00",
+      "dateTime": "2027-02-28T06:00:00-08:00",
       "location": "Villa Park",
       "home": {
         "club": "Aston Villa",
@@ -7254,7 +7254,7 @@
     {
       "matchNumber": 265,
       "matchweek": 27,
-      "dateTime": "2027-02-27T07:00:00-08:00",
+      "dateTime": "2027-02-26T12:00:00-08:00",
       "location": "Craven Cottage",
       "home": {
         "club": "Fulham",
@@ -7277,7 +7277,7 @@
     {
       "matchNumber": 266,
       "matchweek": 27,
-      "dateTime": "2027-02-27T07:00:00-08:00",
+      "dateTime": "2027-02-27T04:30:00-08:00",
       "location": "MKM Stadium",
       "home": {
         "club": "Hull City",
@@ -7323,7 +7323,7 @@
     {
       "matchNumber": 268,
       "matchweek": 27,
-      "dateTime": "2027-02-27T07:00:00-08:00",
+      "dateTime": "2027-02-28T08:30:00-08:00",
       "location": "Old Trafford",
       "home": {
         "club": "Man United",
@@ -7369,7 +7369,7 @@
     {
       "matchNumber": 270,
       "matchweek": 27,
-      "dateTime": "2027-02-27T07:00:00-08:00",
+      "dateTime": "2027-02-27T09:30:00-08:00",
       "location": "Tottenham Hotspur Stadium",
       "home": {
         "club": "Tottenham",
