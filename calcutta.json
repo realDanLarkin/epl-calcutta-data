@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 6 complete, 1 in progress, 3 not started",
-    "generatedAt": "2026-12-26T12:38:32-08:00",
+    "generatedAt": "2026-12-26T12:49:42-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -957,8 +957,8 @@
       "wins": 10,
       "draws": 4,
       "losses": 3,
-      "gf": 33,
-      "ga": 21,
+      "gf": 34,
+      "ga": 22,
       "gd": 12
     },
     {
@@ -1041,8 +1041,8 @@
       "wins": 7,
       "draws": 4,
       "losses": 6,
-      "gf": 25,
-      "ga": 22,
+      "gf": 26,
+      "ga": 23,
       "gd": 3
     },
     {
@@ -5010,15 +5010,15 @@
         "club": "Man City",
         "entry": "Larkin"
       },
-      "result": "0 - 1",
+      "result": "1 - 2",
       "homeResult": "Loss",
       "awayResult": "Win",
-      "homeGoals": 0,
-      "awayGoals": 1,
+      "homeGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "In Progress",
-      "matchClock": "37'"
+      "matchClock": "45'+4'"
     },
     {
       "matchNumber": 162,
@@ -12783,6 +12783,31 @@
       ]
     },
     {
+      "player": "Jérémy Doku",
+      "club": "Man City",
+      "entry": "Larkin",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
       "player": "Noni Madueke",
       "club": "Arsenal",
       "entry": "Dilks",
@@ -12904,6 +12929,31 @@
         2,
         2,
         2,
+        2
+      ]
+    },
+    {
+      "player": "Jacob Murphy",
+      "club": "Newcastle",
+      "entry": "Brennan",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
         2
       ]
     },
@@ -14133,31 +14183,6 @@
       ]
     },
     {
-      "player": "Jérémy Doku",
-      "club": "Man City",
-      "entry": "Larkin",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "player": "Sidiki Cherif",
       "club": "Coventry City",
       "entry": "Hasz/Baby",
@@ -14636,31 +14661,6 @@
       "player": "Yann Gboho",
       "club": "Coventry City",
       "entry": "Hasz/Baby",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "player": "Jacob Murphy",
-      "club": "Newcastle",
-      "entry": "Brennan",
       "current": 1,
       "history": [
         0,
@@ -15885,31 +15885,6 @@
       ]
     },
     {
-      "goalkeeper": "Gianluigi Donnarumma",
-      "club": "Man City",
-      "entry": "Larkin",
-      "current": 5,
-      "history": [
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4,
-        4,
-        5
-      ]
-    },
-    {
       "goalkeeper": "Djordje Petrovic",
       "club": "Bournemouth",
       "entry": "Bishop/Foster",
@@ -15952,6 +15927,31 @@
         4,
         4,
         4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "goalkeeper": "Gianluigi Donnarumma",
+      "club": "Man City",
+      "entry": "Larkin",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
         4,
         4,
         4,
