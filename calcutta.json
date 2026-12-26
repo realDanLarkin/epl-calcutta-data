@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-26T07:35:07-08:00",
+    "generatedAt": "2026-12-26T07:41:57-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -4903,7 +4903,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "41'"
     },
     {
       "matchNumber": 165,
@@ -4926,7 +4926,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "41'"
     },
     {
       "matchNumber": 167,
@@ -4949,7 +4949,7 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Ellery Balcombe",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "42'"
     },
     {
       "matchNumber": 170,
@@ -4972,7 +4972,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "34'"
+      "matchClock": "41'"
     },
     {
       "matchNumber": 166,
