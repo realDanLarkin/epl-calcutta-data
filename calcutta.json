@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2026-12-26T04:36:15-08:00",
+    "generatedAt": "2026-12-26T04:54:56-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -233,7 +233,7 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": 55,
+      "tablePayout": 65,
       "luxuryTaxRebate": 22.8,
       "derbies": -50,
       "derbyWinner": 25,
@@ -254,9 +254,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 27.799999999999997,
-      "net": -172.2,
-      "return": -0.861
+      "totalPayout": 37.80000000000001,
+      "net": -162.2,
+      "return": -0.8109999999999999
     },
     {
       "rank": 8,
@@ -268,7 +268,7 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": -15,
+      "tablePayout": -25,
       "luxuryTaxRebate": 11.4,
       "derbies": -25,
       "derbyWinner": 0,
@@ -289,9 +289,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": -3.5999999999999943,
-      "net": -203.6,
-      "return": -1.018
+      "totalPayout": -13.599999999999994,
+      "net": -213.6,
+      "return": -1.068
     }
   ],
   "clubs": [
@@ -552,13 +552,13 @@
       "return": 0.26750000000000007
     },
     {
-      "place": 5,
+      "place": 6,
       "entry": "Nelson",
       "club": "Leeds United",
       "bid": 51,
       "luxuryTax": 0,
       "totalCost": 51,
-      "tablePayout": 60,
+      "tablePayout": 50,
       "luxuryTaxRebate": 11.4,
       "derbies": 0,
       "derbyWinner": 0,
@@ -579,18 +579,18 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 171.4,
-      "net": 120.4,
-      "return": 2.3607843137254902
+      "totalPayout": 161.4,
+      "net": 110.4,
+      "return": 2.1647058823529415
     },
     {
-      "place": 6,
+      "place": 5,
       "entry": "Brennan",
       "club": "Aston Villa",
       "bid": 100,
       "luxuryTax": 0,
       "totalCost": 100,
-      "tablePayout": 50,
+      "tablePayout": 60,
       "luxuryTaxRebate": 11.4,
       "derbies": 0,
       "derbyWinner": 25,
@@ -611,9 +611,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 61.4,
-      "net": -38.6,
-      "return": -0.386
+      "totalPayout": 71.4,
+      "net": -28.599999999999994,
+      "return": -0.2859999999999999
     },
     {
       "place": 12,
@@ -987,27 +987,27 @@
     },
     {
       "place": 5,
-      "club": "Leeds United",
+      "club": "Aston Villa",
       "played": 17,
       "points": 28,
       "wins": 7,
       "draws": 7,
       "losses": 3,
-      "gf": 22,
-      "ga": 12,
-      "gd": 10
+      "gf": 30,
+      "ga": 23,
+      "gd": 7
     },
     {
       "place": 6,
-      "club": "Aston Villa",
+      "club": "Leeds United",
       "played": 17,
-      "points": 26,
-      "wins": 6,
-      "draws": 8,
-      "losses": 3,
-      "gf": 29,
-      "ga": 23,
-      "gd": 6
+      "points": 27,
+      "wins": 7,
+      "draws": 6,
+      "losses": 4,
+      "gf": 22,
+      "ga": 13,
+      "gd": 9
     },
     {
       "place": 7,
@@ -4872,15 +4872,15 @@
         "club": "Leeds United",
         "entry": "Nelson"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 0,
+      "result": "1 - 0",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 1,
       "awayGoals": 0,
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "5'"
+      "matchClock": "23'"
     },
     {
       "matchNumber": 164,
@@ -10858,6 +10858,31 @@
       ]
     },
     {
+      "player": "Nicolas Jackson",
+      "club": "Aston Villa",
+      "entry": "Brennan",
+      "current": 10,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        9,
+        9,
+        10
+      ]
+    },
+    {
       "player": "Dominic Calvert-Lewin",
       "club": "Leeds United",
       "entry": "Nelson",
@@ -10878,31 +10903,6 @@
         5,
         7,
         7,
-        9,
-        9
-      ]
-    },
-    {
-      "player": "Nicolas Jackson",
-      "club": "Aston Villa",
-      "entry": "Brennan",
-      "current": 9,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        2,
-        4,
-        5,
-        6,
-        6,
-        6,
-        6,
-        6,
-        9,
         9,
         9
       ]
@@ -15685,31 +15685,6 @@
       ]
     },
     {
-      "goalkeeper": "James Trafford",
-      "club": "Leeds United",
-      "entry": "Nelson",
-      "current": 8,
-      "history": [
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        3,
-        3,
-        4,
-        4,
-        5,
-        5,
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    {
       "goalkeeper": "David Raya",
       "club": "Arsenal",
       "entry": "Dilks",
@@ -15730,6 +15705,31 @@
         7,
         7,
         7,
+        7,
+        7
+      ]
+    },
+    {
+      "goalkeeper": "James Trafford",
+      "club": "Leeds United",
+      "entry": "Nelson",
+      "current": 7,
+      "history": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
         7,
         7
       ]
@@ -31443,7 +31443,7 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": 55,
+          "tablePayout": 65,
           "luxuryTaxRebate": 22.8,
           "derbies": -50,
           "derbyWinner": 25,
@@ -31464,9 +31464,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 27.799999999999997,
-          "net": -172.2,
-          "return": -0.861
+          "totalPayout": 37.80000000000001,
+          "net": -162.2,
+          "return": -0.8109999999999999
         },
         {
           "rank": 8,
@@ -31478,7 +31478,7 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": -15,
+          "tablePayout": -25,
           "luxuryTaxRebate": 11.4,
           "derbies": -25,
           "derbyWinner": 0,
@@ -31499,9 +31499,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": -3.5999999999999943,
-          "net": -203.6,
-          "return": -1.018
+          "totalPayout": -13.599999999999994,
+          "net": -213.6,
+          "return": -1.068
         }
       ],
       "clubs": [
@@ -31762,13 +31762,13 @@
           "return": 0.26750000000000007
         },
         {
-          "place": 5,
+          "place": 6,
           "entry": "Nelson",
           "club": "Leeds United",
           "bid": 51,
           "luxuryTax": 0,
           "totalCost": 51,
-          "tablePayout": 60,
+          "tablePayout": 50,
           "luxuryTaxRebate": 11.4,
           "derbies": 0,
           "derbyWinner": 0,
@@ -31789,18 +31789,18 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 171.4,
-          "net": 120.4,
-          "return": 2.3607843137254902
+          "totalPayout": 161.4,
+          "net": 110.4,
+          "return": 2.1647058823529415
         },
         {
-          "place": 6,
+          "place": 5,
           "entry": "Brennan",
           "club": "Aston Villa",
           "bid": 100,
           "luxuryTax": 0,
           "totalCost": 100,
-          "tablePayout": 50,
+          "tablePayout": 60,
           "luxuryTaxRebate": 11.4,
           "derbies": 0,
           "derbyWinner": 25,
@@ -31821,9 +31821,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 61.4,
-          "net": -38.6,
-          "return": -0.386
+          "totalPayout": 71.4,
+          "net": -28.599999999999994,
+          "return": -0.2859999999999999
         },
         {
           "place": 12,
@@ -40731,6 +40731,16 @@
           "gap": 11
         },
         {
+          "winner": "Nott'm Forest",
+          "loser": "Aston Villa",
+          "venue": "Away",
+          "score": "1 - 2",
+          "matchweek": 4,
+          "winnerPlace": 13,
+          "loserPlace": 5,
+          "gap": 8
+        },
+        {
           "winner": "Fulham",
           "loser": "Hull City",
           "venue": "Home",
@@ -40761,16 +40771,6 @@
           "gap": 7
         },
         {
-          "winner": "Nott'm Forest",
-          "loser": "Aston Villa",
-          "venue": "Away",
-          "score": "1 - 2",
-          "matchweek": 4,
-          "winnerPlace": 13,
-          "loserPlace": 6,
-          "gap": 7
-        },
-        {
           "winner": "Coventry City",
           "loser": "Newcastle",
           "venue": "Home",
@@ -40779,16 +40779,6 @@
           "winnerPlace": 15,
           "loserPlace": 8,
           "gap": 7
-        },
-        {
-          "winner": "Bournemouth",
-          "loser": "Leeds United",
-          "venue": "Home",
-          "score": "2 - 0",
-          "matchweek": 9,
-          "winnerPlace": 11,
-          "loserPlace": 5,
-          "gap": 6
         },
         {
           "winner": "Everton",
@@ -40841,6 +40831,16 @@
           "gap": 5
         },
         {
+          "winner": "Bournemouth",
+          "loser": "Leeds United",
+          "venue": "Home",
+          "score": "2 - 0",
+          "matchweek": 9,
+          "winnerPlace": 11,
+          "loserPlace": 6,
+          "gap": 5
+        },
+        {
           "winner": "Newcastle",
           "loser": "Brighton",
           "venue": "Away",
@@ -40861,16 +40861,6 @@
           "gap": 5
         },
         {
-          "winner": "Aston Villa",
-          "loser": "Man City",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 8,
-          "winnerPlace": 6,
-          "loserPlace": 2,
-          "gap": 4
-        },
-        {
           "winner": "Ipswich Town",
           "loser": "Sunderland",
           "venue": "Home",
@@ -40878,6 +40868,16 @@
           "matchweek": 1,
           "winnerPlace": 19,
           "loserPlace": 16,
+          "gap": 3
+        },
+        {
+          "winner": "Aston Villa",
+          "loser": "Man City",
+          "venue": "Home",
+          "score": "2 - 1",
+          "matchweek": 8,
+          "winnerPlace": 5,
+          "loserPlace": 2,
           "gap": 3
         },
         {
@@ -41004,9 +41004,9 @@
       "riseFall": [
         {
           "club": "Leeds United",
-          "place": 5,
+          "place": 6,
           "lastSeasonPlace": 14,
-          "change": 9
+          "change": 8
         },
         {
           "club": "Brighton",
@@ -41081,16 +41081,16 @@
           "change": 0
         },
         {
+          "club": "Aston Villa",
+          "place": 5,
+          "lastSeasonPlace": 4,
+          "change": -1
+        },
+        {
           "club": "Everton",
           "place": 14,
           "lastSeasonPlace": 13,
           "change": -1
-        },
-        {
-          "club": "Aston Villa",
-          "place": 6,
-          "lastSeasonPlace": 4,
-          "change": -2
         },
         {
           "club": "Crystal Palace",
@@ -41138,8 +41138,8 @@
         {
           "club": "Aston Villa",
           "firstHalfPlayed": 17,
-          "firstHalfPoints": 26,
-          "firstHalfPPM": 1.5294117647058822,
+          "firstHalfPoints": 28,
+          "firstHalfPPM": 1.6470588235294117,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -41259,8 +41259,8 @@
         {
           "club": "Leeds United",
           "firstHalfPlayed": 17,
-          "firstHalfPoints": 28,
-          "firstHalfPPM": 1.6470588235294117,
+          "firstHalfPoints": 27,
+          "firstHalfPPM": 1.588235294117647,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
