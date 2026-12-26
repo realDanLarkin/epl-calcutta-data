@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 17,
-    "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-26T08:48:39-08:00",
+    "status": "In Progress - 4 complete, 1 in progress, 5 not started",
+    "generatedAt": "2026-12-26T08:55:15-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -957,9 +957,9 @@
       "wins": 10,
       "draws": 3,
       "losses": 4,
-      "gf": 35,
+      "gf": 36,
       "ga": 11,
-      "gd": 24
+      "gd": 25
     },
     {
       "place": 3,
@@ -1138,8 +1138,8 @@
       "draws": 7,
       "losses": 8,
       "gf": 15,
-      "ga": 26,
-      "gd": -11
+      "ga": 27,
+      "gd": -12
     },
     {
       "place": 18,
@@ -4902,8 +4902,8 @@
       "awayGoals": 2,
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Robin Roefs",
-      "matchStatus": "In Progress",
-      "matchClock": "89'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 165,
@@ -4918,15 +4918,15 @@
         "club": "Brighton",
         "entry": "Machel/Machel"
       },
-      "result": "0 - 3",
+      "result": "0 - 4",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Bart Verbruggen",
-      "matchStatus": "In Progress",
-      "matchClock": "90'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 167,
@@ -4949,7 +4949,7 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Ellery Balcombe",
       "matchStatus": "In Progress",
-      "matchClock": "89'"
+      "matchClock": "90'+6'"
     },
     {
       "matchNumber": 170,
@@ -4971,8 +4971,8 @@
       "awayGoals": 0,
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Djordje Petrovic",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+1'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 166,
@@ -11558,6 +11558,31 @@
       ]
     },
     {
+      "player": "Yasin Ayari",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Noah Okafor",
       "club": "Leeds United",
       "entry": "Nelson",
@@ -12002,31 +12027,6 @@
         2,
         2,
         2,
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "player": "Yasin Ayari",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         3,
         3,
         3
