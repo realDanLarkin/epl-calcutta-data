@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-26T07:49:58-08:00",
+    "generatedAt": "2026-12-26T08:10:39-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -957,9 +957,9 @@
       "wins": 10,
       "draws": 3,
       "losses": 4,
-      "gf": 33,
+      "gf": 34,
       "ga": 11,
-      "gd": 22
+      "gd": 23
     },
     {
       "place": 3,
@@ -1138,8 +1138,8 @@
       "draws": 7,
       "losses": 8,
       "gf": 15,
-      "ga": 24,
-      "gd": -9
+      "ga": 25,
+      "gd": -10
     },
     {
       "place": 18,
@@ -4903,7 +4903,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "50'"
     },
     {
       "matchNumber": 165,
@@ -4918,15 +4918,15 @@
         "club": "Brighton",
         "entry": "Machel/Machel"
       },
-      "result": "0 - 1",
+      "result": "0 - 2",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "51'"
     },
     {
       "matchNumber": 167,
@@ -4949,7 +4949,7 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Ellery Balcombe",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "51'"
     },
     {
       "matchNumber": 170,
@@ -4972,7 +4972,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "HT"
+      "matchClock": "52'"
     },
     {
       "matchNumber": 166,
@@ -11233,6 +11233,31 @@
       ]
     },
     {
+      "player": "Jack Hinshelwood",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 5,
+      "history": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ]
+    },
+    {
       "player": "João Pedro",
       "club": "Chelsea",
       "entry": "Evans/Newell",
@@ -11404,31 +11429,6 @@
         4,
         4,
         4,
-        4
-      ]
-    },
-    {
-      "player": "Jack Hinshelwood",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 4,
-      "history": [
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         4
       ]
     },
