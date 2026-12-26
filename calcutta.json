@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 1 complete, 4 in progress, 5 not started",
-    "generatedAt": "2026-12-26T08:10:39-08:00",
+    "generatedAt": "2026-12-26T08:18:37-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -957,9 +957,9 @@
       "wins": 10,
       "draws": 3,
       "losses": 4,
-      "gf": 34,
+      "gf": 35,
       "ga": 11,
-      "gd": 23
+      "gd": 24
     },
     {
       "place": 3,
@@ -1138,8 +1138,8 @@
       "draws": 7,
       "losses": 8,
       "gf": 15,
-      "ga": 25,
-      "gd": -10
+      "ga": 26,
+      "gd": -11
     },
     {
       "place": 18,
@@ -4903,7 +4903,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "50'"
+      "matchClock": "59'"
     },
     {
       "matchNumber": 165,
@@ -4918,15 +4918,15 @@
         "club": "Brighton",
         "entry": "Machel/Machel"
       },
-      "result": "0 - 2",
+      "result": "0 - 3",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 2,
+      "awayGoals": 3,
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "51'"
+      "matchClock": "59'"
     },
     {
       "matchNumber": 167,
@@ -4949,7 +4949,7 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Ellery Balcombe",
       "matchStatus": "In Progress",
-      "matchClock": "51'"
+      "matchClock": "59'"
     },
     {
       "matchNumber": 170,
@@ -4972,7 +4972,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "52'"
+      "matchClock": "60'"
     },
     {
       "matchNumber": 166,
@@ -11358,6 +11358,31 @@
       ]
     },
     {
+      "player": "Charalambos Kostoulas",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5
+      ]
+    },
+    {
       "player": "James Maddison",
       "club": "Tottenham",
       "entry": "Dilks",
@@ -11527,31 +11552,6 @@
         3,
         3,
         4,
-        4,
-        4,
-        4
-      ]
-    },
-    {
-      "player": "Charalambos Kostoulas",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         4,
         4,
         4
