@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 8 complete, 1 in progress, 1 not started",
-    "generatedAt": "2026-12-27T09:38:20-08:00",
+    "generatedAt": "2026-12-27T09:44:58-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1090,8 +1090,8 @@
       "draws": 6,
       "losses": 7,
       "gf": 17,
-      "ga": 22,
-      "gd": -5
+      "ga": 23,
+      "gd": -6
     },
     {
       "place": 14,
@@ -1137,9 +1137,9 @@
       "wins": 3,
       "draws": 5,
       "losses": 9,
-      "gf": 22,
+      "gf": 23,
       "ga": 35,
-      "gd": -13
+      "gd": -12
     },
     {
       "place": 18,
@@ -5056,15 +5056,15 @@
         "club": "Nott'm Forest",
         "entry": "Dilks"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "50'"
+      "matchClock": "56'"
     },
     {
       "matchNumber": 163,
@@ -40899,7 +40899,7 @@
           "winner": "Man United",
           "loser": "Nott'm Forest",
           "venue": "Home",
-          "score": "1 - 0",
+          "score": "2 - 0",
           "matchweek": 17,
           "winnerPlace": 17,
           "loserPlace": 13,
