@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-12-27T12:25:05-08:00",
+    "generatedAt": "2026-12-27T12:31:46-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -81,7 +81,7 @@
       "return": 0.7569999999999999
     },
     {
-      "rank": 5,
+      "rank": 4,
       "entry": "Larkin",
       "clubs": [
         "Man City",
@@ -90,7 +90,7 @@
       "buyIn": 200,
       "luxuryTax": 39,
       "totalCost": 239,
-      "tablePayout": 225,
+      "tablePayout": 250,
       "luxuryTaxRebate": 0,
       "derbies": 25,
       "derbyWinner": 25,
@@ -111,12 +111,12 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": -100,
       "biggestUpsetWin": 0,
-      "totalPayout": 175,
-      "net": -64,
-      "return": -0.26778242677824265
+      "totalPayout": 200,
+      "net": -39,
+      "return": -0.16317991631799164
     },
     {
-      "rank": 8,
+      "rank": 7,
       "entry": "Bishop/Foster",
       "clubs": [
         "Everton",
@@ -188,7 +188,7 @@
       "return": -0.08108108108108109
     },
     {
-      "rank": 4,
+      "rank": 5,
       "entry": "Evans/Newell",
       "clubs": [
         "Chelsea",
@@ -223,7 +223,7 @@
       "return": -0.23399209486166003
     },
     {
-      "rank": 7,
+      "rank": 8,
       "entry": "Brennan",
       "clubs": [
         "Aston Villa",
@@ -233,7 +233,7 @@
       "buyIn": 200,
       "luxuryTax": 0,
       "totalCost": 200,
-      "tablePayout": 30,
+      "tablePayout": 5,
       "luxuryTaxRebate": 22.8,
       "derbies": -50,
       "derbyWinner": 25,
@@ -254,9 +254,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": 2.8000000000000114,
-      "net": -197.2,
-      "return": -0.986
+      "totalPayout": -22.19999999999999,
+      "net": -222.2,
+      "return": -1.111
     },
     {
       "rank": 6,
@@ -712,13 +712,13 @@
       "return": 9.885714285714286
     },
     {
-      "place": 20,
+      "place": 19,
       "entry": "Larkin",
       "club": "Ipswich Town",
       "bid": 40,
       "luxuryTax": 0,
       "totalCost": 40,
-      "tablePayout": -75,
+      "tablePayout": -50,
       "luxuryTaxRebate": 0,
       "derbies": 0,
       "derbyWinner": 0,
@@ -739,9 +739,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": -75,
-      "net": -115,
-      "return": -2.875
+      "totalPayout": -50,
+      "net": -90,
+      "return": -2.25
     },
     {
       "place": 18,
@@ -904,13 +904,13 @@
       "return": -0.3902439024390244
     },
     {
-      "place": 19,
+      "place": 20,
       "entry": "Brennan",
       "club": "Crystal Palace",
       "bid": 31,
       "luxuryTax": 0,
       "totalCost": 31,
-      "tablePayout": -50,
+      "tablePayout": -75,
       "luxuryTaxRebate": 0,
       "derbies": -25,
       "derbyWinner": 0,
@@ -931,9 +931,9 @@
       "secondHalfCollapse": 0,
       "biggestUpsetLoss": 0,
       "biggestUpsetWin": 0,
-      "totalPayout": -75,
-      "net": -106,
-      "return": -3.4193548387096775
+      "totalPayout": -100,
+      "net": -131,
+      "return": -4.225806451612903
     }
   ],
   "eplTable": [
@@ -941,13 +941,13 @@
       "place": 1,
       "club": "Arsenal",
       "played": 17,
-      "points": 38,
-      "wins": 11,
-      "draws": 5,
+      "points": 40,
+      "wins": 12,
+      "draws": 4,
       "losses": 1,
-      "gf": 28,
+      "gf": 29,
       "ga": 14,
-      "gd": 14
+      "gd": 15
     },
     {
       "place": 2,
@@ -1155,18 +1155,6 @@
     },
     {
       "place": 19,
-      "club": "Crystal Palace",
-      "played": 17,
-      "points": 13,
-      "wins": 3,
-      "draws": 4,
-      "losses": 10,
-      "gf": 22,
-      "ga": 38,
-      "gd": -16
-    },
-    {
-      "place": 20,
       "club": "Ipswich Town",
       "played": 17,
       "points": 13,
@@ -1175,6 +1163,18 @@
       "losses": 10,
       "gf": 18,
       "ga": 35,
+      "gd": -17
+    },
+    {
+      "place": 20,
+      "club": "Crystal Palace",
+      "played": 17,
+      "points": 12,
+      "wins": 3,
+      "draws": 3,
+      "losses": 11,
+      "gf": 22,
+      "ga": 39,
       "gd": -17
     }
   ],
@@ -5079,15 +5079,15 @@
         "club": "Arsenal",
         "entry": "Dilks"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
+      "result": "0 - 1",
+      "homeResult": "Loss",
+      "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "67'"
+      "matchClock": "74'"
     },
     {
       "matchNumber": 176,
@@ -10983,6 +10983,31 @@
       ]
     },
     {
+      "player": "Kai Havertz",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 7,
+      "history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
       "player": "Thierno Barry",
       "club": "Everton",
       "entry": "Bishop/Foster",
@@ -11080,31 +11105,6 @@
         7,
         7,
         7
-      ]
-    },
-    {
-      "player": "Kai Havertz",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 6,
-      "history": [
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4,
-        5,
-        6,
-        6
       ]
     },
     {
@@ -16085,31 +16085,6 @@
       ]
     },
     {
-      "goalkeeper": "Dean Henderson",
-      "club": "Crystal Palace",
-      "entry": "Brennan",
-      "current": 1,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ]
-    },
-    {
       "goalkeeper": "Senne Lammens",
       "club": "Man United",
       "entry": "Nelson",
@@ -16238,6 +16213,31 @@
       "goalkeeper": "Kjell Scherpen",
       "club": "Ipswich Town",
       "entry": "Larkin",
+      "current": 0,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "goalkeeper": "Dean Henderson",
+      "club": "Crystal Palace",
+      "entry": "Brennan",
       "current": 0,
       "history": [
         0,
@@ -31316,7 +31316,7 @@
           "return": 0.7569999999999999
         },
         {
-          "rank": 5,
+          "rank": 4,
           "entry": "Larkin",
           "clubs": [
             "Man City",
@@ -31325,7 +31325,7 @@
           "buyIn": 200,
           "luxuryTax": 39,
           "totalCost": 239,
-          "tablePayout": 225,
+          "tablePayout": 250,
           "luxuryTaxRebate": 0,
           "derbies": 25,
           "derbyWinner": 25,
@@ -31346,12 +31346,12 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": -100,
           "biggestUpsetWin": 0,
-          "totalPayout": 175,
-          "net": -64,
-          "return": -0.26778242677824265
+          "totalPayout": 200,
+          "net": -39,
+          "return": -0.16317991631799164
         },
         {
-          "rank": 8,
+          "rank": 7,
           "entry": "Bishop/Foster",
           "clubs": [
             "Everton",
@@ -31423,7 +31423,7 @@
           "return": -0.08108108108108109
         },
         {
-          "rank": 4,
+          "rank": 5,
           "entry": "Evans/Newell",
           "clubs": [
             "Chelsea",
@@ -31458,7 +31458,7 @@
           "return": -0.23399209486166003
         },
         {
-          "rank": 7,
+          "rank": 8,
           "entry": "Brennan",
           "clubs": [
             "Aston Villa",
@@ -31468,7 +31468,7 @@
           "buyIn": 200,
           "luxuryTax": 0,
           "totalCost": 200,
-          "tablePayout": 30,
+          "tablePayout": 5,
           "luxuryTaxRebate": 22.8,
           "derbies": -50,
           "derbyWinner": 25,
@@ -31489,9 +31489,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": 2.8000000000000114,
-          "net": -197.2,
-          "return": -0.986
+          "totalPayout": -22.19999999999999,
+          "net": -222.2,
+          "return": -1.111
         },
         {
           "rank": 6,
@@ -31947,13 +31947,13 @@
           "return": 9.885714285714286
         },
         {
-          "place": 20,
+          "place": 19,
           "entry": "Larkin",
           "club": "Ipswich Town",
           "bid": 40,
           "luxuryTax": 0,
           "totalCost": 40,
-          "tablePayout": -75,
+          "tablePayout": -50,
           "luxuryTaxRebate": 0,
           "derbies": 0,
           "derbyWinner": 0,
@@ -31974,9 +31974,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": -75,
-          "net": -115,
-          "return": -2.875
+          "totalPayout": -50,
+          "net": -90,
+          "return": -2.25
         },
         {
           "place": 18,
@@ -32139,13 +32139,13 @@
           "return": -0.3902439024390244
         },
         {
-          "place": 19,
+          "place": 20,
           "entry": "Brennan",
           "club": "Crystal Palace",
           "bid": 31,
           "luxuryTax": 0,
           "totalCost": 31,
-          "tablePayout": -50,
+          "tablePayout": -75,
           "luxuryTaxRebate": 0,
           "derbies": -25,
           "derbyWinner": 0,
@@ -32166,9 +32166,9 @@
           "secondHalfCollapse": 0,
           "biggestUpsetLoss": 0,
           "biggestUpsetWin": 0,
-          "totalPayout": -75,
-          "net": -106,
-          "return": -3.4193548387096775
+          "totalPayout": -100,
+          "net": -131,
+          "return": -4.225806451612903
         }
       ]
     }
@@ -40776,6 +40776,16 @@
           "gap": 8
         },
         {
+          "winner": "Crystal Palace",
+          "loser": "Nott'm Forest",
+          "venue": "Home",
+          "score": "3 - 1",
+          "matchweek": 6,
+          "winnerPlace": 20,
+          "loserPlace": 13,
+          "gap": 7
+        },
+        {
           "winner": "Sunderland",
           "loser": "Chelsea",
           "venue": "Home",
@@ -40794,16 +40804,6 @@
           "winnerPlace": 10,
           "loserPlace": 3,
           "gap": 7
-        },
-        {
-          "winner": "Crystal Palace",
-          "loser": "Nott'm Forest",
-          "venue": "Home",
-          "score": "3 - 1",
-          "matchweek": 6,
-          "winnerPlace": 19,
-          "loserPlace": 13,
-          "gap": 6
         },
         {
           "winner": "Coventry City",
@@ -40836,16 +40836,6 @@
           "gap": 6
         },
         {
-          "winner": "Ipswich Town",
-          "loser": "Sunderland",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 1,
-          "winnerPlace": 20,
-          "loserPlace": 15,
-          "gap": 5
-        },
-        {
           "winner": "Chelsea",
           "loser": "Brighton",
           "venue": "Home",
@@ -40874,6 +40864,16 @@
           "winnerPlace": 15,
           "loserPlace": 10,
           "gap": 5
+        },
+        {
+          "winner": "Ipswich Town",
+          "loser": "Sunderland",
+          "venue": "Home",
+          "score": "2 - 1",
+          "matchweek": 1,
+          "winnerPlace": 19,
+          "loserPlace": 15,
+          "gap": 4
         },
         {
           "winner": "Everton",
@@ -40936,6 +40936,16 @@
           "gap": 3
         },
         {
+          "winner": "Crystal Palace",
+          "loser": "Man United",
+          "venue": "Home",
+          "score": "2 - 1",
+          "matchweek": 15,
+          "winnerPlace": 20,
+          "loserPlace": 17,
+          "gap": 3
+        },
+        {
           "winner": "Newcastle",
           "loser": "Brentford",
           "venue": "Away",
@@ -40946,6 +40956,16 @@
           "gap": 3
         },
         {
+          "winner": "Crystal Palace",
+          "loser": "Fulham",
+          "venue": "Away",
+          "score": "2 - 3",
+          "matchweek": 3,
+          "winnerPlace": 20,
+          "loserPlace": 18,
+          "gap": 2
+        },
+        {
           "winner": "Brighton",
           "loser": "Arsenal",
           "venue": "Home",
@@ -40953,16 +40973,6 @@
           "matchweek": 5,
           "winnerPlace": 3,
           "loserPlace": 1,
-          "gap": 2
-        },
-        {
-          "winner": "Ipswich Town",
-          "loser": "Fulham",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 6,
-          "winnerPlace": 20,
-          "loserPlace": 18,
           "gap": 2
         },
         {
@@ -40976,36 +40986,6 @@
           "gap": 2
         },
         {
-          "winner": "Crystal Palace",
-          "loser": "Man United",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 15,
-          "winnerPlace": 19,
-          "loserPlace": 17,
-          "gap": 2
-        },
-        {
-          "winner": "Crystal Palace",
-          "loser": "Fulham",
-          "venue": "Away",
-          "score": "2 - 3",
-          "matchweek": 3,
-          "winnerPlace": 19,
-          "loserPlace": 18,
-          "gap": 1
-        },
-        {
-          "winner": "Ipswich Town",
-          "loser": "Crystal Palace",
-          "venue": "Away",
-          "score": "2 - 3",
-          "matchweek": 4,
-          "winnerPlace": 20,
-          "loserPlace": 19,
-          "gap": 1
-        },
-        {
           "winner": "Newcastle",
           "loser": "Hull City",
           "venue": "Home",
@@ -41013,6 +40993,16 @@
           "matchweek": 5,
           "winnerPlace": 10,
           "loserPlace": 9,
+          "gap": 1
+        },
+        {
+          "winner": "Ipswich Town",
+          "loser": "Fulham",
+          "venue": "Home",
+          "score": "2 - 1",
+          "matchweek": 6,
+          "winnerPlace": 19,
+          "loserPlace": 18,
           "gap": 1
         },
         {
@@ -41135,7 +41125,7 @@
         },
         {
           "club": "Ipswich Town",
-          "place": 20,
+          "place": 19,
           "lastSeasonPlace": "Promoted",
           "change": 0
         },
@@ -41159,9 +41149,9 @@
         },
         {
           "club": "Crystal Palace",
-          "place": 19,
+          "place": 20,
           "lastSeasonPlace": 15,
-          "change": -4
+          "change": -5
         },
         {
           "club": "Bournemouth",
@@ -41192,8 +41182,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 17,
-          "firstHalfPoints": 38,
-          "firstHalfPPM": 2.235294117647059,
+          "firstHalfPoints": 40,
+          "firstHalfPPM": 2.3529411764705883,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -41269,8 +41259,8 @@
         {
           "club": "Crystal Palace",
           "firstHalfPlayed": 17,
-          "firstHalfPoints": 13,
-          "firstHalfPPM": 0.7647058823529411,
+          "firstHalfPoints": 12,
+          "firstHalfPPM": 0.7058823529411765,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -41444,7 +41434,7 @@
         {
           "club": "Ipswich Town",
           "entry": "Larkin",
-          "place": 20,
+          "place": 19,
           "played": 17,
           "wins": 3,
           "draws": 4,
