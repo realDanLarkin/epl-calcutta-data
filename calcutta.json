@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 17,
-    "status": "In Progress - 7 complete, 1 in progress, 2 not started",
-    "generatedAt": "2026-12-27T07:54:26-08:00",
+    "status": "In Progress - 8 complete, 0 in progress, 2 not started",
+    "generatedAt": "2026-12-27T08:00:59-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -5040,8 +5040,8 @@
       "awayGoals": 3,
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Emiliano Martínez",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+7'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 168,
