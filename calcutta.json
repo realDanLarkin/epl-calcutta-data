@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 17,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-12-27T12:39:18-08:00",
+    "generatedAt": "2026-12-27T12:45:50-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -5087,7 +5087,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "81'"
+      "matchClock": "88'"
     },
     {
       "matchNumber": 176,
