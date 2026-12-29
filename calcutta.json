@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 0 complete, 3 in progress, 7 not started",
-    "generatedAt": "2026-12-29T13:08:37-08:00",
+    "generatedAt": "2026-12-29T13:15:34-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -981,9 +981,9 @@
       "wins": 8,
       "draws": 6,
       "losses": 4,
-      "gf": 25,
+      "gf": 26,
       "ga": 14,
-      "gd": 11
+      "gd": 12
     },
     {
       "place": 5,
@@ -1054,8 +1054,8 @@
       "draws": 7,
       "losses": 5,
       "gf": 23,
-      "ga": 20,
-      "gd": 3
+      "ga": 21,
+      "gd": 2
     },
     {
       "place": 11,
@@ -5102,15 +5102,15 @@
         "club": "Leeds United",
         "entry": "Nelson"
       },
-      "result": "0 - 3",
+      "result": "0 - 4",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 0,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "In Progress",
-      "matchClock": "78'"
+      "matchClock": "85'"
     },
     {
       "matchNumber": 180,
@@ -5133,7 +5133,7 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "In Progress",
-      "matchClock": "82'"
+      "matchClock": "88'"
     },
     {
       "matchNumber": 174,
@@ -12341,6 +12341,32 @@
       ]
     },
     {
+      "player": "Anton Stach",
+      "club": "Leeds United",
+      "entry": "Nelson",
+      "current": 2,
+      "history": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
       "player": "Nilson Angulo",
       "club": "Sunderland",
       "entry": "Bishop/Foster",
@@ -13410,32 +13436,6 @@
       "player": "Nobel Mendy",
       "club": "Hull City",
       "entry": "Evans/Newell",
-      "current": 1,
-      "history": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "player": "Anton Stach",
-      "club": "Leeds United",
-      "entry": "Nelson",
       "current": 1,
       "history": [
         1,
@@ -43323,8 +43323,8 @@
           "draws": 7,
           "losses": 5,
           "goalsFor": 23,
-          "goalsAgainst": 20,
-          "goalDifference": 3,
+          "goalsAgainst": 21,
+          "goalDifference": 2,
           "points": 25,
           "pointsVsRelegation": 12,
           "status": "Safe"
