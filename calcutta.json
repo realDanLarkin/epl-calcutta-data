@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 18,
-    "status": "In Progress - 1 complete, 2 in progress, 7 not started",
-    "generatedAt": "2026-12-29T13:22:22-08:00",
+    "status": "In Progress - 2 complete, 1 in progress, 7 not started",
+    "generatedAt": "2026-12-29T13:28:58-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -5109,8 +5109,8 @@
       "awayGoals": 5,
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "James Trafford",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+1'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 180,
@@ -5156,7 +5156,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Gerónimo Rulli",
       "matchStatus": "In Progress",
-      "matchClock": "47'"
+      "matchClock": "54'"
     },
     {
       "matchNumber": 172,
