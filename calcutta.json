@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 2 complete, 1 in progress, 7 not started",
-    "generatedAt": "2026-12-29T13:49:24-08:00",
+    "generatedAt": "2026-12-29T13:56:05-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -5156,7 +5156,7 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Gerónimo Rulli",
       "matchStatus": "In Progress",
-      "matchClock": "74'"
+      "matchClock": "81'"
     },
     {
       "matchNumber": 172,
