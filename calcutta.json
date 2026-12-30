@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "Not Started",
-    "generatedAt": "2026-12-30T14:23:57-08:00",
+    "generatedAt": "2026-12-30T14:55:04-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1200,7 +1200,30 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Kai Havertz",
+          "minute": "15'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bukayo Saka",
+          "minute": "23'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 2,
@@ -1223,7 +1246,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Semi Ajayi",
+          "minute": "17'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Nobel Mendy",
+          "minute": "38'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 3,
@@ -1246,7 +1285,23 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Kiernan Dewsbury-Hall",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Thierno Barry",
+          "minute": "53'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 4,
@@ -1269,7 +1324,30 @@
       "homeGoalkeeper": "Kjell Scherpen",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Emersonn",
+          "minute": "24'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nilson Angulo",
+          "minute": "39'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Clarke",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 5,
@@ -1292,7 +1370,16 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Anton Stach",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 6,
@@ -1315,7 +1402,30 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Keane Lewis-Potter",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Vitaly Janelt",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Michael Kayode",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 7,
@@ -1338,7 +1448,37 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Marco Bizot",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Victor Lindelöf",
+          "minute": "8'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Maxim De Cuyper",
+          "minute": "18'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Hinshelwood",
+          "minute": "30'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Hinshelwood",
+          "minute": "31'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 8,
@@ -1361,7 +1501,30 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Marcus Tavernier",
+          "minute": "26'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Marc Guéhi",
+          "minute": "84'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Josko Gvardiol",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 9,
@@ -1384,7 +1547,37 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Anthony Elanga",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Cody Gakpo",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Joe Willock",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Dominik Szoboszlai",
+          "minute": "90'+9'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 10,
@@ -1407,7 +1600,44 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Robert Sanchez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Josh King",
+          "minute": "23'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Morgan Rogers",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Cole Palmer",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Gonzalo García",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 15,
@@ -1430,7 +1660,44 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "17'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Rayan Cherki",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Gianluigi Donnarumma",
+          "minute": "56'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Rayan Cherki",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "84'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 17,
@@ -1453,7 +1720,37 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Dan Ndoye",
+          "minute": "24'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Alexander Isak",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Morgan Gibbs-White",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Víctor Muñoz",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 11,
@@ -1476,7 +1773,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Alex Scott",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "James Tarkowski",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 14,
@@ -1499,7 +1812,16 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Liam Millar",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 20,
@@ -1522,7 +1844,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Anthony Elanga",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Yoane Wissa",
+          "minute": "72'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 13,
@@ -1545,7 +1883,58 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Romeo Lavia",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Pedro Neto",
+          "minute": "14'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "João Pedro",
+          "minute": "32'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Malick Yalcouyé",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "63'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Cole Palmer",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Pascal Groß",
+          "minute": "90'+6'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 16,
@@ -1568,7 +1957,23 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Kevin Schade",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "79'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 19,
@@ -1591,7 +1996,16 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Wilson Isidor",
+          "minute": "75'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 18,
@@ -1614,7 +2028,58 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Kjell Scherpen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Leif Davis",
+          "minute": "29'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jacob Greaves",
+          "minute": "56'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "61'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bryan Mbeumo",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Chuba Akpom",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 12,
@@ -1637,7 +2102,16 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Bukayo Saka",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 27,
@@ -1660,7 +2134,23 @@
       "homeGoalkeeper": "Kjell Scherpen",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alexander Isak",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alexander Isak",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 29,
@@ -1683,7 +2173,37 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Marcus Tavernier",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Malick Thiaw",
+          "minute": "35'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jacob Ramsey",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 22,
@@ -1706,7 +2226,23 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Vitaly Janelt",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Enzo Le Fée",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 23,
@@ -1729,7 +2265,23 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jayden Bogle",
+          "minute": "15'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Luka Vuskovic",
+          "minute": "71'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 25,
@@ -1752,7 +2304,44 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Josh King",
+          "minute": "11'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Tyrick Mitchell",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "César Palacios",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Tyrick Mitchell",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Ben Chilwell",
+          "minute": "77'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 28,
@@ -1775,7 +2364,16 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "26'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 30,
@@ -1798,7 +2396,8 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 26,
@@ -1821,7 +2420,8 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 24,
@@ -1844,7 +2444,37 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Bryan Mbeumo",
+          "minute": "46'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Tyrique George",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Benjamin Šeško",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ainsley Maitland-Niles",
+          "minute": "90'+6'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 21,
@@ -1867,7 +2497,30 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Morgan Rogers",
+          "minute": "2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Kai Havertz",
+          "minute": "25'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "50'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 31,
@@ -1890,7 +2543,37 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Kevin Schade",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Justin Kluivert",
+          "minute": "38'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Marcus Tavernier",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kevin Schade",
+          "minute": "56'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 32,
@@ -1913,7 +2596,30 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Liam Delap",
+          "minute": "46'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Alysson",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Igor Jesus",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 33,
@@ -1936,7 +2642,37 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Morgan Rogers",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Mohamed Belloumi",
+          "minute": "28'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Mohamed Belloumi",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "João Pedro",
+          "minute": "66'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 35,
@@ -1959,7 +2695,44 @@
       "homeGoalkeeper": "Walter Benítez",
       "awayGoalkeeper": "Kjell Scherpen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Anan Khalaili",
+          "minute": "14'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Emersonn",
+          "minute": "23'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Leif Davis",
+          "minute": "45'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jørgen Strand Larsen",
+          "minute": "75'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Zian Flemming",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 37,
@@ -1982,7 +2755,8 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 40,
@@ -2005,7 +2779,8 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 39,
@@ -2028,7 +2803,23 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Bruno Guimarães",
+          "minute": "58'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bukayo Saka",
+          "minute": "90'+7'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 34,
@@ -2051,7 +2842,44 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Charalambos Kostoulas",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Malick Yalcouyé",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Pascal Groß",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Lewis Dunk",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Yasin Ayari",
+          "minute": "90'+4'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 38,
@@ -2074,7 +2902,16 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 36,
@@ -2097,7 +2934,44 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Lewis Miley",
+          "minute": "32'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jayden Bogle",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "45'+1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Noah Okafor",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bazoumana Touré",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 42,
@@ -2120,7 +2994,30 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jaidon Anthony",
+          "minute": "61'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Igor Thiago",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Fábio Carvalho",
+          "minute": "90'+4'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 50,
@@ -2143,7 +3040,44 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Johan Manzambi",
+          "minute": "45'+4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nicolas Jackson",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Emiliano Buendía",
+          "minute": "79'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Conor Gallagher",
+          "minute": "86'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jan Paul van Hecke",
+          "minute": "90'+8'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 43,
@@ -2166,7 +3100,30 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Pascal Groß",
+          "minute": "31'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Charalambos Kostoulas",
+          "minute": "45'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Chema Andrés",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 44,
@@ -2189,7 +3146,16 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Thierno Barry",
+          "minute": "11'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 48,
@@ -2212,7 +3178,30 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Joe Willock",
+          "minute": "3'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Lewis Hall",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Mohamed-Ali Cho",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 49,
@@ -2235,7 +3224,16 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jay Da Silva",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 41,
@@ -2258,7 +3256,16 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alexander Isak",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 46,
@@ -2281,7 +3288,8 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Walter Benítez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 47,
@@ -2304,7 +3312,65 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Enzo Fernández",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Brian Brobbey",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Rayan Cherki",
+          "minute": "29'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Brian Brobbey",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Antoine Semenyo",
+          "minute": "43'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Antoine Semenyo",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Brian Brobbey",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "81'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 45,
@@ -2327,7 +3393,23 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Lisandro Martínez",
+          "minute": "63'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Matheus Cunha",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 51,
@@ -2350,7 +3432,30 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "James Justin",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Riccardo Calafiori",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Guimarães",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 52,
@@ -2373,7 +3478,37 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Yehor Yarmoliuk",
+          "minute": "10'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Nicolas Jackson",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "John McGinn",
+          "minute": "77'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kristoffer Ajer",
+          "minute": "79'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 53,
@@ -2396,7 +3531,51 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jordan Henderson",
+          "minute": "2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Morgan Rogers",
+          "minute": "3'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "João Pedro",
+          "minute": "46'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Evanilson",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "João Pedro",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jordan Henderson",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 57,
@@ -2419,7 +3598,30 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Ryan Sessegnon",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Abdoul Ouattara",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dara O'Shea",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 60,
@@ -2442,7 +3644,23 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Maxim De Cuyper",
+          "minute": "53'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jaouen Hadjam",
+          "minute": "90'+3'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 59,
@@ -2465,7 +3683,23 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Bryan Mbeumo",
+          "minute": "73'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Dominic Solanke",
+          "minute": "90'+2'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 55,
@@ -2488,7 +3722,37 @@
       "homeGoalkeeper": "Walter Benítez",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Dan Ndoye",
+          "minute": "3'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Daichi Kamada",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jefferson Lerma",
+          "minute": "45'+4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Yeremy Pino",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 56,
@@ -2511,7 +3775,37 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Joe Gelhardt",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kiernan Dewsbury-Hall",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Thierno Barry",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Mohamed Belloumi",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 58,
@@ -2534,7 +3828,30 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "65'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jérémy Doku",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Rayan Cherki",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 54,
@@ -2557,7 +3874,44 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jack Rudoni",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Sidiki Cherif",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Sven Botman",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ellis Simms",
+          "minute": "81'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Stephen Mfuni",
+          "minute": "86'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 64,
@@ -2580,7 +3934,23 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Pedro Neto",
+          "minute": "46'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Pedro Neto",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 62,
@@ -2603,7 +3973,30 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Keane Lewis-Potter",
+          "minute": "44'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Victor Muñoz",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alexander Isak",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 65,
@@ -2626,7 +4019,16 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Alex Iwobi",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 67,
@@ -2649,7 +4051,44 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Phil Foden",
+          "minute": "19'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Daizen Maeda",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "69'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Zian Flemming",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 68,
@@ -2672,7 +4111,16 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Johan Manzambi",
+          "minute": "36'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 61,
@@ -2695,7 +4143,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Marcus Tavernier",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Evanilson",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 63,
@@ -2718,7 +4182,44 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Walter Benítez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jaydee Canvot",
+          "minute": "4'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Diego Gómez",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Yasin Ayari",
+          "minute": "10'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Charalambos Kostoulas",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Hinshelwood",
+          "minute": "84'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 66,
@@ -2741,7 +4242,23 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Bryan Mbeumo",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 69,
@@ -2764,7 +4281,16 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Noni Madueke",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 70,
@@ -2787,7 +4313,37 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "James Maddison",
+          "minute": "14'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jack Rudoni",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Omar Marmoush",
+          "minute": "58'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ben Davies",
+          "minute": "90'+6'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 77,
@@ -2810,7 +4366,23 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Neco Williams",
+          "minute": "13'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Julio Enciso",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 72,
@@ -2833,7 +4405,30 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Nicolas Jackson",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Nicolas Jackson",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 71,
@@ -2856,7 +4451,23 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Ezri konsa",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Gabriel Magalhães",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 74,
@@ -2879,7 +4490,16 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Oscar Bobb",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 73,
@@ -2902,7 +4522,23 @@
       "homeGoalkeeper": "Mike Penders",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Mike Penders",
+          "minute": "77'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Mathys Tel",
+          "minute": "87'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 75,
@@ -2925,7 +4561,23 @@
       "homeGoalkeeper": "Walter Benítez",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "William Osula",
+          "minute": "47'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Harvey Barnes",
+          "minute": "58'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 76,
@@ -2948,7 +4600,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "24'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Dango Ouattara",
+          "minute": "63'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 78,
@@ -2971,7 +4639,23 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Pascal Groß",
+          "minute": "17'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Alexander Isak",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 79,
@@ -2994,7 +4678,30 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Rayan",
+          "minute": "38'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Marcus Tavernier",
+          "minute": "43'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Evanilson",
+          "minute": "71'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 80,
@@ -3017,7 +4724,8 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 84,
@@ -3040,7 +4748,23 @@
       "homeGoalkeeper": "Mike Penders",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Morgan Rogers",
+          "minute": "50'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Cole Palmer",
+          "minute": "64'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 81,
@@ -3063,7 +4787,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Evanilson",
+          "minute": "31'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Amine Adli",
+          "minute": "90'+4'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 83,
@@ -3086,7 +4826,23 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Nikola Milenkovic",
+          "minute": "30'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Igor Thiago",
+          "minute": "76'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 85,
@@ -3109,7 +4865,37 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Tatsuhiro Sakamoto",
+          "minute": "17'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Taiwo Awoniyi",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Rudoni",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Enzo Le Fée",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 86,
@@ -3132,7 +4918,37 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Florentino",
+          "minute": "22'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Tim Iroegbunam",
+          "minute": "58'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Julio Enciso",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 88,
@@ -3155,7 +4971,16 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Yasin Ayari",
+          "minute": "11'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 90,
@@ -3178,7 +5003,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Archie Gray",
+          "minute": "25'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jan Paul van Hecke",
+          "minute": "73'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 82,
@@ -3201,7 +5042,23 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Nicolas Jackson",
+          "minute": "39'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Zion Suzuki",
+          "minute": "64'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 87,
@@ -3224,7 +5081,16 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Kai Havertz",
+          "minute": "16'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 89,
@@ -3247,7 +5113,16 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Thierno Barry",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 94,
@@ -3270,7 +5145,37 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Yann Gboho",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Thierno Barry",
+          "minute": "56'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Thierno Barry",
+          "minute": "61'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Kiernan Dewsbury-Hall",
+          "minute": "81'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 97,
@@ -3293,7 +5198,16 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Noah Okafor",
+          "minute": "79'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 91,
@@ -3316,7 +5230,16 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "72'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 95,
@@ -3339,7 +5262,23 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jacob Murphy",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Rodrigo Muniz",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 99,
@@ -3362,7 +5301,37 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jair Cunha",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Liam Delap",
+          "minute": "18'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Rayan Cherki",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Liam Delap",
+          "minute": "73'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 92,
@@ -3385,7 +5354,23 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Diego Gómez",
+          "minute": "15'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Pascal Groß",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 93,
@@ -3408,7 +5393,37 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alexis Mac Allister",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Florian Wirtz",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alexander Isak",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Eddie Nketiah",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 96,
@@ -3431,7 +5446,30 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Evanilson",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Leif Davis",
+          "minute": "46'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Clarke",
+          "minute": "73'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 100,
@@ -3454,7 +5492,16 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Mike Penders",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Enzo Le Fée",
+          "minute": "36'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 98,
@@ -3477,7 +5524,65 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nicolas Jackson",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "16'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Youri Tielemans",
+          "minute": "44'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "John McGinn",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Leon Goretzka",
+          "minute": "53'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Joshua Zirkzee",
+          "minute": "90'+2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Patrick Dorgu",
+          "minute": "90'+6'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 108,
@@ -3500,7 +5605,23 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Rodrigo Muniz",
+          "minute": "16'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Elliot Anderson",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 101,
@@ -3523,7 +5644,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Evanilson",
+          "minute": "19'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Justin Kluivert",
+          "minute": "45'+3'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 102,
@@ -3546,7 +5683,8 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 104,
@@ -3569,7 +5707,44 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Emmanuel Emegha",
+          "minute": "25'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Noah Okafor",
+          "minute": "28'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "53'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Noah Okafor",
+          "minute": "58'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Brenden Aaronson",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 105,
@@ -3592,7 +5767,44 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Taiwo Awoniyi",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Yeremy Pino",
+          "minute": "13'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Tatsuhiro Sakamoto",
+          "minute": "30'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jørgen Strand Larsen",
+          "minute": "45'+1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dwight McNeil",
+          "minute": "85'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 110,
@@ -3615,7 +5827,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Luca Williams-Barnett",
+          "minute": "15'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Solanke",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 109,
@@ -3638,7 +5866,37 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Eberechi Eze",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Malick Thiaw",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Noni Madueke",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 106,
@@ -3661,7 +5919,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "90'+2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 107,
@@ -3684,7 +5958,37 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dominik Szoboszlai",
+          "minute": "10'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Florian Wirtz",
+          "minute": "13'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Rio Ngumoha",
+          "minute": "66'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Víctor Muñoz",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 103,
@@ -3707,7 +6011,37 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Keane Lewis-Potter",
+          "minute": "23'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Keane Lewis-Potter",
+          "minute": "25'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Vitaly Janelt",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Fábio Carvalho",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 119,
@@ -3730,7 +6064,44 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Igor Jesus",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Morgan Gibbs-White",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Emmanuel Emegha",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Morgan Gibbs-White",
+          "minute": "72'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Emmanuel Emegha",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 117,
@@ -3753,7 +6124,30 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Sean Longstaff",
+          "minute": "45'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Sean Longstaff",
+          "minute": "66'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 118,
@@ -3776,7 +6170,37 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Callum Wilson",
+          "minute": "19'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Callum Wilson",
+          "minute": "32'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kristoffer Ajer",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kevin Schade",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 116,
@@ -3799,7 +6223,37 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "16'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Emersonn",
+          "minute": "18'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "João Gomes",
+          "minute": "26'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Leif Davis",
+          "minute": "56'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 114,
@@ -3822,7 +6276,23 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Dominik Szoboszlai",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jeremie Frimpong",
+          "minute": "25'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 112,
@@ -3845,7 +6315,16 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Harvey Barnes",
+          "minute": "8'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 113,
@@ -3868,7 +6347,44 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Oliver McBurnie",
+          "minute": "38'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Sorba Thomas",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Regan Slater",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jørgen Strand Larsen",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Adam Wharton",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 115,
@@ -3891,7 +6407,30 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Marcus Tavernier",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Rodrigo Muniz",
+          "minute": "28'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Justin Kluivert",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 120,
@@ -3914,7 +6453,23 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "James Maddison",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "James Maddison",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 111,
@@ -3937,7 +6492,37 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Kai Havertz",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Enzo Fernández",
+          "minute": "48'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jurriën Timber",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 125,
@@ -3960,7 +6545,23 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Brandon Thomas-Asante",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Brandon Thomas-Asante",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 124,
@@ -3983,7 +6584,30 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jean-Philippe Mateta",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Levi Colwill",
+          "minute": "90'+4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Estêvão",
+          "minute": "90'+6'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 126,
@@ -4006,7 +6630,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Ryan Yates",
+          "minute": "43'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "45'+10'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 127,
@@ -4029,7 +6669,30 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Florian Wirtz",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Wilson Isidor",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bradley Barcola",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 128,
@@ -4052,7 +6715,23 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Enzo Fernández",
+          "minute": "28'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 121,
@@ -4075,7 +6754,8 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 122,
@@ -4098,7 +6778,30 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jake O'Brien",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "João Gomes",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Brian Madjo",
+          "minute": "75'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 123,
@@ -4121,7 +6824,23 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Eberechi Eze",
+          "minute": "29'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dango Ouattara",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 129,
@@ -4144,7 +6863,30 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "30'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "85'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Luke Shaw",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 130,
@@ -4167,7 +6909,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Rodrigo Muniz",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Lucas Bergvall",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 134,
@@ -4190,7 +6948,30 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Moisés Caicedo",
+          "minute": "17'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Emmanuel Emegha",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Estêvão",
+          "minute": "87'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 131,
@@ -4213,7 +6994,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Lucas Gourna-Douath",
+          "minute": "29'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Mohamed Belloumi",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 132,
@@ -4236,7 +7033,51 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jean-Philippe Mateta",
+          "minute": "13'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Yeremy Pino",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jean-Philippe Mateta",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Alysson",
+          "minute": "79'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Brian Madjo",
+          "minute": "84'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ibrahim Mbaye",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 136,
@@ -4259,7 +7100,30 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Florentino",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "90'+1'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 137,
@@ -4282,7 +7146,37 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Matheus Cunha",
+          "minute": "8'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Matheus Cunha",
+          "minute": "10'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "30'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jack Rudoni",
+          "minute": "53'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 139,
@@ -4305,7 +7199,8 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 133,
@@ -4328,7 +7223,23 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "45'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Igor Thiago",
+          "minute": "88'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 135,
@@ -4351,7 +7262,37 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Thierno Barry",
+          "minute": "19'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Hugo Larsson",
+          "minute": "22'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Kiernan Dewsbury-Hall",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Kenny Tete",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 138,
@@ -4374,7 +7315,16 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Trai Hume",
+          "minute": "45'+5'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 140,
@@ -4397,7 +7347,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Mohammed Kudus",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Gabriel Magalhães",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 145,
@@ -4420,7 +7386,23 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jaidon Anthony",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Keane Lewis-Potter",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 147,
@@ -4443,7 +7425,30 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Matias Fernandez-Pardo",
+          "minute": "1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Matias Fernandez-Pardo",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Dara O'Shea",
+          "minute": "9'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 148,
@@ -4466,7 +7471,8 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 149,
@@ -4489,7 +7495,51 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Levi Colwill",
+          "minute": "20'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Iliman Ndiaye",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Morgan Rogers",
+          "minute": "74'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Cole Palmer",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Levi Colwill",
+          "minute": "84'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 141,
@@ -4512,7 +7562,44 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Kai Havertz",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "James Hill",
+          "minute": "32'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Bruno Guimarães",
+          "minute": "56'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "75'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 142,
@@ -4535,7 +7622,30 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Pascal Groß",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Charalambos Kostoulas",
+          "minute": "61'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Tyler Dibling",
+          "minute": "72'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 150,
@@ -4558,7 +7668,37 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Wilson Isidor",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Dan Ndoye",
+          "minute": "45'+2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Liam Delap",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Luke O'Nien",
+          "minute": "61'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 143,
@@ -4581,7 +7721,51 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Nicolas Jackson",
+          "minute": "13'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Johan Manzambi",
+          "minute": "18'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nicolas Jackson",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nicolas Jackson",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 144,
@@ -4604,7 +7788,30 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Jean-Philippe Mateta",
+          "minute": "35'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jean-Philippe Mateta",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bryan Mbeumo",
+          "minute": "81'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 146,
@@ -4627,7 +7834,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Antonín Kinsky",
+          "minute": "10'",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Oliver McBurnie",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 153,
@@ -4650,7 +7873,44 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": "Lukas Hornícek",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dango Ouattara",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Harvey Barnes",
+          "minute": "34'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Joelinton",
+          "minute": "47'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Harvey Barnes",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Matias Fernandez-Pardo",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 151,
@@ -4673,7 +7933,23 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "António Silva",
+          "minute": "45'+1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Tatsuhiro Sakamoto",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 156,
@@ -4696,7 +7972,30 @@
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Daniel James",
+          "minute": "86'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "90'+2'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 158,
@@ -4719,7 +8018,30 @@
       "homeGoalkeeper": "Gianluigi Donnarumma",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Erling Haaland",
+          "minute": "76'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Ilyas Ansah",
+          "minute": "86'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 157,
@@ -4742,7 +8064,30 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Antonín Kinský",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Cody Gakpo",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "James Maddison",
+          "minute": "55'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Cody Gakpo",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 159,
@@ -4765,7 +8110,30 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Dan Ndoye",
+          "minute": "42'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Liam Delap",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Harrison Armstrong",
+          "minute": "75'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 154,
@@ -4788,7 +8156,37 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Diego Gómez",
+          "minute": "36'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Diego Gómez",
+          "minute": "59'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Pascal Groß",
+          "minute": "68'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Yankuba Minteh",
+          "minute": "82'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 160,
@@ -4811,7 +8209,37 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Darío Osorio",
+          "minute": "18'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Darío Osorio",
+          "minute": "45'+3'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Nordi Mukiele",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Kevin Danso",
+          "minute": "90'+5'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 152,
@@ -4834,7 +8262,44 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Christos Tzolis",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Piero Hincapié",
+          "minute": "32'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bruno Fernandes",
+          "minute": "45'+4'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "player": "Kai Havertz",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bruno Fernandes",
+          "minute": "52'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 155,
@@ -4857,7 +8322,23 @@
       "homeGoalkeeper": "Emiliano Martínez",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alysson",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 161,
@@ -4880,7 +8361,23 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Nicolas Jackson",
+          "minute": "16'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ilia Gruev",
+          "minute": "28'",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 164,
@@ -4903,7 +8400,23 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Nilson Angulo",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Noah Sadiki",
+          "minute": "70'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 165,
@@ -4926,7 +8439,37 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jack Hinshelwood",
+          "minute": "6'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jack Hinshelwood",
+          "minute": "50'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Charalambos Kostoulas",
+          "minute": "57'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Yasin Ayari",
+          "minute": "90'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 167,
@@ -4949,7 +8492,8 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Ellery Balcombe",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 170,
@@ -4972,7 +8516,16 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "James Maddison",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 166,
@@ -4995,7 +8548,23 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Alexis Mac Allister",
+          "minute": "45'+1'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "John Egan",
+          "minute": "60'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 169,
@@ -5018,7 +8587,30 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Gianluigi Donnarumma",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Erling Haaland",
+          "minute": "17'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jacob Murphy",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Jérémy Doku",
+          "minute": "44'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 162,
@@ -5041,7 +8633,37 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "7'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "56'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Ephron Mason-Clark",
+          "minute": "76'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 168,
@@ -5064,7 +8686,23 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Youri Tielemans",
+          "minute": "47'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Marcus Rashford",
+          "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 163,
@@ -5087,7 +8725,23 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Kai Havertz",
+          "minute": "71'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Axel Disasi",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 176,
@@ -5110,7 +8764,44 @@
       "homeGoalkeeper": "Konstantinos Tzolakis",
       "awayGoalkeeper": "James Trafford",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Dominic Calvert-Lewin",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "James Justin",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Nico Elvedi",
+          "minute": "40'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Anton Stach",
+          "minute": "80'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Anton Stach",
+          "minute": "87'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 180,
@@ -5133,7 +8824,23 @@
       "homeGoalkeeper": "Antonín Kinský",
       "awayGoalkeeper": "Bart Verbruggen",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Omar Marmoush",
+          "minute": "4'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Charalambos Kostoulas",
+          "minute": "33'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 174,
@@ -5156,7 +8863,8 @@
       "homeGoalkeeper": "Jordan Pickford",
       "awayGoalkeeper": "Gerónimo Rulli",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": []
     },
     {
       "matchNumber": 172,
@@ -5179,7 +8887,37 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Jaidon Anthony",
+          "minute": "5'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Rudoni",
+          "minute": "27'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Igor Thiago",
+          "minute": "45'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Fábio Carvalho",
+          "minute": "87'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 173,
@@ -5202,7 +8940,23 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "David Brooks",
+          "minute": "72'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Justin Kluivert",
+          "minute": "90'+2'",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
     },
     {
       "matchNumber": 175,
@@ -5225,7 +8979,30 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Calvin Bassey",
+          "minute": "12'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Piero Hincapié",
+          "minute": "20'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Christos Tzolis",
+          "minute": "41'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 178,
@@ -5248,7 +9025,23 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Marcus Rashford",
+          "minute": "2'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Bruno Fernandes",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 179,
@@ -5271,7 +9064,37 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "10'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Harvey Barnes",
+          "minute": "20'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Liam Delap",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Morgan Gibbs-White",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 171,
@@ -5294,7 +9117,58 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Pau Torres",
+          "minute": "21'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "John McGinn",
+          "minute": "26'",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "player": "Trey Nyoni",
+          "minute": "45'+8'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Alexis Mac Allister",
+          "minute": "62'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Federico Chiesa",
+          "minute": "71'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Lewis Koumas",
+          "minute": "87'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Florian Wirtz",
+          "minute": "89'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 177,
@@ -5317,7 +9191,37 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "Full Time",
-      "matchClock": "FT"
+      "matchClock": "FT",
+      "goals": [
+        {
+          "side": "away",
+          "player": "Moisés Caicedo",
+          "minute": "37'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Moisés Caicedo",
+          "minute": "50'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Morgan Rogers",
+          "minute": "78'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "João Pedro",
+          "minute": "83'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 186,
@@ -5340,7 +9244,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 184,
@@ -5363,7 +9268,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 182,
@@ -5386,7 +9292,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 183,
@@ -5409,7 +9316,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 187,
@@ -5432,7 +9340,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 189,
@@ -5455,7 +9364,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 190,
@@ -5478,7 +9388,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 181,
@@ -5501,7 +9412,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 185,
@@ -5524,7 +9436,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 188,
@@ -5547,7 +9460,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 191,
@@ -5570,7 +9484,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 192,
@@ -5593,7 +9508,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 194,
@@ -5616,7 +9532,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 199,
@@ -5639,7 +9556,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 200,
@@ -5662,7 +9580,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 193,
@@ -5685,7 +9604,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 195,
@@ -5708,7 +9628,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 196,
@@ -5731,7 +9652,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 197,
@@ -5754,7 +9676,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 198,
@@ -5777,7 +9700,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 201,
@@ -5800,7 +9724,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 202,
@@ -5823,7 +9748,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 203,
@@ -5846,7 +9772,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 204,
@@ -5869,7 +9796,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 205,
@@ -5892,7 +9820,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 206,
@@ -5915,7 +9844,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 207,
@@ -5938,7 +9868,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 208,
@@ -5961,7 +9892,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 209,
@@ -5984,7 +9916,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 210,
@@ -6007,7 +9940,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 211,
@@ -6030,7 +9964,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 212,
@@ -6053,7 +9988,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 213,
@@ -6076,7 +10012,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 214,
@@ -6099,7 +10036,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 215,
@@ -6122,7 +10060,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 216,
@@ -6145,7 +10084,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 217,
@@ -6168,7 +10108,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 218,
@@ -6191,7 +10132,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 219,
@@ -6214,7 +10156,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 220,
@@ -6237,7 +10180,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 221,
@@ -6260,7 +10204,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 222,
@@ -6283,7 +10228,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 223,
@@ -6306,7 +10252,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 224,
@@ -6329,7 +10276,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 225,
@@ -6352,7 +10300,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 226,
@@ -6375,7 +10324,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 227,
@@ -6398,7 +10348,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 228,
@@ -6421,7 +10372,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 229,
@@ -6444,7 +10396,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 230,
@@ -6467,7 +10420,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 231,
@@ -6490,7 +10444,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 232,
@@ -6513,7 +10468,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 233,
@@ -6536,7 +10492,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 234,
@@ -6559,7 +10516,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 235,
@@ -6582,7 +10540,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 236,
@@ -6605,7 +10564,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 237,
@@ -6628,7 +10588,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 238,
@@ -6651,7 +10612,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 239,
@@ -6674,7 +10636,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 240,
@@ -6697,7 +10660,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 241,
@@ -6720,7 +10684,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 242,
@@ -6743,7 +10708,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 243,
@@ -6766,7 +10732,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 244,
@@ -6789,7 +10756,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 245,
@@ -6812,7 +10780,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 246,
@@ -6835,7 +10804,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 247,
@@ -6858,7 +10828,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 248,
@@ -6881,7 +10852,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 249,
@@ -6904,7 +10876,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 250,
@@ -6927,7 +10900,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 251,
@@ -6950,7 +10924,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 252,
@@ -6973,7 +10948,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 253,
@@ -6996,7 +10972,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 254,
@@ -7019,7 +10996,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 255,
@@ -7042,7 +11020,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 256,
@@ -7065,7 +11044,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 257,
@@ -7088,7 +11068,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 258,
@@ -7111,7 +11092,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 259,
@@ -7134,7 +11116,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 260,
@@ -7157,7 +11140,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 261,
@@ -7180,7 +11164,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 262,
@@ -7203,7 +11188,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 263,
@@ -7226,7 +11212,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 264,
@@ -7249,7 +11236,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 265,
@@ -7272,7 +11260,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 266,
@@ -7295,7 +11284,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 267,
@@ -7318,7 +11308,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 268,
@@ -7341,7 +11332,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 269,
@@ -7364,7 +11356,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 270,
@@ -7387,7 +11380,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 271,
@@ -7410,7 +11404,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 272,
@@ -7433,7 +11428,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 273,
@@ -7456,7 +11452,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 274,
@@ -7479,7 +11476,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 275,
@@ -7502,7 +11500,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 276,
@@ -7525,7 +11524,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 277,
@@ -7548,7 +11548,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 278,
@@ -7571,7 +11572,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 279,
@@ -7594,7 +11596,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 280,
@@ -7617,7 +11620,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 281,
@@ -7640,7 +11644,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 282,
@@ -7663,7 +11668,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 283,
@@ -7686,7 +11692,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 284,
@@ -7709,7 +11716,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 285,
@@ -7732,7 +11740,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 286,
@@ -7755,7 +11764,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 287,
@@ -7778,7 +11788,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 288,
@@ -7801,7 +11812,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 289,
@@ -7824,7 +11836,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 290,
@@ -7847,7 +11860,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 291,
@@ -7870,7 +11884,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 292,
@@ -7893,7 +11908,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 293,
@@ -7916,7 +11932,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 294,
@@ -7939,7 +11956,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 295,
@@ -7962,7 +11980,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 296,
@@ -7985,7 +12004,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 297,
@@ -8008,7 +12028,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 298,
@@ -8031,7 +12052,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 299,
@@ -8054,7 +12076,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 300,
@@ -8077,7 +12100,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 301,
@@ -8100,7 +12124,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 302,
@@ -8123,7 +12148,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 303,
@@ -8146,7 +12172,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 304,
@@ -8169,7 +12196,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 305,
@@ -8192,7 +12220,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 306,
@@ -8215,7 +12244,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 307,
@@ -8238,7 +12268,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 308,
@@ -8261,7 +12292,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 309,
@@ -8284,7 +12316,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 310,
@@ -8307,7 +12340,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 311,
@@ -8330,7 +12364,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 312,
@@ -8353,7 +12388,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 313,
@@ -8376,7 +12412,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 314,
@@ -8399,7 +12436,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 315,
@@ -8422,7 +12460,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 316,
@@ -8445,7 +12484,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 317,
@@ -8468,7 +12508,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 318,
@@ -8491,7 +12532,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 319,
@@ -8514,7 +12556,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 320,
@@ -8537,7 +12580,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 321,
@@ -8560,7 +12604,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 322,
@@ -8583,7 +12628,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 323,
@@ -8606,7 +12652,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 324,
@@ -8629,7 +12676,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 325,
@@ -8652,7 +12700,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 326,
@@ -8675,7 +12724,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 327,
@@ -8698,7 +12748,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 328,
@@ -8721,7 +12772,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 329,
@@ -8744,7 +12796,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 330,
@@ -8767,7 +12820,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 331,
@@ -8790,7 +12844,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 332,
@@ -8813,7 +12868,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 333,
@@ -8836,7 +12892,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 334,
@@ -8859,7 +12916,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 335,
@@ -8882,7 +12940,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 336,
@@ -8905,7 +12964,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 337,
@@ -8928,7 +12988,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 338,
@@ -8951,7 +13012,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 339,
@@ -8974,7 +13036,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 340,
@@ -8997,7 +13060,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 341,
@@ -9020,7 +13084,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 342,
@@ -9043,7 +13108,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 343,
@@ -9066,7 +13132,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 344,
@@ -9089,7 +13156,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 345,
@@ -9112,7 +13180,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 346,
@@ -9135,7 +13204,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 347,
@@ -9158,7 +13228,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 348,
@@ -9181,7 +13252,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 349,
@@ -9204,7 +13276,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 350,
@@ -9227,7 +13300,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 351,
@@ -9250,7 +13324,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 352,
@@ -9273,7 +13348,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 353,
@@ -9296,7 +13372,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 354,
@@ -9319,7 +13396,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 355,
@@ -9342,7 +13420,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 356,
@@ -9365,7 +13444,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 357,
@@ -9388,7 +13468,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 358,
@@ -9411,7 +13492,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 359,
@@ -9434,7 +13516,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 360,
@@ -9457,7 +13540,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 361,
@@ -9480,7 +13564,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 362,
@@ -9503,7 +13588,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 363,
@@ -9526,7 +13612,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 364,
@@ -9549,7 +13636,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 365,
@@ -9572,7 +13660,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 366,
@@ -9595,7 +13684,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 367,
@@ -9618,7 +13708,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 368,
@@ -9641,7 +13732,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 369,
@@ -9664,7 +13756,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 370,
@@ -9687,7 +13780,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 371,
@@ -9710,7 +13804,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 372,
@@ -9733,7 +13828,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 373,
@@ -9756,7 +13852,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 374,
@@ -9779,7 +13876,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 375,
@@ -9802,7 +13900,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 376,
@@ -9825,7 +13924,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 377,
@@ -9848,7 +13948,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 378,
@@ -9871,7 +13972,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 379,
@@ -9894,7 +13996,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     },
     {
       "matchNumber": 380,
@@ -9917,7 +14020,8 @@
       "homeGoalkeeper": null,
       "awayGoalkeeper": null,
       "matchStatus": null,
-      "matchClock": null
+      "matchClock": null,
+      "goals": []
     }
   ],
   "props": [
