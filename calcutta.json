@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 3 complete, 5 in progress, 2 not started",
-    "generatedAt": "2026-12-30T12:02:13-08:00",
+    "generatedAt": "2026-12-30T12:08:52-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -5179,7 +5179,7 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "In Progress",
-      "matchClock": "32'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 173,
@@ -5202,7 +5202,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "32'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 175,
@@ -5225,7 +5225,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 178,
@@ -5248,7 +5248,7 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "32'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 179,
@@ -5271,7 +5271,7 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "31'"
+      "matchClock": "38'"
     },
     {
       "matchNumber": 171,
