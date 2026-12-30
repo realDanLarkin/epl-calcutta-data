@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 3 complete, 7 in progress, 0 not started",
-    "generatedAt": "2026-12-30T12:55:52-08:00",
+    "generatedAt": "2026-12-30T13:02:41-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -840,7 +840,7 @@
       "return": 3.5
     },
     {
-      "place": 16,
+      "place": 15,
       "entry": "Nelson",
       "club": "Man United",
       "bid": 99,
@@ -872,7 +872,7 @@
       "return": -2.01010101010101
     },
     {
-      "place": 15,
+      "place": 16,
       "entry": "Bishop/Foster",
       "club": "Sunderland",
       "bid": 41,
@@ -1107,6 +1107,18 @@
     },
     {
       "place": 15,
+      "club": "Man United",
+      "played": 18,
+      "points": 17,
+      "wins": 4,
+      "draws": 5,
+      "losses": 9,
+      "gf": 25,
+      "ga": 35,
+      "gd": -10
+    },
+    {
+      "place": 16,
       "club": "Sunderland",
       "played": 18,
       "points": 17,
@@ -1114,19 +1126,7 @@
       "draws": 5,
       "losses": 9,
       "gf": 16,
-      "ga": 26,
-      "gd": -10
-    },
-    {
-      "place": 16,
-      "club": "Man United",
-      "played": 18,
-      "points": 17,
-      "wins": 4,
-      "draws": 5,
-      "losses": 9,
-      "gf": 24,
-      "ga": 35,
+      "ga": 27,
       "gd": -11
     },
     {
@@ -5179,7 +5179,7 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "In Progress",
-      "matchClock": "65'"
+      "matchClock": "72'"
     },
     {
       "matchNumber": 173,
@@ -5202,7 +5202,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "61'"
+      "matchClock": "68'"
     },
     {
       "matchNumber": 175,
@@ -5225,7 +5225,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "67'"
+      "matchClock": "74'"
     },
     {
       "matchNumber": 178,
@@ -5240,15 +5240,15 @@
         "club": "Sunderland",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "66'"
+      "matchClock": "73'"
     },
     {
       "matchNumber": 179,
@@ -5271,7 +5271,7 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "66'"
+      "matchClock": "73'"
     },
     {
       "matchNumber": 171,
@@ -5294,7 +5294,7 @@
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "39'"
+      "matchClock": "45'+1'"
     },
     {
       "matchNumber": 177,
@@ -5317,7 +5317,7 @@
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Emiliano Martínez",
       "matchStatus": "In Progress",
-      "matchClock": "40'"
+      "matchClock": "45'+2'"
     },
     {
       "matchNumber": 186,
@@ -10963,6 +10963,32 @@
       ]
     },
     {
+      "player": "Bruno Fernandes",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 8,
+      "history": [
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        7,
+        7,
+        8
+      ]
+    },
+    {
       "player": "Alysson",
       "club": "Aston Villa",
       "entry": "Brennan",
@@ -11061,32 +11087,6 @@
         7,
         7,
         7,
-        7,
-        7,
-        7
-      ]
-    },
-    {
-      "player": "Bruno Fernandes",
-      "club": "Man United",
-      "entry": "Nelson",
-      "current": 7,
-      "history": [
-        0,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        4,
-        4,
-        4,
-        4,
-        5,
-        5,
         7,
         7,
         7
@@ -33253,7 +33253,7 @@
           "return": 3.5
         },
         {
-          "place": 16,
+          "place": 15,
           "entry": "Nelson",
           "club": "Man United",
           "bid": 99,
@@ -33285,7 +33285,7 @@
           "return": -2.01010101010101
         },
         {
-          "place": 15,
+          "place": 16,
           "entry": "Bishop/Foster",
           "club": "Sunderland",
           "bid": 41,
@@ -42679,6 +42679,16 @@
           "gap": 8
         },
         {
+          "winner": "Sunderland",
+          "loser": "Chelsea",
+          "venue": "Home",
+          "score": "1 - 0",
+          "matchweek": 10,
+          "winnerPlace": 16,
+          "loserPlace": 8,
+          "gap": 8
+        },
+        {
           "winner": "Bournemouth",
           "loser": "Leeds United",
           "venue": "Home",
@@ -42686,16 +42696,6 @@
           "matchweek": 9,
           "winnerPlace": 12,
           "loserPlace": 5,
-          "gap": 7
-        },
-        {
-          "winner": "Sunderland",
-          "loser": "Chelsea",
-          "venue": "Home",
-          "score": "1 - 0",
-          "matchweek": 10,
-          "winnerPlace": 15,
-          "loserPlace": 8,
           "gap": 7
         },
         {
@@ -42709,6 +42709,16 @@
           "gap": 7
         },
         {
+          "winner": "Sunderland",
+          "loser": "Newcastle",
+          "venue": "Away",
+          "score": "0 - 1",
+          "matchweek": 14,
+          "winnerPlace": 16,
+          "loserPlace": 9,
+          "gap": 7
+        },
+        {
           "winner": "Newcastle",
           "loser": "Brighton",
           "venue": "Away",
@@ -42717,26 +42727,6 @@
           "winnerPlace": 9,
           "loserPlace": 3,
           "gap": 6
-        },
-        {
-          "winner": "Sunderland",
-          "loser": "Newcastle",
-          "venue": "Away",
-          "score": "0 - 1",
-          "matchweek": 14,
-          "winnerPlace": 15,
-          "loserPlace": 9,
-          "gap": 6
-        },
-        {
-          "winner": "Ipswich Town",
-          "loser": "Sunderland",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 1,
-          "winnerPlace": 20,
-          "loserPlace": 15,
-          "gap": 5
         },
         {
           "winner": "Chelsea",
@@ -42779,6 +42769,16 @@
           "gap": 5
         },
         {
+          "winner": "Ipswich Town",
+          "loser": "Sunderland",
+          "venue": "Home",
+          "score": "2 - 1",
+          "matchweek": 1,
+          "winnerPlace": 20,
+          "loserPlace": 16,
+          "gap": 4
+        },
+        {
           "winner": "Coventry City",
           "loser": "Nott'm Forest",
           "venue": "Away",
@@ -42809,13 +42809,13 @@
           "gap": 3
         },
         {
-          "winner": "Man United",
-          "loser": "Nott'm Forest",
+          "winner": "Crystal Palace",
+          "loser": "Man United",
           "venue": "Home",
-          "score": "2 - 0",
-          "matchweek": 17,
-          "winnerPlace": 16,
-          "loserPlace": 13,
+          "score": "2 - 1",
+          "matchweek": 15,
+          "winnerPlace": 18,
+          "loserPlace": 15,
           "gap": 3
         },
         {
@@ -42859,16 +42859,6 @@
           "gap": 2
         },
         {
-          "winner": "Coventry City",
-          "loser": "Sunderland",
-          "venue": "Home",
-          "score": "3 - 1",
-          "matchweek": 9,
-          "winnerPlace": 17,
-          "loserPlace": 15,
-          "gap": 2
-        },
-        {
           "winner": "Chelsea",
           "loser": "Liverpool",
           "venue": "Home",
@@ -42876,16 +42866,6 @@
           "matchweek": 14,
           "winnerPlace": 8,
           "loserPlace": 6,
-          "gap": 2
-        },
-        {
-          "winner": "Crystal Palace",
-          "loser": "Man United",
-          "venue": "Home",
-          "score": "2 - 1",
-          "matchweek": 15,
-          "winnerPlace": 18,
-          "loserPlace": 16,
           "gap": 2
         },
         {
@@ -42899,6 +42879,26 @@
           "gap": 2
         },
         {
+          "winner": "Sunderland",
+          "loser": "Everton",
+          "venue": "Away",
+          "score": "0 - 2",
+          "matchweek": 17,
+          "winnerPlace": 16,
+          "loserPlace": 14,
+          "gap": 2
+        },
+        {
+          "winner": "Man United",
+          "loser": "Nott'm Forest",
+          "venue": "Home",
+          "score": "2 - 0",
+          "matchweek": 17,
+          "winnerPlace": 15,
+          "loserPlace": 13,
+          "gap": 2
+        },
+        {
           "winner": "Ipswich Town",
           "loser": "Fulham",
           "venue": "Home",
@@ -42909,6 +42909,16 @@
           "gap": 1
         },
         {
+          "winner": "Coventry City",
+          "loser": "Sunderland",
+          "venue": "Home",
+          "score": "3 - 1",
+          "matchweek": 9,
+          "winnerPlace": 17,
+          "loserPlace": 16,
+          "gap": 1
+        },
+        {
           "winner": "Brighton",
           "loser": "Man City",
           "venue": "Away",
@@ -42916,26 +42926,6 @@
           "matchweek": 9,
           "winnerPlace": 3,
           "loserPlace": 2,
-          "gap": 1
-        },
-        {
-          "winner": "Sunderland",
-          "loser": "Everton",
-          "venue": "Away",
-          "score": "0 - 2",
-          "matchweek": 17,
-          "winnerPlace": 15,
-          "loserPlace": 14,
-          "gap": 1
-        },
-        {
-          "winner": "Man United",
-          "loser": "Sunderland",
-          "venue": "Home",
-          "score": "1 - 0",
-          "matchweek": 18,
-          "winnerPlace": 16,
-          "loserPlace": 15,
           "gap": 1
         }
       ],
@@ -43050,15 +43040,15 @@
         },
         {
           "club": "Sunderland",
-          "place": 15,
+          "place": 16,
           "lastSeasonPlace": 7,
-          "change": -8
+          "change": -9
         },
         {
           "club": "Man United",
-          "place": 16,
+          "place": 15,
           "lastSeasonPlace": 3,
-          "change": -13
+          "change": -12
         }
       ],
       "surgeCollapse": [
