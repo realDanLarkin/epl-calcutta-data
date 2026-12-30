@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 9 complete, 1 in progress, 0 not started",
-    "generatedAt": "2026-12-30T14:10:12-08:00",
+    "generatedAt": "2026-12-30T14:17:12-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -981,9 +981,9 @@
       "wins": 9,
       "draws": 6,
       "losses": 3,
-      "gf": 28,
+      "gf": 29,
       "ga": 19,
-      "gd": 9
+      "gd": 10
     },
     {
       "place": 5,
@@ -1030,8 +1030,8 @@
       "draws": 7,
       "losses": 4,
       "gf": 33,
-      "ga": 27,
-      "gd": 6
+      "ga": 28,
+      "gd": 5
     },
     {
       "place": 9,
@@ -5286,15 +5286,15 @@
         "club": "Liverpool",
         "entry": "Hasz/Baby"
       },
-      "result": "2 - 4",
+      "result": "2 - 5",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 2,
-      "awayGoals": 4,
+      "awayGoals": 5,
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "89'"
+      "matchClock": "90'+6'"
     },
     {
       "matchNumber": 177,
@@ -11795,6 +11795,32 @@
       ]
     },
     {
+      "player": "Florian Wirtz",
+      "club": "Liverpool",
+      "entry": "Hasz/Baby",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Emmanuel Emegha",
       "club": "Chelsea",
       "entry": "Evans/Newell",
@@ -12415,32 +12441,6 @@
         1,
         1,
         2,
-        3
-      ]
-    },
-    {
-      "player": "Florian Wirtz",
-      "club": "Liverpool",
-      "entry": "Hasz/Baby",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
         3
       ]
     },
