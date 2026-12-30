@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 18,
-    "status": "In Progress - 8 complete, 2 in progress, 0 not started",
-    "generatedAt": "2026-12-30T14:03:25-08:00",
+    "status": "In Progress - 9 complete, 1 in progress, 0 not started",
+    "generatedAt": "2026-12-30T14:10:12-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -981,9 +981,9 @@
       "wins": 9,
       "draws": 6,
       "losses": 3,
-      "gf": 27,
+      "gf": 28,
       "ga": 19,
-      "gd": 8
+      "gd": 9
     },
     {
       "place": 5,
@@ -1030,8 +1030,8 @@
       "draws": 7,
       "losses": 4,
       "gf": 33,
-      "ga": 26,
-      "gd": 7
+      "ga": 27,
+      "gd": 6
     },
     {
       "place": 9,
@@ -5286,15 +5286,15 @@
         "club": "Liverpool",
         "entry": "Hasz/Baby"
       },
-      "result": "2 - 3",
+      "result": "2 - 4",
       "homeResult": "Loss",
       "awayResult": "Win",
       "homeGoals": 2,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "82'"
+      "matchClock": "89'"
     },
     {
       "matchNumber": 177,
@@ -5316,8 +5316,8 @@
       "awayGoals": 4,
       "homeGoalkeeper": "Christian Walton",
       "awayGoalkeeper": "Emiliano Martínez",
-      "matchStatus": "In Progress",
-      "matchClock": "90'"
+      "matchStatus": "Full Time",
+      "matchClock": "FT"
     },
     {
       "matchNumber": 186,
