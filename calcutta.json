@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 18,
     "status": "In Progress - 3 complete, 7 in progress, 0 not started",
-    "generatedAt": "2026-12-30T13:09:25-08:00",
+    "generatedAt": "2026-12-30T13:16:16-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -982,8 +982,8 @@
       "draws": 7,
       "losses": 3,
       "gf": 33,
-      "ga": 23,
-      "gd": 10
+      "ga": 24,
+      "gd": 9
     },
     {
       "place": 5,
@@ -1005,9 +1005,9 @@
       "wins": 8,
       "draws": 6,
       "losses": 4,
-      "gf": 24,
+      "gf": 25,
       "ga": 19,
-      "gd": 5
+      "gd": 6
     },
     {
       "place": 7,
@@ -5179,7 +5179,7 @@
       "homeGoalkeeper": "Carl Rushworth",
       "awayGoalkeeper": "Caoimhin Kelleher",
       "matchStatus": "In Progress",
-      "matchClock": "79'"
+      "matchClock": "85'"
     },
     {
       "matchNumber": 173,
@@ -5202,7 +5202,7 @@
       "homeGoalkeeper": "Dean Henderson",
       "awayGoalkeeper": "Djordje Petrovic",
       "matchStatus": "In Progress",
-      "matchClock": "75'"
+      "matchClock": "82'"
     },
     {
       "matchNumber": 175,
@@ -5225,7 +5225,7 @@
       "homeGoalkeeper": "Bernd Leno",
       "awayGoalkeeper": "David Raya",
       "matchStatus": "In Progress",
-      "matchClock": "81'"
+      "matchClock": "88'"
     },
     {
       "matchNumber": 178,
@@ -5248,7 +5248,7 @@
       "homeGoalkeeper": "Senne Lammens",
       "awayGoalkeeper": "Robin Roefs",
       "matchStatus": "In Progress",
-      "matchClock": "80'"
+      "matchClock": "87'"
     },
     {
       "matchNumber": 179,
@@ -5271,7 +5271,7 @@
       "homeGoalkeeper": "Lukas Hornícek",
       "awayGoalkeeper": "Matz Sels",
       "matchStatus": "In Progress",
-      "matchClock": "80'"
+      "matchClock": "87'"
     },
     {
       "matchNumber": 171,
@@ -5286,15 +5286,15 @@
         "club": "Liverpool",
         "entry": "Hasz/Baby"
       },
-      "result": "2 - 0",
+      "result": "2 - 1",
       "homeResult": "Win",
       "awayResult": "Loss",
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Zion Suzuki",
       "awayGoalkeeper": "Alisson Becker",
       "matchStatus": "In Progress",
-      "matchClock": "45'+8'"
+      "matchClock": "HT"
     },
     {
       "matchNumber": 177,
@@ -15957,32 +15957,6 @@
       ]
     },
     {
-      "goalkeeper": "Zion Suzuki",
-      "club": "Aston Villa",
-      "entry": "Brennan",
-      "current": 7,
-      "history": [
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        4,
-        5,
-        6,
-        7
-      ]
-    },
-    {
       "goalkeeper": "Konstantinos Tzolakis",
       "club": "Hull City",
       "entry": "Evans/Newell",
@@ -16107,6 +16081,32 @@
         4,
         5,
         5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "goalkeeper": "Zion Suzuki",
+      "club": "Aston Villa",
+      "entry": "Brennan",
+      "current": 6,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
         5,
         6,
         6
