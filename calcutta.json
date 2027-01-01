@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2027-01-01T13:41:31-08:00",
+    "generatedAt": "2027-01-01T13:44:48-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -999,8 +999,8 @@
       "draws": 6,
       "losses": 4,
       "gf": 30,
-      "ga": 14,
-      "gd": 16
+      "ga": 15,
+      "gd": 15
     },
     {
       "place": 5,
@@ -1118,9 +1118,9 @@
       "wins": 4,
       "draws": 7,
       "losses": 8,
-      "gf": 18,
+      "gf": 19,
       "ga": 28,
-      "gd": -10
+      "gd": -9
     },
     {
       "place": 15,
@@ -9253,15 +9253,15 @@
         "club": "Everton",
         "entry": "Bishop/Foster"
       },
-      "result": "3 - 0",
+      "result": "3 - 1",
       "homeResult": "Win",
       "awayResult": "Loss",
       "homeGoals": 3,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "80'",
+      "matchClock": "83'",
       "goals": [
         {
           "side": "home",
@@ -9281,6 +9281,13 @@
           "side": "home",
           "player": "Dominic Calvert-Lewin",
           "minute": "45'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Charly Alcaraz",
+          "minute": "80'",
           "ownGoal": false,
           "penalty": false
         }
@@ -20219,7 +20226,7 @@
       "goalkeeper": "James Trafford",
       "club": "Leeds United",
       "entry": "Nelson",
-      "current": 9,
+      "current": 8,
       "history": [
         1,
         1,
@@ -20239,7 +20246,7 @@
         7,
         7,
         8,
-        9
+        8
       ]
     },
     {
