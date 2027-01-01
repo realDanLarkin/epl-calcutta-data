@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "Not Started",
-    "generatedAt": "2026-12-30T14:55:04-08:00",
+    "generatedAt": "2027-01-01T07:47:40-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -43,7 +43,9 @@
       "biggestUpsetWin": 100,
       "totalPayout": 637.8,
       "net": 437.79999999999995,
-      "return": 2.1889999999999996
+      "return": 2.1889999999999996,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 2,
@@ -78,7 +80,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": 361.4,
       "net": 161.39999999999998,
-      "return": 0.8069999999999999
+      "return": 0.8069999999999999,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 4,
@@ -113,7 +117,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": 175,
       "net": -64,
-      "return": -0.26778242677824265
+      "return": -0.26778242677824265,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 7,
@@ -150,7 +156,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": -7.200000000000003,
       "net": -207.2,
-      "return": -1.036
+      "return": -1.036,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 3,
@@ -185,7 +193,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": 204,
       "net": -18,
-      "return": -0.08108108108108109
+      "return": -0.08108108108108109,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 5,
@@ -220,7 +230,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": 168.8,
       "net": -84.19999999999999,
-      "return": -0.3328063241106719
+      "return": -0.3328063241106719,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 8,
@@ -256,7 +268,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": -22.200000000000003,
       "net": -222.2,
-      "return": -1.111
+      "return": -1.111,
+      "paidIn": 100,
+      "transfers": 0
     },
     {
       "rank": 6,
@@ -291,7 +305,9 @@
       "biggestUpsetWin": 0,
       "totalPayout": 96.4,
       "net": -103.6,
-      "return": -0.518
+      "return": -0.518,
+      "paidIn": 100,
+      "transfers": 0
     }
   ],
   "clubs": [
@@ -936,6 +952,7 @@
       "return": -3.4193548387096775
     }
   ],
+  "transfers": [],
   "eplTable": [
     {
       "place": 1,
@@ -37713,7 +37730,9 @@
           "biggestUpsetWin": 100,
           "totalPayout": 637.8,
           "net": 437.79999999999995,
-          "return": 2.1889999999999996
+          "return": 2.1889999999999996,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 2,
@@ -37748,7 +37767,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": 361.4,
           "net": 161.39999999999998,
-          "return": 0.8069999999999999
+          "return": 0.8069999999999999,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 4,
@@ -37783,7 +37804,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": 175,
           "net": -64,
-          "return": -0.26778242677824265
+          "return": -0.26778242677824265,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 7,
@@ -37820,7 +37843,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": -7.200000000000003,
           "net": -207.2,
-          "return": -1.036
+          "return": -1.036,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 3,
@@ -37855,7 +37880,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": 204,
           "net": -18,
-          "return": -0.08108108108108109
+          "return": -0.08108108108108109,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 5,
@@ -37890,7 +37917,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": 168.8,
           "net": -84.19999999999999,
-          "return": -0.3328063241106719
+          "return": -0.3328063241106719,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 8,
@@ -37926,7 +37955,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": -22.200000000000003,
           "net": -222.2,
-          "return": -1.111
+          "return": -1.111,
+          "paidIn": 100,
+          "transfers": 0
         },
         {
           "rank": 6,
@@ -37961,7 +37992,9 @@
           "biggestUpsetWin": 0,
           "totalPayout": 96.4,
           "net": -103.6,
-          "return": -0.518
+          "return": -0.518,
+          "paidIn": 100,
+          "transfers": 0
         }
       ],
       "clubs": [
