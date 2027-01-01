@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 0 complete, 1 in progress, 9 not started",
-    "generatedAt": "2027-01-01T12:24:21-08:00",
+    "generatedAt": "2027-01-01T12:27:13-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -998,9 +998,9 @@
       "wins": 9,
       "draws": 6,
       "losses": 4,
-      "gf": 28,
+      "gf": 29,
       "ga": 14,
-      "gd": 14
+      "gd": 15
     },
     {
       "place": 5,
@@ -1119,8 +1119,8 @@
       "draws": 7,
       "losses": 8,
       "gf": 18,
-      "ga": 26,
-      "gd": -8
+      "ga": 27,
+      "gd": -9
     },
     {
       "place": 15,
@@ -9253,20 +9253,27 @@
         "club": "Everton",
         "entry": "Bishop/Foster"
       },
-      "result": "1 - 0",
+      "result": "2 - 0",
       "homeResult": "Win",
       "awayResult": "Loss",
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "homeGoalkeeper": "James Trafford",
       "awayGoalkeeper": "Jordan Pickford",
       "matchStatus": "In Progress",
-      "matchClock": "23'",
+      "matchClock": "26'",
       "goals": [
         {
           "side": "home",
           "player": "Noah Okafor",
           "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Sean Longstaff",
+          "minute": "24'",
           "ownGoal": false,
           "penalty": false
         }
@@ -16636,6 +16643,33 @@
       ]
     },
     {
+      "player": "Sean Longstaff",
+      "club": "Leeds United",
+      "entry": "Nelson",
+      "current": 3,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Moisés Caicedo",
       "club": "Chelsea",
       "entry": "Evans/Newell",
@@ -17436,33 +17470,6 @@
         0,
         1,
         1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Sean Longstaff",
-      "club": "Leeds United",
-      "entry": "Nelson",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
         2,
         2,
         2,
