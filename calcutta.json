@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T05:34:12-08:00",
+    "generatedAt": "2027-01-02T05:37:03-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -970,13 +970,13 @@
       "place": 2,
       "club": "Brighton",
       "played": 19,
-      "points": 37,
-      "wins": 11,
-      "draws": 4,
+      "points": 35,
+      "wins": 10,
+      "draws": 5,
       "losses": 4,
       "gf": 38,
-      "ga": 12,
-      "gd": 26
+      "ga": 13,
+      "gd": 25
     },
     {
       "place": 3,
@@ -1126,13 +1126,13 @@
       "place": 15,
       "club": "Man United",
       "played": 19,
-      "points": 17,
+      "points": 18,
       "wins": 4,
-      "draws": 5,
-      "losses": 10,
-      "gf": 25,
+      "draws": 6,
+      "losses": 9,
+      "gf": 26,
       "ga": 36,
-      "gd": -11
+      "gd": -10
     },
     {
       "place": 16,
@@ -9306,21 +9306,28 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "1 - 0",
-      "homeResult": "Win",
-      "awayResult": "Loss",
+      "result": "1 - 1",
+      "homeResult": "Draw",
+      "awayResult": "Draw",
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "46'",
+      "matchClock": "48'",
       "goals": [
         {
           "side": "home",
           "player": "Maxim De Cuyper",
           "minute": "9'",
           "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Pascal Struijk",
+          "minute": "47'",
+          "ownGoal": true,
           "penalty": false
         }
       ]
@@ -20207,7 +20214,7 @@
       "goalkeeper": "Bart Verbruggen",
       "club": "Brighton",
       "entry": "Machel/Machel",
-      "current": 12,
+      "current": 11,
       "history": [
         1,
         1,
@@ -20227,7 +20234,7 @@
         10,
         11,
         11,
-        12
+        11
       ]
     },
     {
@@ -49201,8 +49208,8 @@
         {
           "club": "Brighton",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 37,
-          "firstHalfPPM": 1.9473684210526316,
+          "firstHalfPoints": 35,
+          "firstHalfPPM": 1.8421052631578947,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49322,8 +49329,8 @@
         {
           "club": "Man United",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 17,
-          "firstHalfPPM": 0.8947368421052632,
+          "firstHalfPoints": 18,
+          "firstHalfPPM": 0.9473684210526315,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
