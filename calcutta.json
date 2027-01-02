@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T05:56:17-08:00",
+    "generatedAt": "2027-01-02T05:59:28-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -970,13 +970,13 @@
       "place": 2,
       "club": "Brighton",
       "played": 19,
-      "points": 35,
-      "wins": 10,
-      "draws": 5,
+      "points": 37,
+      "wins": 11,
+      "draws": 4,
       "losses": 4,
-      "gf": 39,
+      "gf": 40,
       "ga": 14,
-      "gd": 25
+      "gd": 26
     },
     {
       "place": 3,
@@ -1126,13 +1126,13 @@
       "place": 15,
       "club": "Man United",
       "played": 19,
-      "points": 18,
+      "points": 17,
       "wins": 4,
-      "draws": 6,
-      "losses": 9,
+      "draws": 5,
+      "losses": 10,
       "gf": 27,
-      "ga": 37,
-      "gd": -10
+      "ga": 38,
+      "gd": -11
     },
     {
       "place": 16,
@@ -9306,15 +9306,15 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "2 - 2",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 2,
+      "result": "3 - 2",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 3,
       "awayGoals": 2,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "68'",
+      "matchClock": "71'",
       "goals": [
         {
           "side": "home",
@@ -9341,6 +9341,13 @@
           "side": "away",
           "player": "Bryan Mbeumo",
           "minute": "51'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Diego Gómez",
+          "minute": "69'",
           "ownGoal": false,
           "penalty": false
         }
@@ -15660,6 +15667,33 @@
       ]
     },
     {
+      "player": "Diego Gómez",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 5,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
       "player": "James Maddison",
       "club": "Tottenham",
       "entry": "Dilks",
@@ -15952,33 +15986,6 @@
         3,
         3,
         3,
-        4,
-        4
-      ]
-    },
-    {
-      "player": "Diego Gómez",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 4,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        4,
-        4,
         4,
         4
       ]
@@ -49222,8 +49229,8 @@
         {
           "club": "Brighton",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 35,
-          "firstHalfPPM": 1.8421052631578947,
+          "firstHalfPoints": 37,
+          "firstHalfPPM": 1.9473684210526316,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49343,8 +49350,8 @@
         {
           "club": "Man United",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 18,
-          "firstHalfPPM": 0.9473684210526315,
+          "firstHalfPoints": 17,
+          "firstHalfPPM": 0.8947368421052632,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
