@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 2 complete, 5 in progress, 3 not started",
-    "generatedAt": "2027-01-02T08:11:45-08:00",
+    "generatedAt": "2027-01-02T08:14:37-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -958,13 +958,13 @@
       "place": 1,
       "club": "Arsenal",
       "played": 19,
-      "points": 42,
-      "wins": 12,
-      "draws": 6,
+      "points": 44,
+      "wins": 13,
+      "draws": 5,
       "losses": 1,
-      "gf": 31,
+      "gf": 32,
       "ga": 16,
-      "gd": 15
+      "gd": 16
     },
     {
       "place": 2,
@@ -1186,13 +1186,13 @@
       "place": 20,
       "club": "Ipswich Town",
       "played": 19,
-      "points": 14,
+      "points": 13,
       "wins": 3,
-      "draws": 5,
-      "losses": 11,
+      "draws": 4,
+      "losses": 12,
       "gf": 18,
-      "ga": 39,
-      "gd": -21
+      "ga": 40,
+      "gd": -22
     }
   ],
   "fixtures": [
@@ -9373,16 +9373,24 @@
         "club": "Ipswich Town",
         "entry": "Larkin"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 0,
+      "result": "1 - 0",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 1,
       "awayGoals": 0,
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "53'",
-      "goals": []
+      "matchClock": "56'",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Martin Ødegaard",
+          "minute": "54'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 183,
@@ -9405,7 +9413,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "53'",
+      "matchClock": "56'",
       "goals": [
         {
           "side": "away",
@@ -9451,7 +9459,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "54'",
+      "matchClock": "57'",
       "goals": [
         {
           "side": "away",
@@ -9483,7 +9491,7 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "In Progress",
-      "matchClock": "53'",
+      "matchClock": "56'",
       "goals": []
     },
     {
@@ -9507,7 +9515,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "51'",
+      "matchClock": "54'",
       "goals": [
         {
           "side": "away",
@@ -15415,6 +15423,33 @@
       ]
     },
     {
+      "player": "Martin Ødegaard",
+      "club": "Arsenal",
+      "entry": "Dilks",
+      "current": 6,
+      "history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
       "player": "Jack Hinshelwood",
       "club": "Brighton",
       "entry": "Machel/Machel",
@@ -15574,33 +15609,6 @@
         6,
         6,
         6
-      ]
-    },
-    {
-      "player": "Martin Ødegaard",
-      "club": "Arsenal",
-      "entry": "Dilks",
-      "current": 5,
-      "history": [
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        5,
-        5,
-        5,
-        5,
-        5
       ]
     },
     {
@@ -20763,33 +20771,6 @@
       ]
     },
     {
-      "goalkeeper": "Christian Walton",
-      "club": "Ipswich Town",
-      "entry": "Larkin",
-      "current": 2,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        2
-      ]
-    },
-    {
       "goalkeeper": "Walter Benítez",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -20811,6 +20792,33 @@
         1,
         1,
         1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "goalkeeper": "Christian Walton",
+      "club": "Ipswich Town",
+      "entry": "Larkin",
+      "current": 1,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
         1
@@ -49240,8 +49248,8 @@
         {
           "club": "Arsenal",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 42,
-          "firstHalfPPM": 2.210526315789474,
+          "firstHalfPoints": 44,
+          "firstHalfPPM": 2.3157894736842106,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49361,8 +49369,8 @@
         {
           "club": "Ipswich Town",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 14,
-          "firstHalfPPM": 0.7368421052631579,
+          "firstHalfPoints": 13,
+          "firstHalfPPM": 0.6842105263157895,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49495,13 +49503,13 @@
           "place": 20,
           "played": 19,
           "wins": 3,
-          "draws": 5,
-          "losses": 11,
+          "draws": 4,
+          "losses": 12,
           "goalsFor": 18,
-          "goalsAgainst": 39,
-          "goalDifference": -21,
-          "points": 14,
-          "pointsVsRelegation": -2,
+          "goalsAgainst": 40,
+          "goalDifference": -22,
+          "points": 13,
+          "pointsVsRelegation": -3,
           "status": "Relegation"
         }
       ]
