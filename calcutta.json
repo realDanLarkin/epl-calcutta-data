@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 2 complete, 5 in progress, 3 not started",
-    "generatedAt": "2027-01-02T07:50:53-08:00",
+    "generatedAt": "2027-01-02T08:04:35-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -9381,7 +9381,7 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "HT",
+      "matchClock": "46'",
       "goals": []
     },
     {
@@ -9405,7 +9405,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "HT",
+      "matchClock": "46'",
       "goals": [
         {
           "side": "away",
@@ -9451,7 +9451,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "HT",
+      "matchClock": "48'",
       "goals": [
         {
           "side": "away",
