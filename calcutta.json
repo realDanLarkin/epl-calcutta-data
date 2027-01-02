@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T04:38:05-08:00",
+    "generatedAt": "2027-01-02T04:40:52-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -970,13 +970,13 @@
       "place": 2,
       "club": "Brighton",
       "played": 19,
-      "points": 35,
-      "wins": 10,
-      "draws": 5,
+      "points": 37,
+      "wins": 11,
+      "draws": 4,
       "losses": 4,
-      "gf": 37,
+      "gf": 38,
       "ga": 12,
-      "gd": 25
+      "gd": 26
     },
     {
       "place": 3,
@@ -1126,13 +1126,13 @@
       "place": 15,
       "club": "Man United",
       "played": 19,
-      "points": 18,
+      "points": 17,
       "wins": 4,
-      "draws": 6,
-      "losses": 9,
+      "draws": 5,
+      "losses": 10,
       "gf": 25,
-      "ga": 35,
-      "gd": -10
+      "ga": 36,
+      "gd": -11
     },
     {
       "place": 16,
@@ -9306,16 +9306,24 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "0 - 0",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 0,
+      "result": "1 - 0",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 1,
       "awayGoals": 0,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "7'",
-      "goals": []
+      "matchClock": "10'",
+      "goals": [
+        {
+          "side": "home",
+          "player": "Maxim De Cuyper",
+          "minute": "9'",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     {
       "matchNumber": 182,
@@ -16144,6 +16152,33 @@
       ]
     },
     {
+      "player": "Maxim De Cuyper",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 3,
+      "history": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    {
       "player": "Cody Gakpo",
       "club": "Liverpool",
       "entry": "Hasz/Baby",
@@ -16779,33 +16814,6 @@
         1,
         1,
         1,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "player": "Maxim De Cuyper",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 2,
-      "history": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
         2,
         2,
         2,
@@ -20601,33 +20609,6 @@
       ]
     },
     {
-      "goalkeeper": "Senne Lammens",
-      "club": "Man United",
-      "entry": "Nelson",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        3
-      ]
-    },
-    {
       "goalkeeper": "Matz Sels",
       "club": "Nott'm Forest",
       "entry": "Dilks",
@@ -20677,6 +20658,33 @@
         2,
         2,
         2,
+        2,
+        2
+      ]
+    },
+    {
+      "goalkeeper": "Senne Lammens",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 2,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         2,
         2
       ]
@@ -49193,8 +49201,8 @@
         {
           "club": "Brighton",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 35,
-          "firstHalfPPM": 1.8421052631578947,
+          "firstHalfPoints": 37,
+          "firstHalfPPM": 1.9473684210526316,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49314,8 +49322,8 @@
         {
           "club": "Man United",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 18,
-          "firstHalfPPM": 0.9473684210526315,
+          "firstHalfPoints": 17,
+          "firstHalfPPM": 0.8947368421052632,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
