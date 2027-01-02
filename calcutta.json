@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T05:04:46-08:00",
+    "generatedAt": "2027-01-02T05:07:17-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -9314,7 +9314,7 @@
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "34'",
+      "matchClock": "36'",
       "goals": [
         {
           "side": "home",
