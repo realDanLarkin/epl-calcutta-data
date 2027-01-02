@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 2 complete, 5 in progress, 3 not started",
-    "generatedAt": "2027-01-02T08:29:57-08:00",
+    "generatedAt": "2027-01-02T08:32:36-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -9381,7 +9381,7 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "71'",
+      "matchClock": "74'",
       "goals": [
         {
           "side": "home",
@@ -9413,7 +9413,7 @@
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "71'",
+      "matchClock": "74'",
       "goals": [
         {
           "side": "away",
@@ -9473,7 +9473,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "73'",
+      "matchClock": "76'",
       "goals": [
         {
           "side": "away",
@@ -9512,7 +9512,7 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "In Progress",
-      "matchClock": "71'",
+      "matchClock": "74'",
       "goals": []
     },
     {
@@ -9536,7 +9536,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "69'",
+      "matchClock": "72'",
       "goals": [
         {
           "side": "away",
