@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 2 complete, 5 in progress, 3 not started",
-    "generatedAt": "2027-01-02T08:23:39-08:00",
+    "generatedAt": "2027-01-02T08:27:02-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -1018,13 +1018,13 @@
       "place": 6,
       "club": "Brentford",
       "played": 19,
-      "points": 30,
-      "wins": 7,
-      "draws": 9,
+      "points": 32,
+      "wins": 8,
+      "draws": 8,
       "losses": 3,
-      "gf": 34,
+      "gf": 35,
       "ga": 20,
-      "gd": 14
+      "gd": 15
     },
     {
       "place": 7,
@@ -1174,13 +1174,13 @@
       "place": 19,
       "club": "Crystal Palace",
       "played": 19,
-      "points": 14,
+      "points": 13,
       "wins": 3,
-      "draws": 5,
-      "losses": 11,
+      "draws": 4,
+      "losses": 12,
       "gf": 25,
-      "ga": 43,
-      "gd": -18
+      "ga": 44,
+      "gd": -19
     },
     {
       "place": 20,
@@ -9381,7 +9381,7 @@
       "homeGoalkeeper": "David Raya",
       "awayGoalkeeper": "Christian Walton",
       "matchStatus": "In Progress",
-      "matchClock": "65'",
+      "matchClock": "68'",
       "goals": [
         {
           "side": "home",
@@ -9405,15 +9405,15 @@
         "club": "Crystal Palace",
         "entry": "Brennan"
       },
-      "result": "2 - 2",
-      "homeResult": "Draw",
-      "awayResult": "Draw",
-      "homeGoals": 2,
+      "result": "3 - 2",
+      "homeResult": "Win",
+      "awayResult": "Loss",
+      "homeGoals": 3,
       "awayGoals": 2,
       "homeGoalkeeper": "Caoimhin Kelleher",
       "awayGoalkeeper": "Dean Henderson",
       "matchStatus": "In Progress",
-      "matchClock": "65'",
+      "matchClock": "68'",
       "goals": [
         {
           "side": "away",
@@ -9442,6 +9442,13 @@
           "minute": "58'",
           "ownGoal": false,
           "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jaidon Anthony",
+          "minute": "67'",
+          "ownGoal": false,
+          "penalty": false
         }
       ]
     },
@@ -9466,7 +9473,7 @@
       "homeGoalkeeper": "Alisson Becker",
       "awayGoalkeeper": "Carl Rushworth",
       "matchStatus": "In Progress",
-      "matchClock": "67'",
+      "matchClock": "70'",
       "goals": [
         {
           "side": "away",
@@ -9498,7 +9505,7 @@
       "homeGoalkeeper": "Matz Sels",
       "awayGoalkeeper": "Bernd Leno",
       "matchStatus": "In Progress",
-      "matchClock": "64'",
+      "matchClock": "68'",
       "goals": []
     },
     {
@@ -9522,7 +9529,7 @@
       "homeGoalkeeper": "Robin Roefs",
       "awayGoalkeeper": "Konstantinos Tzolakis",
       "matchStatus": "In Progress",
-      "matchClock": "63'",
+      "matchClock": "66'",
       "goals": [
         {
           "side": "away",
@@ -16086,6 +16093,33 @@
       ]
     },
     {
+      "player": "Jaidon Anthony",
+      "club": "Brentford",
+      "entry": "Machel/Machel",
+      "current": 4,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        4
+      ]
+    },
+    {
       "player": "Yeremy Pino",
       "club": "Crystal Palace",
       "entry": "Brennan",
@@ -16513,33 +16547,6 @@
         3,
         3,
         3,
-        3,
-        3
-      ]
-    },
-    {
-      "player": "Jaidon Anthony",
-      "club": "Brentford",
-      "entry": "Machel/Machel",
-      "current": 3,
-      "history": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
         3,
         3
       ]
@@ -49296,8 +49303,8 @@
         {
           "club": "Brentford",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 30,
-          "firstHalfPPM": 1.5789473684210527,
+          "firstHalfPoints": 32,
+          "firstHalfPPM": 1.6842105263157894,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
@@ -49340,8 +49347,8 @@
         {
           "club": "Crystal Palace",
           "firstHalfPlayed": 19,
-          "firstHalfPoints": 14,
-          "firstHalfPPM": 0.7368421052631579,
+          "firstHalfPoints": 13,
+          "firstHalfPPM": 0.6842105263157895,
           "secondHalfPlayed": 0,
           "secondHalfPoints": 0,
           "secondHalfPPM": 0,
