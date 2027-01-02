@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 7 complete, 1 in progress, 2 not started",
-    "generatedAt": "2027-01-02T09:49:04-08:00",
+    "generatedAt": "2027-01-02T09:51:34-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -9611,7 +9611,7 @@
       "homeGoalkeeper": "Djordje Petrovic",
       "awayGoalkeeper": "Zion Suzuki",
       "matchStatus": "In Progress",
-      "matchClock": "19'",
+      "matchClock": "21'",
       "goals": [
         {
           "side": "home",
