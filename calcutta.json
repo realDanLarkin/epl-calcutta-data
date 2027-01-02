@@ -3,8 +3,8 @@
     "competition": "Roger's Raiders EPL Calcutta",
     "season": "2026-27",
     "matchweek": 19,
-    "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T06:24:12-08:00",
+    "status": "In Progress - 2 complete, 0 in progress, 8 not started",
+    "generatedAt": "2027-01-02T06:26:54-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -9313,8 +9313,8 @@
       "awayGoals": 2,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
-      "matchStatus": "In Progress",
-      "matchClock": "90'+6'",
+      "matchStatus": "Full Time",
+      "matchClock": "FT",
       "goals": [
         {
           "side": "home",
