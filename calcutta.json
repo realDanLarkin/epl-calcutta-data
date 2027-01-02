@@ -4,7 +4,7 @@
     "season": "2026-27",
     "matchweek": 19,
     "status": "In Progress - 1 complete, 1 in progress, 8 not started",
-    "generatedAt": "2027-01-02T05:37:03-08:00",
+    "generatedAt": "2027-01-02T05:42:57-08:00",
     "sourceWorkbook": "RaidersEPL-Standings.xlsx",
     "note": "Full export rebuilt from workbook on every run. Values are cached results saved by Excel; the exporter does not recalculate workbook formulas."
   },
@@ -974,8 +974,8 @@
       "wins": 10,
       "draws": 5,
       "losses": 4,
-      "gf": 38,
-      "ga": 13,
+      "gf": 39,
+      "ga": 14,
       "gd": 25
     },
     {
@@ -1130,8 +1130,8 @@
       "wins": 4,
       "draws": 6,
       "losses": 9,
-      "gf": 26,
-      "ga": 36,
+      "gf": 27,
+      "ga": 37,
       "gd": -10
     },
     {
@@ -9306,15 +9306,15 @@
         "club": "Man United",
         "entry": "Nelson"
       },
-      "result": "1 - 1",
+      "result": "2 - 2",
       "homeResult": "Draw",
       "awayResult": "Draw",
-      "homeGoals": 1,
-      "awayGoals": 1,
+      "homeGoals": 2,
+      "awayGoals": 2,
       "homeGoalkeeper": "Bart Verbruggen",
       "awayGoalkeeper": "Senne Lammens",
       "matchStatus": "In Progress",
-      "matchClock": "48'",
+      "matchClock": "54'",
       "goals": [
         {
           "side": "home",
@@ -9328,6 +9328,20 @@
           "player": "Pascal Struijk",
           "minute": "47'",
           "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "side": "home",
+          "player": "Jack Hinshelwood",
+          "minute": "49'",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "side": "away",
+          "player": "Bryan Mbeumo",
+          "minute": "51'",
+          "ownGoal": false,
           "penalty": false
         }
       ]
@@ -15322,6 +15336,33 @@
       ]
     },
     {
+      "player": "Jack Hinshelwood",
+      "club": "Brighton",
+      "entry": "Machel/Machel",
+      "current": 6,
+      "history": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        6
+      ]
+    },
+    {
       "player": "Marcus Tavernier",
       "club": "Bournemouth",
       "entry": "Bishop/Foster",
@@ -15372,6 +15413,33 @@
         6,
         6,
         6,
+        6
+      ]
+    },
+    {
+      "player": "Bryan Mbeumo",
+      "club": "Man United",
+      "entry": "Nelson",
+      "current": 6,
+      "history": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
         6
       ]
     },
@@ -15511,33 +15579,6 @@
       ]
     },
     {
-      "player": "Jack Hinshelwood",
-      "club": "Brighton",
-      "entry": "Machel/Machel",
-      "current": 5,
-      "history": [
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        5,
-        5,
-        5
-      ]
-    },
-    {
       "player": "Rayan Cherki",
       "club": "Man City",
       "entry": "Larkin",
@@ -15557,33 +15598,6 @@
         5,
         5,
         5,
-        5,
-        5,
-        5,
-        5,
-        5
-      ]
-    },
-    {
-      "player": "Bryan Mbeumo",
-      "club": "Man United",
-      "entry": "Nelson",
-      "current": 5,
-      "history": [
-        0,
-        1,
-        2,
-        2,
-        2,
-        3,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
         5,
         5,
         5,
